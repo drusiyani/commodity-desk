@@ -1,5 +1,5 @@
 {
- "t": 1795821741,
+ "t": 1796025316,
  "applied": {
   "CL=F": 1794528000,
   "BZ=F": 1795392000,
@@ -28,8 +28,8 @@
    "note": "holding Jan 2027 (CLF27.NYM), priced from that contract's own prices; 1 roll measured from both contracts' prices, 2 estimated from the jump on Yahoo's switch date",
    "rolls": [
     {
-     "t": 1789952400,
-     "ratio": 0.999264,
+     "t": 1790287200,
+     "ratio": 0.999477,
      "how": "detected",
      "from": "Oct 2026",
      "to": "Nov 2026"
@@ -143,14 +143,14 @@
    "rolls": [
     {
      "t": 1790546400,
-     "ratio": 0.9952,
+     "ratio": 0.995201,
      "how": "detected",
      "from": "Sep 2026",
      "to": "Oct 2026"
     },
     {
      "t": 1793311200,
-     "ratio": 1.000516,
+     "ratio": 1.000515,
      "how": "detected",
      "from": "Oct 2026",
      "to": "Nov 2026"
