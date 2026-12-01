@@ -1,8 +1,8 @@
 {
- "updated": 1796073208,
+ "updated": 1796121664,
  "model": "claude-haiku-4-5-20251001",
  "prompt_version": 3,
- "fx": 1.303865909576416,
+ "fx": 1.3085579872131348,
  "health": {
   "prices": true,
   "missing": [],
@@ -24,15 +24,15 @@
   "locked": true,
   "revealed": null
  },
- "last_claude": 1796073208,
+ "last_claude": 1796121664,
  "retired": {
   "ict": 1791315488,
   "rules": 1791315488
  },
  "core": {
   "fraction": 0.4,
-  "month": "2026-11",
-  "rebalanced": 1793598546,
+  "month": "2026-12",
+  "rebalanced": 1796121664,
   "target": 0.4
  },
  "rules": {
