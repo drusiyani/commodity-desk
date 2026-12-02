@@ -1,5 +1,5 @@
 {
- "t": 1796121664,
+ "t": 1796201186,
  "applied": {
   "CL=F": 1794528000,
   "BZ=F": 1795392000,
@@ -104,11 +104,18 @@
    "contract": "Feb 2027",
    "ticker": "GCG27.CMX",
    "priced_from": "contract",
-   "method": "contracts",
+   "method": "mixed",
    "next_roll": 1800576000,
    "next_contract": "Apr 2027",
-   "note": "holding Feb 2027 (GCG27.CMX), priced from that contract's own prices; 1 roll measured from both contracts' prices, 0 estimated from the jump on Yahoo's switch date",
+   "note": "holding Feb 2027 (GCG27.CMX), priced from that contract's own prices; 1 roll measured from both contracts' prices, 1 estimated from the jump on Yahoo's switch date",
    "rolls": [
+    {
+     "t": 1790892000,
+     "ratio": 0.999265,
+     "how": "detected",
+     "from": "Oct 2026",
+     "to": "Dec 2026"
+    },
     {
      "t": 1795392000,
      "ratio": 1.008119,
@@ -129,7 +136,7 @@
    "rolls": [
     {
      "t": 1790546400,
-     "ratio": 0.995201,
+     "ratio": 0.995202,
      "how": "detected",
      "from": "Sep 2026",
      "to": "Oct 2026"
