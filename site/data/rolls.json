@@ -1,5 +1,5 @@
 {
- "t": 1796428100,
+ "t": 1796629752,
  "applied": {
   "CL=F": 1794528000,
   "BZ=F": 1795392000,
@@ -75,15 +75,8 @@
    "method": "mixed",
    "next_roll": 1797897600,
    "next_contract": "Feb 2027",
-   "note": "holding Jan 2027 (NGF27.NYM), priced from that contract's own prices; 1 roll measured from both contracts' prices, 2 estimated from the jump on Yahoo's switch date",
+   "note": "holding Jan 2027 (NGF27.NYM), priced from that contract's own prices; 1 roll measured from both contracts' prices, 1 estimated from the jump on Yahoo's switch date",
    "rolls": [
-    {
-     "t": 1790546400,
-     "ratio": 0.96308,
-     "how": "detected",
-     "from": "Oct 2026",
-     "to": "Nov 2026"
-    },
     {
      "t": 1793138400,
      "ratio": 1.001647,
@@ -132,18 +125,11 @@
    "method": "mixed",
    "next_roll": 1802995200,
    "next_contract": "May 2027",
-   "note": "holding Mar 2027 (SIH27.CMX), priced from that contract's own prices; 1 roll measured from both contracts' prices, 2 estimated from the jump on Yahoo's switch date",
+   "note": "holding Mar 2027 (SIH27.CMX), priced from that contract's own prices; 1 roll measured from both contracts' prices, 1 estimated from the jump on Yahoo's switch date",
    "rolls": [
     {
-     "t": 1790546400,
-     "ratio": 0.995208,
-     "how": "detected",
-     "from": "Sep 2026",
-     "to": "Oct 2026"
-    },
-    {
      "t": 1793311200,
-     "ratio": 1.000508,
+     "ratio": 1.000507,
      "how": "detected",
      "from": "Oct 2026",
      "to": "Nov 2026"
@@ -164,18 +150,11 @@
    "method": "mixed",
    "next_roll": 1802995200,
    "next_contract": "May 2027",
-   "note": "holding Mar 2027 (HGH27.CMX), priced from that contract's own prices; 1 roll measured from both contracts' prices, 2 estimated from the jump on Yahoo's switch date",
+   "note": "holding Mar 2027 (HGH27.CMX), priced from that contract's own prices; 1 roll measured from both contracts' prices, 1 estimated from the jump on Yahoo's switch date",
    "rolls": [
     {
-     "t": 1790546400,
-     "ratio": 0.997865,
-     "how": "detected",
-     "from": "Sep 2026",
-     "to": "Oct 2026"
-    },
-    {
      "t": 1793138400,
-     "ratio": 0.998806,
+     "ratio": 0.998805,
      "how": "detected",
      "from": "Oct 2026",
      "to": "Nov 2026"
