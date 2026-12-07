@@ -220,8 +220,8 @@
     "dd_bad": -5.65
    },
    "validation": {
-    "tested": 39,
-    "adj_p": 0.92878,
+    "tested": 43,
+    "adj_p": 0.94569,
     "windows_up": 2,
     "windows_traded": 4,
     "checks": {
@@ -484,7 +484,7 @@
     "dd_bad": -37.29
    },
    "validation": {
-    "tested": 39,
+    "tested": 43,
     "adj_p": 1.0,
     "windows_up": 1,
     "windows_traded": 4,
@@ -804,7 +804,7 @@
     "dd_bad": -52.24
    },
    "validation": {
-    "tested": 39,
+    "tested": 43,
     "adj_p": 1.0,
     "windows_up": 2,
     "windows_traded": 4,
@@ -1144,7 +1144,7 @@
     "dd_bad": -12.94
    },
    "validation": {
-    "tested": 39,
+    "tested": 43,
     "adj_p": 1.0,
     "windows_up": 1,
     "windows_traded": 4,
@@ -1434,7 +1434,7 @@
     "dd_bad": -34.71
    },
    "validation": {
-    "tested": 39,
+    "tested": 43,
     "adj_p": 1.0,
     "windows_up": 1,
     "windows_traded": 4,
@@ -1654,7 +1654,7 @@
     "dd_bad": -6.19
    },
    "validation": {
-    "tested": 39,
+    "tested": 43,
     "adj_p": 1.0,
     "windows_up": 1,
     "windows_traded": 2,
@@ -1944,8 +1944,8 @@
     "dd_bad": -15.77
    },
    "validation": {
-    "tested": 39,
-    "adj_p": 0.72433,
+    "tested": 43,
+    "adj_p": 0.75846,
     "windows_up": 4,
     "windows_traded": 4,
     "checks": {
@@ -2242,8 +2242,8 @@
     "dd_bad": -7.78
    },
    "validation": {
-    "tested": 39,
-    "adj_p": 0.56296,
+    "tested": 43,
+    "adj_p": 0.59853,
     "windows_up": 3,
     "windows_traded": 4,
     "checks": {
@@ -2592,7 +2592,7 @@
     "dd_bad": -231.88
    },
    "validation": {
-    "tested": 39,
+    "tested": 43,
     "adj_p": 1.0,
     "windows_up": 0,
     "windows_traded": 4,
@@ -2871,7 +2871,7 @@
     }
    },
    "validation": {
-    "tested": 39,
+    "tested": 43,
     "adj_p": 1.0,
     "windows_up": 1,
     "windows_traded": 4,
@@ -3107,8 +3107,8 @@
     }
    },
    "validation": {
-    "tested": 39,
-    "adj_p": 0.99999,
+    "tested": 43,
+    "adj_p": 1.0,
     "windows_up": 2,
     "windows_traded": 4,
     "checks": {
@@ -3407,8 +3407,8 @@
     }
    },
    "validation": {
-    "tested": 39,
-    "adj_p": 0.47736,
+    "tested": 43,
+    "adj_p": 0.51101,
     "windows_up": 3,
     "windows_traded": 4,
     "checks": {
@@ -3692,7 +3692,7 @@
     }
    },
    "validation": {
-    "tested": 39,
+    "tested": 43,
     "adj_p": 1.0,
     "windows_up": 3,
     "windows_traded": 4,
@@ -3983,8 +3983,8 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
-    "adj_p": 0.99929,
+    "tested": 43,
+    "adj_p": 0.99966,
     "windows_up": 3,
     "windows_traded": 4,
     "checks": {
@@ -4256,8 +4256,8 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
-    "adj_p": 0.95962,
+    "tested": 43,
+    "adj_p": 0.97095,
     "windows_up": 3,
     "windows_traded": 4,
     "checks": {
@@ -4546,8 +4546,8 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
-    "adj_p": 0.99989,
+    "tested": 43,
+    "adj_p": 0.99996,
     "windows_up": 2,
     "windows_traded": 4,
     "checks": {
@@ -4774,7 +4774,7 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
+    "tested": 43,
     "adj_p": null,
     "windows_up": 0,
     "windows_traded": 0,
@@ -5074,8 +5074,8 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
-    "adj_p": 0.76067,
+    "tested": 43,
+    "adj_p": 0.79331,
     "windows_up": 3,
     "windows_traded": 4,
     "checks": {
@@ -5299,7 +5299,7 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
+    "tested": 43,
     "adj_p": 1.0,
     "windows_up": 1,
     "windows_traded": 2,
@@ -5599,8 +5599,8 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
-    "adj_p": 0.23964,
+    "tested": 43,
+    "adj_p": 0.26071,
     "windows_up": 3,
     "windows_traded": 4,
     "checks": {
@@ -5899,8 +5899,8 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
-    "adj_p": 0.64207,
+    "tested": 43,
+    "adj_p": 0.67787,
     "windows_up": 3,
     "windows_traded": 4,
     "checks": {
@@ -6184,8 +6184,8 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
-    "adj_p": 0.99995,
+    "tested": 43,
+    "adj_p": 0.99998,
     "windows_up": 3,
     "windows_traded": 4,
     "checks": {
@@ -6368,7 +6368,7 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
+    "tested": 43,
     "adj_p": null,
     "windows_up": 0,
     "windows_traded": 0,
@@ -6666,8 +6666,8 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
-    "adj_p": 0.98914,
+    "tested": 43,
+    "adj_p": 0.99317,
     "windows_up": 4,
     "windows_traded": 4,
     "checks": {
@@ -6922,7 +6922,7 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
+    "tested": 43,
     "adj_p": 1.0,
     "windows_up": 0,
     "windows_traded": 2,
@@ -7162,7 +7162,7 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
+    "tested": 43,
     "adj_p": 1.0,
     "windows_up": 1,
     "windows_traded": 4,
@@ -7462,7 +7462,7 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
+    "tested": 43,
     "adj_p": 1.0,
     "windows_up": 2,
     "windows_traded": 4,
@@ -7767,8 +7767,8 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
-    "adj_p": 0.94799,
+    "tested": 43,
+    "adj_p": 0.96159,
     "windows_up": 3,
     "windows_traded": 4,
     "checks": {
@@ -8067,8 +8067,8 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
-    "adj_p": 0.98209,
+    "tested": 43,
+    "adj_p": 0.98815,
     "windows_up": 3,
     "windows_traded": 4,
     "checks": {
@@ -8352,8 +8352,8 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
-    "adj_p": 0.99999,
+    "tested": 43,
+    "adj_p": 1.0,
     "windows_up": 2,
     "windows_traded": 4,
     "checks": {
@@ -8647,8 +8647,8 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
-    "adj_p": 0.95606,
+    "tested": 43,
+    "adj_p": 0.96811,
     "windows_up": 3,
     "windows_traded": 4,
     "checks": {
@@ -8947,7 +8947,7 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
+    "tested": 43,
     "adj_p": 1.0,
     "windows_up": 2,
     "windows_traded": 4,
@@ -9178,7 +9178,7 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
+    "tested": 43,
     "adj_p": null,
     "windows_up": 0,
     "windows_traded": 0,
@@ -9476,7 +9476,7 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
+    "tested": 43,
     "adj_p": 1.0,
     "windows_up": 2,
     "windows_traded": 4,
@@ -9771,7 +9771,7 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
+    "tested": 43,
     "adj_p": 1.0,
     "windows_up": 0,
     "windows_traded": 4,
@@ -9997,7 +9997,7 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
+    "tested": 43,
     "adj_p": 1.0,
     "windows_up": 2,
     "windows_traded": 3,
@@ -10295,7 +10295,7 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
+    "tested": 43,
     "adj_p": 1.0,
     "windows_up": 1,
     "windows_traded": 4,
@@ -10590,8 +10590,8 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
-    "adj_p": 0.96291,
+    "tested": 43,
+    "adj_p": 0.97354,
     "windows_up": 4,
     "windows_traded": 4,
     "checks": {
@@ -10883,8 +10883,8 @@
    },
    "data": "roll-adjusted",
    "validation": {
-    "tested": 39,
-    "adj_p": 0.97778,
+    "tested": 43,
+    "adj_p": 0.98496,
     "windows_up": 3,
     "windows_traded": 4,
     "checks": {
@@ -10898,6 +10898,1147 @@
    },
    "passed": false,
    "score": 2.148,
+   "waiting": false
+  },
+  {
+   "id": "s40",
+   "name": "Seasonal Dead Vol Capitulation",
+   "idea": "Buy sharp selloffs (RSI < 40) in seasonally positive months when volatility is abnormally suppressed, catching forced sellers who panic into illiquidity.",
+   "rationale": "Dead volatility in positive seasonal months means weak-handed traders are exiting into sparse liquidity, amplifying their losses. These forced sellers are trapped; when volatility must re-expand (as it inevitably does), they panic-cover at any price. The seasonal tailwind guarantees the reversal carries harder than typical mean reversions. Trend-followers and seasonality players who go long at the right time are using this spike-down as a last shake-out before takeoff.",
+   "timeframe": "daily",
+   "rules": {
+    "timeframe": "daily",
+    "markets": [
+     "all"
+    ],
+    "long": {
+     "entry": [
+      {
+       "left": "season",
+       "op": ">",
+       "right": 0.01
+      },
+      {
+       "left": "rsi_14",
+       "op": "<",
+       "right": 40
+      },
+      {
+       "left": "volratio_20",
+       "op": "<",
+       "right": 0.85
+      },
+      {
+       "left": "ema_50",
+       "op": ">",
+       "right": "ema_200"
+      }
+     ],
+     "exit": [
+      {
+       "left": "rsi_14",
+       "op": ">",
+       "right": 55
+      },
+      {
+       "left": "ema_50",
+       "op": "<",
+       "right": "ema_200"
+      }
+     ]
+    },
+    "short": null,
+    "stop_atr": 1.7,
+    "target_atr": 3.5,
+    "max_bars": 20,
+    "atr_period": 14
+   },
+   "created": 1796602528,
+   "round": 19,
+   "thinking": "Let me analyze what we know:\n\n1. **Existing bot performance:**\n   - ICT bot: Nearly flat on hourly (0.0%), also flat on daily (-0.0%), very low trade counts (~1-15/commodity). It's retiring.\n   - Trend bot: Mixed performance, often negative on hourly (-35.5% overall), positive on daily (+16.4%), but also retiring.\n   - Buy and hold: Consistently beats both on most commodities.\n\n2. **Key patterns in the data:**\n   - The 20+ tested strategies have all FAILED walk-forward tests\n   - Most had decent training results but failed out-of-sample\n   - Common themes in failures: volatility compression/expansion, seasonal factors, mean reversion\n   - Best performers: Volatility Panic Fade (hourly, 1.53 PF), Post-Panic Continuation (daily, 2.15 PF), but still flagged as failed\n   - Luck check issue is severe - most are very close to 10% threshold\n\n3. **Market-specific observations:**\n   - Energy (WTI, Brent, NG): Trend bot massively underperformed; NG particularly volatile\n   - Metals (Gold, Silver, Copper): Gold trend bot was strong (+26.2% hourly, +123.4% daily); Silver very strong on trends\n   - Agriculture (Coffee, Wheat, Corn, Cocoa): Coffee/Wheat/Corn all struggled with trend bot; Cocoa trend bot strong (+93% daily)\n   - Cocoa is interesting: -35.6% on hold (hourly) but +103.8% on hold (daily), highly seasonal (+9.9% Dec, -4.5% Jan)\n\n4. **What hasn't been tried enough:**\n   - Differentiating by asset class: energy vs metals vs agriculture have very different risk profiles\n   - Inverse seasonality patterns (some months/commodities are negative on average)\nI'm listing some untested directions: combining short-term price moves with the longer trend, using liquidity sweeps more systematically, fading moves against seasonal tendencies, and sizing stops and targets differently by volatility or asset class. I'm also noting that the volatility panic fade worked best on hourly data with a high luck-check score, so a longer timeframe that filters for real trends might be worth exploring.\n\nI'm sketching three new strategy ideas, starting with an inverse seasonal mean reversion approach: shorting commodities in seasonally weak months when they spike into overbought territory, since the usual strategies chase trends and seasonality rather than fading strength in those months.\n\nI'm sketching out the second strategy now: buying when an uptrend is confirmed but volatility has dropped to extreme lows.\n\nI'm settling on the second strategy's details: buying dips to the 50-day average rather than breakouts, but only when the trend is up and volatility is severely compressed below 0.75. The exit fires when volatility re-expands above 1.2 or the trend breaks.\n\nI'm laying out the rest of Strategy 3: it's sector-specific, fading sharp five-bar moves in energy and metals when volatility is dead, and following them in agriculture when volatility is rising, since each group has a different microstructure.\n\nNow I'm spelling out the sector-specific entry rules: energy longs on a bounce when volatility is low and price is above the 50-bar EMA, agriculture longs on a recovery when volatility is rising, and metals longs when volatility is normal and the trend is confirmed. All three share the same exit rule.\n\nI'm revising the first strategy to short overbought rallies in seasonally weak months, using an EMA50 filter to keep it counter-trend.\n\nI'm checking the seasonal December numbers against the market list: Wheat, Corn and Cocoa are positive, while Natural Gas and Coffee are the negative ones. I'm starting to think the whole approach needs a different angle, since most of these strategies have failed and I want to find something that could actually work.\n\nI'm now sketching a sweep-based strategy: buying when price dips below recent lows and then closes back above them in a confirmed uptrend with dead volatility, since a close back above the low suggests a shake-out rather than a real reversal.\n\nNow I'm sketching the second strategy: shorting a commodity when it rallies into overbought levels during its historically weakest seasonal months, since most traders avoid shorting those periods.\n\nI'm drafting a third strategy that goes long when volatility moves from compressed back above 0.85 in a confirmed uptrend, with RSI still below overbought, since the usual compression breakouts have mostly failed.\n\nI'm settling on the third strategy's exact conditions: enter when the trend is up and volatility is moving back into a middle band, with RSI still below 60, then exit if volatility falls under 0.80, the trend breaks, RSI gets above 75, or after 35 bars. It's still a variation on the volatility theme, so I'm weighing whether it's different enough.\n\nI'm now looking at a sweep-based idea: buying when price dips below yesterday's low and closes back above it in an uptrend, treating that as a shake-out of trapped shorts rather than a true reversal.\n\nI'm drafting a sweep-based idea that buys when price undercuts yesterday's low, closes back above it with normal-to-rising volatility in an uptrend, and bullish candle close. I'm defining exit rules and stops for that setup, then moving on to a second strategy idea built around seasonal dead-volatility conditions.\n\nNow I'm writing out the sector-specific setup: a mean-reversion long in seasonally positive months when RSI dips below 40 and volatility is suppressed, since the sellers in that quiet market tend to get trapped once volatility picks up again.\n\nNow I'm writing out the third strategy's short and long entry conditions, with each side keyed to a large five-bar move, elevated volatility, and an RSI extreme.\n\nI'm finalizing the three strategy definitions, with the mean-reversion fade on big five-bar moves as the third one, running on the hourly timeframe.\n\n",
+   "monte_carlo": {
+    "trades": 27,
+    "runs": 2000,
+    "avg_r": -0.159,
+    "sd_r": 1.095,
+    "p": 0.7835,
+    "avg_r_lo": -0.498,
+    "avg_r_hi": 0.192,
+    "share_profitable": 0.214,
+    "dd_typical": -7.47,
+    "dd_bad": -10.51
+   },
+   "results": {
+    "windows": [
+     {
+      "from": 1713153600,
+      "to": 1733806800,
+      "train": {
+       "return": -0.0026,
+       "trades": 7,
+       "win_rate": 0.143,
+       "profit_factor": 0.31,
+       "avg_r": -0.47,
+       "worst_market_dd": -0.0314
+      },
+      "test": {
+       "return": 0.0004,
+       "trades": 2,
+       "win_rate": 0.5,
+       "profit_factor": 1.37,
+       "avg_r": 0.14,
+       "worst_market_dd": -0.0132
+      }
+     },
+     {
+      "from": 1733806800,
+      "to": 1754884800,
+      "train": {
+       "return": -0.0002,
+       "trades": 3,
+       "win_rate": 0.333,
+       "profit_factor": 0.84,
+       "avg_r": -0.26,
+       "worst_market_dd": -0.0132
+      },
+      "test": {
+       "return": 0.0002,
+       "trades": 6,
+       "win_rate": 0.333,
+       "profit_factor": 1.05,
+       "avg_r": 0.04,
+       "worst_market_dd": -0.0179
+      }
+     },
+     {
+      "from": 1754625600,
+      "to": 1775707200,
+      "train": {
+       "return": 0.0006,
+       "trades": 8,
+       "win_rate": 0.375,
+       "profit_factor": 1.11,
+       "avg_r": 0.06,
+       "worst_market_dd": -0.0179
+      },
+      "test": {
+       "return": -0.0026,
+       "trades": 6,
+       "win_rate": 0.333,
+       "profit_factor": 0.28,
+       "avg_r": -0.43,
+       "worst_market_dd": -0.0224
+      }
+     },
+     {
+      "from": 1775620800,
+      "to": 1796533200,
+      "train": {
+       "return": -0.0024,
+       "trades": 12,
+       "win_rate": 0.333,
+       "profit_factor": 0.69,
+       "avg_r": -0.2,
+       "worst_market_dd": -0.0224
+      },
+      "test": {
+       "return": -0.0023,
+       "trades": 13,
+       "win_rate": 0.385,
+       "profit_factor": 0.66,
+       "avg_r": -0.17,
+       "worst_market_dd": -0.0245
+      }
+     }
+    ],
+    "train": {
+     "combined": {
+      "return": -0.0026,
+      "trades": 7,
+      "win_rate": 0.143,
+      "profit_factor": 0.31,
+      "avg_r": -0.47,
+      "worst_market_dd": -0.0314
+     },
+     "markets": {
+      "CL=F": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null
+      },
+      "BZ=F": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null
+      },
+      "NG=F": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null
+      },
+      "GC=F": {
+       "return": 0.0052,
+       "trades": 2,
+       "win_rate": 0.5
+      },
+      "SI=F": {
+       "return": -0.0311,
+       "trades": 5,
+       "win_rate": 0.0
+      },
+      "HG=F": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null
+      },
+      "KC=F": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null
+      },
+      "ZW=F": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null
+      },
+      "ZC=F": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null
+      },
+      "CC=F": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null
+      }
+     }
+    },
+    "test": {
+     "combined": {
+      "return": -0.0048,
+      "trades": 27,
+      "win_rate": 0.37,
+      "profit_factor": 0.72,
+      "avg_r": -0.16,
+      "worst_market_dd": -0.0245
+     },
+     "markets": {
+      "CL=F": {
+       "return": -0.008000000000000007,
+       "trades": 3,
+       "win_rate": 0.333
+      },
+      "BZ=F": {
+       "return": -0.01653254999999998,
+       "trades": 4,
+       "win_rate": 0.25
+      },
+      "NG=F": {
+       "return": -0.010099999999999998,
+       "trades": 1,
+       "win_rate": 0.0
+      },
+      "GC=F": {
+       "return": -0.0030000000000000027,
+       "trades": 1,
+       "win_rate": 0.0
+      },
+      "SI=F": {
+       "return": -0.002006839999999954,
+       "trades": 4,
+       "win_rate": 0.5
+      },
+      "HG=F": {
+       "return": -0.006299999999999972,
+       "trades": 2,
+       "win_rate": 0.5
+      },
+      "KC=F": {
+       "return": 0.012277289015999893,
+       "trades": 6,
+       "win_rate": 0.5
+      },
+      "ZC=F": {
+       "return": -0.010199999999999987,
+       "trades": 1,
+       "win_rate": 0.0
+      },
+      "CC=F": {
+       "return": 0.00034319304075292045,
+       "trades": 5,
+       "win_rate": 0.4
+      }
+     }
+    }
+   },
+   "data": "roll-adjusted",
+   "validation": {
+    "tested": 43,
+    "adj_p": 1.0,
+    "windows_up": 2,
+    "windows_traded": 4,
+    "checks": {
+     "test_trades": false,
+     "test_pf": false,
+     "test_avg_r": false,
+     "train_pf": false,
+     "windows": false,
+     "luck": false
+    }
+   },
+   "passed": false,
+   "score": -0.831,
+   "waiting": false
+  },
+  {
+   "id": "s41",
+   "name": "Volatility Exhaustion Snap",
+   "idea": "Mean-revert into extreme 5-bar moves when panic volatility spikes and RSI hits exhaustion, capturing the sharp V-shaped algorithmic unwind.",
+   "rationale": "A 5-bar extreme move (> \u00b13%) followed by a volatility spike (volratio > 1.25) with RSI in the extreme zone (< 35 or > 65) indicates algorithmic liquidation, not trend direction. These are forced margin calls and risk management unwinds, not conviction moves. The unwind is typically V-shaped and concentrated in the first 12\u201315 bars as algos reverse positions and stale shorts/longs are shaken out. By the time human traders realize what happened, the reversal is half over.",
+   "timeframe": "hourly",
+   "rules": {
+    "timeframe": "hourly",
+    "markets": [
+     "all"
+    ],
+    "long": {
+     "entry": [
+      {
+       "left": "ret_5",
+       "op": "<",
+       "right": -0.03
+      },
+      {
+       "left": "volratio_10",
+       "op": ">",
+       "right": 1.25
+      },
+      {
+       "left": "rsi_14",
+       "op": "<",
+       "right": 35
+      },
+      {
+       "left": "close",
+       "op": ">",
+       "right": "low_20"
+      }
+     ],
+     "exit": [
+      {
+       "left": "rsi_14",
+       "op": ">",
+       "right": 50
+      },
+      {
+       "left": "volratio_10",
+       "op": "<",
+       "right": 1.0
+      }
+     ]
+    },
+    "short": {
+     "entry": [
+      {
+       "left": "ret_5",
+       "op": ">",
+       "right": 0.03
+      },
+      {
+       "left": "volratio_10",
+       "op": ">",
+       "right": 1.25
+      },
+      {
+       "left": "rsi_14",
+       "op": ">",
+       "right": 65
+      },
+      {
+       "left": "close",
+       "op": "<",
+       "right": "high_20"
+      }
+     ],
+     "exit": [
+      {
+       "left": "rsi_14",
+       "op": "<",
+       "right": 50
+      },
+      {
+       "left": "volratio_10",
+       "op": "<",
+       "right": 1.0
+      }
+     ]
+    },
+    "stop_atr": 1.6,
+    "target_atr": 2.5,
+    "max_bars": 15,
+    "atr_period": 14
+   },
+   "created": 1796602528,
+   "round": 19,
+   "thinking": "",
+   "monte_carlo": {
+    "trades": 247,
+    "runs": 2000,
+    "avg_r": 0.046,
+    "sd_r": 1.177,
+    "p": 0.291,
+    "avg_r_lo": -0.077,
+    "avg_r_hi": 0.171,
+    "share_profitable": 0.73,
+    "dd_typical": -15.2,
+    "dd_bad": -23.38
+   },
+   "results": {
+    "windows": [
+     {
+      "from": 1747195200,
+      "to": 1760108400,
+      "train": {
+       "return": 0.0029,
+       "trades": 84,
+       "win_rate": 0.5,
+       "profit_factor": 1.18,
+       "avg_r": 0.04,
+       "worst_market_dd": -0.0573
+      },
+      "test": {
+       "return": 0.0027,
+       "trades": 50,
+       "win_rate": 0.48,
+       "profit_factor": 1.29,
+       "avg_r": 0.08,
+       "worst_market_dd": -0.0269
+      }
+     },
+     {
+      "from": 1759305600,
+      "to": 1772726400,
+      "train": {
+       "return": 0.0053,
+       "trades": 92,
+       "win_rate": 0.489,
+       "profit_factor": 1.3,
+       "avg_r": 0.07,
+       "worst_market_dd": -0.0486
+      },
+      "test": {
+       "return": 0.0093,
+       "trades": 50,
+       "win_rate": 0.46,
+       "profit_factor": 2.04,
+       "avg_r": 0.25,
+       "worst_market_dd": -0.0175
+      }
+     },
+     {
+      "from": 1772060400,
+      "to": 1784818800,
+      "train": {
+       "return": 0.0124,
+       "trades": 100,
+       "win_rate": 0.47,
+       "profit_factor": 1.67,
+       "avg_r": 0.17,
+       "worst_market_dd": -0.0439
+      },
+      "test": {
+       "return": 0.0058,
+       "trades": 92,
+       "win_rate": 0.5,
+       "profit_factor": 1.24,
+       "avg_r": 0.07,
+       "worst_market_dd": -0.0581
+      }
+     },
+     {
+      "from": 1784257200,
+      "to": 1796601600,
+      "train": {
+       "return": 0.0149,
+       "trades": 142,
+       "win_rate": 0.486,
+       "profit_factor": 1.45,
+       "avg_r": 0.13,
+       "worst_market_dd": -0.0581
+      },
+      "test": {
+       "return": -0.0037,
+       "trades": 55,
+       "win_rate": 0.382,
+       "profit_factor": 0.69,
+       "avg_r": -0.21,
+       "worst_market_dd": -0.0254
+      }
+     }
+    ],
+    "train": {
+     "combined": {
+      "return": 0.0029,
+      "trades": 84,
+      "win_rate": 0.5,
+      "profit_factor": 1.18,
+      "avg_r": 0.04,
+      "worst_market_dd": -0.0573
+     },
+     "markets": {
+      "CL=F": {
+       "return": 0.011,
+       "trades": 11,
+       "win_rate": 0.545
+      },
+      "BZ=F": {
+       "return": 0.0037,
+       "trades": 5,
+       "win_rate": 0.4
+      },
+      "NG=F": {
+       "return": 0.0057,
+       "trades": 34,
+       "win_rate": 0.529
+      },
+      "GC=F": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null
+      },
+      "SI=F": {
+       "return": 0.0005,
+       "trades": 4,
+       "win_rate": 0.75
+      },
+      "HG=F": {
+       "return": 0.0038,
+       "trades": 7,
+       "win_rate": 0.286
+      },
+      "KC=F": {
+       "return": 0.0326,
+       "trades": 4,
+       "win_rate": 1.0
+      },
+      "ZW=F": {
+       "return": 0.021,
+       "trades": 2,
+       "win_rate": 1.0
+      },
+      "ZC=F": {
+       "return": 0.0071,
+       "trades": 2,
+       "win_rate": 0.5
+      },
+      "CC=F": {
+       "return": -0.0567,
+       "trades": 15,
+       "win_rate": 0.267
+      }
+     }
+    },
+    "test": {
+     "combined": {
+      "return": 0.0138,
+      "trades": 247,
+      "win_rate": 0.462,
+      "profit_factor": 1.26,
+      "avg_r": 0.05,
+      "worst_market_dd": -0.0581
+     },
+     "markets": {
+      "CL=F": {
+       "return": -0.01522591414056329,
+       "trades": 36,
+       "win_rate": 0.417
+      },
+      "BZ=F": {
+       "return": -0.0213431218447363,
+       "trades": 40,
+       "win_rate": 0.4
+      },
+      "NG=F": {
+       "return": 0.10539128008548815,
+       "trades": 56,
+       "win_rate": 0.464
+      },
+      "GC=F": {
+       "return": 0.016077635846000193,
+       "trades": 8,
+       "win_rate": 0.75
+      },
+      "SI=F": {
+       "return": -0.03802017476881825,
+       "trades": 38,
+       "win_rate": 0.395
+      },
+      "HG=F": {
+       "return": -0.02634435913543176,
+       "trades": 12,
+       "win_rate": 0.167
+      },
+      "KC=F": {
+       "return": 0.05322543414847547,
+       "trades": 14,
+       "win_rate": 0.571
+      },
+      "ZW=F": {
+       "return": 0.030241002814962448,
+       "trades": 15,
+       "win_rate": 0.733
+      },
+      "ZC=F": {
+       "return": 0.018387589376000157,
+       "trades": 9,
+       "win_rate": 0.667
+      },
+      "CC=F": {
+       "return": 0.01607498189602996,
+       "trades": 19,
+       "win_rate": 0.474
+      }
+     }
+    }
+   },
+   "data": "roll-adjusted",
+   "validation": {
+    "tested": 43,
+    "adj_p": 1.0,
+    "windows_up": 3,
+    "windows_traded": 4,
+    "checks": {
+     "test_trades": true,
+     "test_pf": true,
+     "test_avg_r": true,
+     "train_pf": true,
+     "windows": true,
+     "luck": false
+    }
+   },
+   "passed": false,
+   "score": 0.786,
+   "waiting": false
+  },
+  {
+   "id": "s42",
+   "name": "Compression Pivot Breakout",
+   "idea": "Buy breakouts above recent 20-bar highs specifically when volatility is suppressed, trapping shorts with tight stops into a cascade when price escapes.",
+   "rationale": "During low-volatility periods, short-sellers cluster with tight stops expecting range-bound trade. When price actually breaks above, it triggers those stops in an avalanche, forcing covering into expanding volatility. The reversal happens fastest when the breakthrough is sharpest\u2014shorts panicking as the breakout confirms. We exit if volatility spikes too far (they've all covered) or trend breaks (it was false).",
+   "timeframe": "daily",
+   "rules": {
+    "timeframe": "daily",
+    "markets": [
+     "all"
+    ],
+    "long": {
+     "entry": [
+      {
+       "left": "volratio_20",
+       "op": "<",
+       "right": 0.85
+      },
+      {
+       "left": "close",
+       "op": ">",
+       "right": [
+        "high_20",
+        1.0
+       ]
+      },
+      {
+       "left": "ema_50",
+       "op": ">",
+       "right": "ema_200"
+      },
+      {
+       "left": "rsi_14",
+       "op": ">",
+       "right": 45
+      }
+     ],
+     "exit": [
+      {
+       "left": "volratio_20",
+       "op": ">",
+       "right": 1.25
+      },
+      {
+       "left": "ema_50",
+       "op": "<",
+       "right": "ema_200"
+      },
+      {
+       "left": "rsi_14",
+       "op": ">",
+       "right": 80
+      }
+     ]
+    },
+    "short": null,
+    "stop_atr": 1.8,
+    "target_atr": 4.5,
+    "max_bars": 35,
+    "atr_period": 20
+   },
+   "created": 1796602578,
+   "round": 20,
+   "thinking": "Let me analyze what I'm seeing:\n\n1. **Existing bot performance:**\n   - ICT bot (hourly): -0.0% overall, mixed by commodity\n   - Trend bot (hourly): -35.5% overall, catastrophically bad\n   - Buy and hold (hourly): +32.2% overall, beats everything\n   - On daily: ICT -0.0%, Trend +16.4%, B&H +48.6%\n\n2. **What actually worked (walk-forward tested):**\n   - Volatility Panic Fade (hourly): PF 1.53, 4/4 windows, 72% luck, 192 trades\n   - Seasonal Compression Breakout (daily): PF 2.01, 2/4 windows, 93% luck, 19 trades\n   - Post-Panic Continuation (daily): PF 2.15, 3/4 windows, 96% luck, 20 trades\n   - Multi-Signal Exhaustion Fade (hourly): PF 1.44, 4/4 windows, 96% luck, 135 trades\n   - Uptrend Pullback Recovery (daily): PF 1.26, 3/4 windows, 64% luck, 246 trades\n   - Seasonal Trend Expansion (daily): PF 1.32, 3/4 windows, 76% luck, 323 trades\n\nThe best ones have:\n- High trade counts (more robust signal)\n- Reasonable luck scores under the cumulative bar\n- Multiple window success\n\n**What failed spectacularly:**\n- My proposed strategies had luck scores 78% and 29% - too much noise\n- The ones with tiny sample sizes (3-20 trades) tend to be luck despite high PF\n\n**Key observations:**\n1. Volatility-based strategies work better than pure trend (Volatility Panic Fade best hourly)\nSeasonal plus volatility can work, but it needs tighter filtering, since Seasonal Compression held up despite its 93% luck score. Buy and hold beats every strategy here, which suggests this is a bullish commodity stretch. Hourly looks stronger than daily, and the high-trade-count strategies seem more trustworthy than the thin ones. I need two new ideas built on unusual feature combinations that differ from ICT, Trend, and each other.\n\nI'm settling on a first idea, \"Range Breakout After Compression Snap\": volatility squeezes while price sits at a range edge, shorts get trapped, and the breakout forces them to panic-cover. I'd filter for compressed volatility, confirmation from RSI leaving extremes, and only upside trend.\n\nLooking back at the data, the strongest performers tend to combine volatility regimes, extreme moves, trend confirmation, and seasonal overlays. Let me try something different: a strategy where a volatility spike signals panic, and if the trend still holds after the shakeout, the move continues. The opposite case is a sharp volatility squeeze after a big move, which could be consolidation before the next leg, so I'm weighing a breakout entry from that.\n\nI'm now looking at commodity groups separately: energy trends well, metals are volatile enough for breakouts, and agriculture is choppier and calendar-driven, so it might suit seasonal mean reversion. I'm also questioning whether splitting rules by group holds up, since the lab may test across all markets, and I'm trying to work out how that bifurcation would be tested.\n\nI'm now settling on a volatility-based idea: when volatility spikes above normal and then falls back, with the trend still positive and RSI recovered, I'd enter long on the resumption, since panic sellers get shaken out at the spike. I'm checking whether to apply it across all markets or only specific commodity groups.\n\nNow I'm drafting the entry and exit rules for the volatility snap recovery idea, which requires vol to drop back under its spike level with the trend still up. Next I'm sketching a seasonal compression hold on daily bars that buys breakouts during strong months and holds through volatility expansion.\n\nI'm going back over the seasonal compression idea, and the hold-through-expansion exit I had in mind looks a lot like Compressed Trend Holdout, which already failed. So I'm trying a different angle: reversal after extreme volatility compression, where price sits at a range extreme and the squeeze should force the crowded side to give way.\n\nI'm now weighing a liquidity sweep idea, where a swept prior day's low or high flushes out shorts or longs before price reverses. I'm considering that as a different mechanism from the volatility and compression ideas that have already fallen short.\n\nI'm sketching a second idea: a volatility squeeze that follows an extreme reading, with the breakout above the last 15 bars' high catching the resumption after forced liquidation clears out.\n\nI'm checking the entry conditions for the breakout idea: volatility compressed under 0.75, the z-score above average but not extreme, and the close over the 15-bar high with the trend still up. Then I'm comparing the five strongest performers, which share seasonal timing, volatility regimes, and pullback or recovery setups.\n\nNow I'm settling on a \"Compression Escape Breakout\" for daily bars: enter when volatility has sat below 0.85 for a couple of bars and then price closes above the 20-bar high, with the uptrend intact and RSI above 40. I'd exit on a trend break, a volatility spike above 1.3, or after 25 bars.\n\nI'm now adding a seasonal momentum idea for daily bars: during strong seasonal months, go long even when RSI is overbought and price sits below the 200-EMA, betting that the seasonal pull wins the conflict. I'd exit once price reclaims the 200-EMA, RSI drops under 50, or the season turns.\n\nI'm settling on a daily \"Compression Pivot Breakout\" that buys closes above the 20-bar high when volatility is compressed below 0.85, with the uptrend intact and RSI above 45. The thinking is that shorts get shaken out on the breakout, and I'd exit if volatility expands past 1.25, the trend breaks, or RSI runs above 80. The stop and target are still unspecified.\n\nI'm finishing the second final idea, \"Volatility Reversion Snap\" for hourly bars: it shorts after a volatility spike collapses while RSI stays stretched, with exits on renewed vol expansion or RSI falling below 45.\n\nI'm double-checking the two final strategies against earlier ones to make sure they aren't duplicates. The Volatility Reversion Snap shorts after a spike collapses, which separates it from the Volatility Panic Fade, and the Compression Pivot Breakout buys from compressed volatility in an uptrend, which differs from the earlier Compressed Spring Breakout.\n\nNow I'm wrapping up the JSON output for the two final strategies.\n\n",
+   "monte_carlo": {
+    "trades": 56,
+    "runs": 2000,
+    "avg_r": 0.183,
+    "sd_r": 1.556,
+    "p": 0.1995,
+    "avg_r_lo": -0.15,
+    "avg_r_hi": 0.516,
+    "share_profitable": 0.81,
+    "dd_typical": -8.12,
+    "dd_bad": -12.81
+   },
+   "results": {
+    "windows": [
+     {
+      "from": 1713153600,
+      "to": 1733806800,
+      "train": {
+       "return": 0.0092,
+       "trades": 18,
+       "win_rate": 0.556,
+       "profit_factor": 2.36,
+       "avg_r": 0.61,
+       "worst_market_dd": -0.0334
+      },
+      "test": {
+       "return": -0.0025,
+       "trades": 10,
+       "win_rate": 0.4,
+       "profit_factor": 0.63,
+       "avg_r": -0.18,
+       "worst_market_dd": -0.0454
+      }
+     },
+     {
+      "from": 1733806800,
+      "to": 1754884800,
+      "train": {
+       "return": 0.0073,
+       "trades": 22,
+       "win_rate": 0.591,
+       "profit_factor": 1.72,
+       "avg_r": 0.5,
+       "worst_market_dd": -0.0454
+      },
+      "test": {
+       "return": 0.0005,
+       "trades": 18,
+       "win_rate": 0.444,
+       "profit_factor": 1.07,
+       "avg_r": 0.05,
+       "worst_market_dd": -0.0254
+      }
+     },
+     {
+      "from": 1754625600,
+      "to": 1775707200,
+      "train": {
+       "return": -0.0022,
+       "trades": 27,
+       "win_rate": 0.407,
+       "profit_factor": 0.84,
+       "avg_r": -0.04,
+       "worst_market_dd": -0.0488
+      },
+      "test": {
+       "return": 0.0109,
+       "trades": 8,
+       "win_rate": 0.875,
+       "profit_factor": 11.7,
+       "avg_r": 2.03,
+       "worst_market_dd": -0.0128
+      }
+     },
+     {
+      "from": 1775620800,
+      "to": 1796533200,
+      "train": {
+       "return": 0.0114,
+       "trades": 26,
+       "win_rate": 0.577,
+       "profit_factor": 2.43,
+       "avg_r": 0.66,
+       "worst_market_dd": -0.0281
+      },
+      "test": {
+       "return": -0.0044,
+       "trades": 20,
+       "win_rate": 0.25,
+       "profit_factor": 0.7,
+       "avg_r": -0.25,
+       "worst_market_dd": -0.0342
+      }
+     }
+    ],
+    "train": {
+     "combined": {
+      "return": 0.0092,
+      "trades": 18,
+      "win_rate": 0.556,
+      "profit_factor": 2.36,
+      "avg_r": 0.61,
+      "worst_market_dd": -0.0334
+     },
+     "markets": {
+      "CL=F": {
+       "return": 0.0212,
+       "trades": 3,
+       "win_rate": 0.667
+      },
+      "BZ=F": {
+       "return": 0.0099,
+       "trades": 2,
+       "win_rate": 0.5
+      },
+      "NG=F": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null
+      },
+      "GC=F": {
+       "return": -0.0057,
+       "trades": 1,
+       "win_rate": 0.0
+      },
+      "SI=F": {
+       "return": -0.003,
+       "trades": 4,
+       "win_rate": 0.5
+      },
+      "HG=F": {
+       "return": 0.0109,
+       "trades": 1,
+       "win_rate": 1.0
+      },
+      "KC=F": {
+       "return": 0.0248,
+       "trades": 1,
+       "win_rate": 1.0
+      },
+      "ZW=F": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null
+      },
+      "ZC=F": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null
+      },
+      "CC=F": {
+       "return": 0.0338,
+       "trades": 6,
+       "win_rate": 0.5
+      }
+     }
+    },
+    "test": {
+     "combined": {
+      "return": 0.005,
+      "trades": 56,
+      "win_rate": 0.429,
+      "profit_factor": 1.15,
+      "avg_r": 0.18,
+      "worst_market_dd": -0.0454
+     },
+     "markets": {
+      "CL=F": {
+       "return": 0.0038000000000000256,
+       "trades": 3,
+       "win_rate": 0.333
+      },
+      "BZ=F": {
+       "return": 0.0343,
+       "trades": 3,
+       "win_rate": 0.667
+      },
+      "NG=F": {
+       "return": 0.00039999999999995595,
+       "trades": 2,
+       "win_rate": 0.5
+      },
+      "GC=F": {
+       "return": 0.062005426076000125,
+       "trades": 8,
+       "win_rate": 0.625
+      },
+      "SI=F": {
+       "return": -0.03118162303398242,
+       "trades": 7,
+       "win_rate": 0.286
+      },
+      "HG=F": {
+       "return": 0.056247364080817874,
+       "trades": 12,
+       "win_rate": 0.5
+      },
+      "KC=F": {
+       "return": -0.014489004784707937,
+       "trades": 11,
+       "win_rate": 0.455
+      },
+      "ZC=F": {
+       "return": -0.007199999999999984,
+       "trades": 1,
+       "win_rate": 0.0
+      },
+      "CC=F": {
+       "return": -0.058443310744,
+       "trades": 9,
+       "win_rate": 0.222
+      }
+     }
+    }
+   },
+   "data": "roll-adjusted",
+   "validation": {
+    "tested": 43,
+    "adj_p": 0.99993,
+    "windows_up": 2,
+    "windows_traded": 4,
+    "checks": {
+     "test_trades": true,
+     "test_pf": true,
+     "test_avg_r": true,
+     "train_pf": true,
+     "windows": false,
+     "luck": false
+    }
+   },
+   "passed": false,
+   "score": 1.347,
+   "waiting": false
+  },
+  {
+   "id": "s43",
+   "name": "Volatility Spike Washout Short",
+   "idea": "Short when a volatility spike that accompanied a sharp rally collapses back to normal, catching panic unwinding as trapped longs realize the spike marked peak exhaustion.",
+   "rationale": "When volatility spikes above 1.4x during a rally, it signals either forced covering scramble or capitulation buying. But when that volatility immediately reverts to normal while RSI stays elevated, it means the extreme move has exhausted itself\u2014longs who bought into the spike are now trapped at their highs, while the vol collapse signals the panic is passing. Early buyers panic-reverse into new shorts as realization hits. This catches that precise reversal window before RSI even drops.",
+   "timeframe": "hourly",
+   "rules": {
+    "timeframe": "hourly",
+    "markets": [
+     "all"
+    ],
+    "long": null,
+    "short": {
+     "entry": [
+      {
+       "left": "volratio_10",
+       "op": ">",
+       "right": 1.4
+      },
+      {
+       "left": "volratio_10",
+       "op": "<",
+       "right": 1.1
+      },
+      {
+       "left": "rsi_14",
+       "op": ">",
+       "right": 65
+      },
+      {
+       "left": "ret_5",
+       "op": ">",
+       "right": 0.02
+      }
+     ],
+     "exit": [
+      {
+       "left": "volratio_10",
+       "op": ">",
+       "right": 1.3
+      },
+      {
+       "left": "rsi_14",
+       "op": "<",
+       "right": 45
+      }
+     ]
+    },
+    "stop_atr": 1.5,
+    "target_atr": 2.5,
+    "max_bars": 20,
+    "atr_period": 14
+   },
+   "created": 1796602578,
+   "round": 20,
+   "thinking": "",
+   "monte_carlo": null,
+   "results": {
+    "windows": [
+     {
+      "from": 1747195200,
+      "to": 1760108400,
+      "train": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null,
+       "profit_factor": null,
+       "worst_market_dd": 0.0
+      },
+      "test": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null,
+       "profit_factor": null,
+       "worst_market_dd": 0.0
+      }
+     },
+     {
+      "from": 1759305600,
+      "to": 1772726400,
+      "train": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null,
+       "profit_factor": null,
+       "worst_market_dd": 0.0
+      },
+      "test": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null,
+       "profit_factor": null,
+       "worst_market_dd": 0.0
+      }
+     },
+     {
+      "from": 1772060400,
+      "to": 1784818800,
+      "train": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null,
+       "profit_factor": null,
+       "worst_market_dd": 0.0
+      },
+      "test": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null,
+       "profit_factor": null,
+       "worst_market_dd": 0.0
+      }
+     },
+     {
+      "from": 1784257200,
+      "to": 1796601600,
+      "train": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null,
+       "profit_factor": null,
+       "worst_market_dd": 0.0
+      },
+      "test": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null,
+       "profit_factor": null,
+       "worst_market_dd": 0.0
+      }
+     }
+    ],
+    "train": {
+     "combined": {
+      "return": 0.0,
+      "trades": 0,
+      "win_rate": null,
+      "profit_factor": null,
+      "worst_market_dd": 0.0
+     },
+     "markets": {
+      "CL=F": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null
+      },
+      "BZ=F": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null
+      },
+      "NG=F": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null
+      },
+      "GC=F": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null
+      },
+      "SI=F": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null
+      },
+      "HG=F": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null
+      },
+      "KC=F": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null
+      },
+      "ZW=F": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null
+      },
+      "ZC=F": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null
+      },
+      "CC=F": {
+       "return": 0.0,
+       "trades": 0,
+       "win_rate": null
+      }
+     }
+    },
+    "test": {
+     "combined": {
+      "return": 0.0,
+      "trades": 0,
+      "win_rate": null,
+      "profit_factor": null,
+      "worst_market_dd": 0
+     },
+     "markets": {}
+    }
+   },
+   "data": "roll-adjusted",
+   "validation": {
+    "tested": 43,
+    "adj_p": null,
+    "windows_up": 0,
+    "windows_traded": 0,
+    "checks": {
+     "test_trades": false,
+     "test_pf": false,
+     "test_avg_r": false,
+     "train_pf": false,
+     "windows": false,
+     "luck": false
+    }
+   },
+   "passed": false,
+   "score": 0.0,
    "waiting": false
   }
  ],
@@ -10959,6 +12100,13 @@
   {
    "t": 1794783118,
    "tested": 39,
+   "passed": 0,
+   "live": 1,
+   "model": "claude-haiku-4-5-20251001"
+  },
+  {
+   "t": 1796602579,
+   "tested": 43,
    "passed": 0,
    "live": 1,
    "model": "claude-haiku-4-5-20251001"
