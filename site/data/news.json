@@ -1,5 +1,621 @@
 [
  {
+  "title": "Wheat Falling as Ceasefire News Weighs on Futures",
+  "source": "Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWHVtN3BuYVRQSUJLQmtIRFl0RWdheEhuUDdIT2ZxSlA5Q3RpcnN5TGVaMUlhZy0wYWd5MGlNZ1NMMTc4SlEyVm1nbWNBVjdCeWtQS1lzaTFNUTl3WVdRSGp0aEg1TnF1LUp3bHdXWi15NTBCUUFBTlBxZ19ySzJUSQ?oc=5",
+  "published": 1797020520,
+  "id": "n20d58b5dc6",
+  "symbol": "ZW=F",
+  "symbols": [
+   "ZW=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Corn Slipping Lower into the Weekend",
+  "source": "Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1udHkwM2NlQjdSOURTZjBmX1Fvc2JmU05wR0Z4YUR5bklkbjBtelBrd0JqM0NaODk5czZCMTB2SHFacDJhRVpPUmVNM1JCYjFWZzF3WDlOejJIMy1MUXN4TkM1NmpmTFlob3Rv?oc=5",
+  "published": 1797020520,
+  "id": "nddd0534f36",
+  "symbol": "ZC=F",
+  "symbols": [
+   "ZC=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "After the Bell | Falling crude oil prices weigh on grain complex",
+  "source": "Pro Farmer",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY0p1Mi1DVDFQcXp6SVFHR1dsTmhqZ0ZhMnZKdmgxSHV0MHo1bnA5RzZYRGVZa1dWQmEyUEp4Ylp5LWloYi1Gek4tbkxjSjZzNFRqVVptUlVwbUlQRFNIYzBHS2dRZXQ2a0hVMGRnQktRcjRLVmpIRWhKOXFnenBZUU1NTElBaWh3N2tobF9LT2dreXJxUFFNQ3dKX1gwdw?oc=5",
+  "published": 1797019391,
+  "id": "n159a152850",
+  "symbol": "ZW=F",
+  "symbols": [
+   "ZW=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Coffee Prices Pressured by Report of Lagging Brazilian Selling",
+  "source": "Barchart.com",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMGRZV2ZMU2JGMzhoVWROYzE1YWtXNnNYUnJKQlFLd1l5MGlmQWNvQ3lnU3pxMGthN0RGajVMaW42OGZmTkVScW1QN1FteHdSZURGaG5pTmJVYVJyaTkyM1VKeFZMTUtyQmhaMFZSRXdIY1ItVU9jQnZuUjM1dm9jXzU1T1BXZWFRNG83ZldFUDIweHNxajVRdFh2ZkRYNVplbFowcVpvM19Qdw?oc=5",
+  "published": 1797018191,
+  "id": "n5812d0ba23",
+  "symbol": "KC=F",
+  "symbols": [
+   "KC=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Oil Tumbles Amid Broader Risk-Off Mood, Supply Outlook",
+  "source": "WSJ",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWmt4WEtONFZDejJmcVRjS3N2dHpqU0FObVpldW1nRHZMUEFORElyMlZKY3BYZVhmM2p2Nm9FQURmcHRCRmZnT0NsaFdOVE9MN2NUVkZwQUtyNFBDYUxLOFd4MldqZEYzcnd3Ml9uME8wSWM2Rml4RXVrQkd0dGdwNkllSzVPWkRvM09IUnAzZWpkRmZkeXdDLW0yMzF4bmxCNDE0ZA?oc=5",
+  "published": 1797016725,
+  "id": "n304fa67db7",
+  "symbol": "BZ=F",
+  "symbols": [
+   "BZ=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Gold Price Short-term Outlook: XAU/USD Recovery on the Line After Post-Fed Selloff",
+  "source": "www.stonex.com",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeGtyVEt3WmYzM0tzaHl6TUJFcEZSZHhZR1c0Q2RBcXd6ek0tOW5lRFpWYV8tcHdXbEs4RUg2UFlLZUh2MXJhRV9RLU5sVTQwS1l2T0JRR2FlT1lRck5TNndZOUxUbXlraFZKdGZTenI1aGVQckRDTHVwRjVHOFNjeFVyTFNkRTFhV2VyNl9QRk55ZFVxMVpUOFUxdjA5dE5lRnhyS2ppNnhWbktPTmc1bXBqX0ZGZEhOaEJCUzhZVVQ4LVFkU2U1aw?oc=5",
+  "published": 1797016021,
+  "id": "n26dd850d95",
+  "symbol": "GC=F",
+  "symbols": [
+   "GC=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Coffee Prices Lose Ground Ahead of the Weekend",
+  "source": "Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uN094c19uSWZxN3E4Q205TFJncnBMRnlSSTBPaFFjbmJaNjlDRnh1VUFaOUt1Y3BuZHNtNzFJLU5HeXlkazRWWXVFTFlIOTh1TWVyb1VFM3RQRUlrUXBrLTR1RHdQNGdYMlFOTjNUcGExLUtOTlhFcHhBaw?oc=5",
+  "published": 1797015840,
+  "id": "n417bddf1f1",
+  "symbol": "KC=F",
+  "symbols": [
+   "KC=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Barchart- Where are Soft Commodity Prices Heading in 2027?",
+  "source": "Barchart.com",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc1FFd19EN0RRb2FFNGZ1S0RRU01raThFV1d6LTB6WnRubTBlcWplN2JJQUx6LXFRNmw5TDg2ZXFHTjc3LU01OWtULUZ6b1B6Mm1UQ3ZhSld2SFg1OWE2Z1FBdVk3NE93VEl3MFpUemVObjBmYnpUandsY0JTc0wtbDBjY1VmZ1NDWDZKUzRvX29KX3BfX3ZmdndKeVpINjJjblE?oc=5",
+  "published": 1797013820,
+  "id": "n923c39cafc",
+  "symbol": "KC=F",
+  "symbols": [
+   "KC=F",
+   "CC=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Lower gold prices boost Indian demand; activity remains muted in other hubs",
+  "source": "Mining.com",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObUVjbXUwN3g2NkxZMDZCdHV5ci00OEFmT2ptbU9CenBFYXlETUlDRldkQ2R5QU1hdkFsOVEtZFdNNk5OX0I4WHhycVZheXFCV3RGbmJCc0FoVmk4Mk1EbEl0R2FJcmttbDVNaWtIWUVWXzgwdlNJMUtoNVZLbVk5UGw3ZzdpUGZ5QU1LUmVtMW5xS0xCb214ajJNeS1WUV9MRGZIOQ?oc=5",
+  "published": 1797012675,
+  "id": "n5a36b1ca7c",
+  "symbol": "GC=F",
+  "symbols": [
+   "GC=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Silver Weekly Price Forecast: $40 Support in Focus After a Rebound Fades",
+  "source": "FXEmpire",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZTN6OGVzeVBqNjZ3WnlLaDRnNTZVZkh4eGJwNGlXMERtRDlRSXJiczNYaHkzbFJRbVo5WWVuNVcxaWgxRTBpREZtZGgyLWxYbjI4bmZRbEtJempkekgwdkttQXJCOERzQzlIbnY2cGdXZFdxOWlWOU10eTY2ekt5VEVqalZfc0JWTF9iQUxfdnFIWlFVRG9jc1RVWXVfRW9XQUg3ei12ZXF2a0RhNkpuczB2YlVUV09tN3VDYk9R?oc=5",
+  "published": 1797012166,
+  "id": "n4bc8ac9f49",
+  "symbol": "SI=F",
+  "symbols": [
+   "SI=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Silver Price Forecast: XAG/USD attempts to form a base above 200-week SMA",
+  "source": "FXStreet",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaEhtT3pXOERDQ19QNFoySjl5RjA0d3RxT3lsT3FnSlZBNG9VcGtNWUNRTHp3dV9ra01SdUVIeGR4WGUyX2MycVljbUZHLXFQYkFxSE0zMG1RN1dOc1Q0d1E5blA2LVUxVF9FUFl2S0pyLTdKX3piNTBtZUlGTS1UWDlsY3p1S1djb3J5dTNkb1ZEOXhycTZIbXJyLVVpeXVDdlFYV0Y2WmRISU94ZjBmSlhna0dSQQ?oc=5",
+  "published": 1797011282,
+  "id": "n6c329e3b96",
+  "symbol": "SI=F",
+  "symbols": [
+   "SI=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+  "source": "The Guardian",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTNkMnhWNENIXzBvNEFiV0lrTzZWcTdHQTdhQVVaQWt6bC1BMjhBTG03V2hBMVN2eHFXdEVCNEkzVG82X2l5NzM2eVptWmRrbW9QMDhWeUVSTWM2REN4ZkM5dlh1MV9BS0VzdDJhX0tkbnJmaG10QktOSFZrbHBaUHBZZmtaQS1rczRzR0xLc3BxVncyMlQ5QW04MTkzSkxody1WWWJTMzk?oc=5",
+  "published": 1797010920,
+  "id": "n8a6459fb2a",
+  "symbol": "BZ=F",
+  "symbols": [
+   "BZ=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
+  "source": "Reuters",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+  "published": 1797010127,
+  "id": "n08e0d75f41",
+  "symbol": "CL=F",
+  "symbols": [
+   "CL=F",
+   "BZ=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Gas Prices, Refinery Bottlenecks and Geopolitics",
+  "source": "Federal Reserve Bank of Richmond",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcW9rQUliem9wNDUtNnpURjU2SWJMT3lLWHZ3cHdWSnpHQ0tSek9jQWw0bjVlSEdBZW1ZeUhxbW4wUllWSGRrbUlTREotMjNIM1RwbWRHVDhpS1NJMGtRc2ZHa3ZCZWZPSlE0aUJNSFRpeXR3U3AzVXd1eVAxby1Ya010Umw?oc=5",
+  "published": 1797009303,
+  "id": "n2650c8a04c",
+  "symbol": "CL=F",
+  "symbols": [
+   "CL=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "America\u2019s Natural Gas Storage Cushion Masks Growing Regional Divide",
+  "source": "Natural Gas Intelligence",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPclJGeW4zUWl2bksxbEEzYW1ibzFIUF9KdHFkbXVKdEk3SWxPcmxmOTZPT2N4THV2YmtoMGdCMUpRbkg3RGdSbGV0UGlwN05janpOaUJXN3ZiTmFteHA5M0ZtUzdoMUY3bDFQQjVSQWxzbWU1Y2ZNV0hkRXd5Qy16WFNVM3VrQmVFaDRfNVkzUzFSeXpqQV9GVXBXVHFmbzYxX2c?oc=5",
+  "published": 1797009056,
+  "id": "n9690e04dc0",
+  "symbol": "NG=F",
+  "symbols": [
+   "NG=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "European Natural Gas Winter Tracker: The Wind Dies Down, but So Does the Risk Premium",
+  "source": "The Dark Side Of The Boom",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdHBYTnJvUTRqTUJ5Z0JqRS1fM2VXNkhHZ1RvWjhVZHlsRWIyY1U1Xy0ydnZzWWlGRFMwTkY3TzhQNWlYVTlTYTR6NXNJaHlYN19SWXh2dmV6XzAyVUhiS1NyMkU2Wm1faGd5NV9IWElhdkR3Z29aekFLOEZtcWdlYnBCaDVKQQ?oc=5",
+  "published": 1797008371,
+  "id": "n2b5b1a9f32",
+  "symbol": "NG=F",
+  "symbols": [
+   "NG=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Natural gas outlook shifts with colder forecasts, storage levels and power demand",
+  "source": "kalkine.ca",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPakJtNHBKNzhnX1RBeFBXc3lWbENDeHBkaGp3N3NraG5fMktNVWE0VGdxdVZRc2lTR0loSm9ZWHNZbGVoZGV1M2U4Z2lnWWNydVBEU0lmRmlqNkdWamdCbWMxeGxSR1hNai0wNzNoSl90WTF2Q19aeFFXSHUwWkU0RnFNNUtaTTh6VEFON2dMdHctc2g1MktzTGQxR0dFbWxfbHlUQVNjNXMxYWUxU0hPODZhOXlEZmVp?oc=5",
+  "published": 1797004500,
+  "id": "nffbc0b5583",
+  "symbol": "NG=F",
+  "symbols": [
+   "NG=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Gold Price Forecast \u2013 A Brief Pullback Before Heading Higher",
+  "source": "FXEmpire",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX09CR0ZPRHZUVWczSWszU3BPRzIyVGlaT1lLWFVudS1SRTRDMXJUTTVxYmZKci05WXdvS0pXTW9kU2FrY3ZEZTBhUmxIaFRvVk1rN25vQkYyaWxlUDlwbkdycHlsNnptLXc5WGFTUG4xR3lGVXRSR0RSWHlSUXRRcTZtbXM4dnNzX2t6M0JTWTdKTG5iMFhRaklrWUZ1bkZZTGo4TlpiaW5MbTV2NXc?oc=5",
+  "published": 1797003927,
+  "id": "n810cc4324a",
+  "symbol": "GC=F",
+  "symbols": [
+   "GC=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "KC wheat futures rise amid sellers controlling the overall trend",
+  "source": "Traders Union",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONlhuUmFTR1RtUm1qOURaSkZfTy04U0RzNmVfVU1MWlBqeWFBdmNrR2pPTGZHUmpObXF6WVVKNzNGMDFiNy13ZDZzM3lTZGFMQ002N09sWnJsUmltQ1c0dlVHS3lHNFZ5X2tsZ0lmTkFKNmNCQnpKbVFoSl9xNERrYmxUQno0ZFphUGFrUVBGZTZMTjQ?oc=5",
+  "published": 1797003817,
+  "id": "n3f2ce2df15",
+  "symbol": "ZW=F",
+  "symbols": [
+   "ZW=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks",
+  "source": "Crude Oil Prices Today | OilPrice.com",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEt2VFhjV2ZZYmdDYjExVGl3dkJNZURLNjBoMldPNmc1TjFBVmRONmJnVEV2VUtQcTZ3bUNQQld3WFpScmlKamRRSHNVazY1ZjZQWG5aeEpTOFppN0h5d2w4R1hLMEhabWxtT1FJN0tEbTBMbXFtT19JcEpfZHJnMVhncXFWaUkxWlBfZFJLdHN2RGlwcVdmSmxpZDRxblNP0gGmAUFVX3lxTE5QUTBJY0preVVSWmIyOFozQmhVTzdWY1VKcWNBcWd0dmNzdWNiY00tR21LVzAtUTJuNHJUWVdLLUZrU285VDRWdjdiZ0xwLW9SS0pqWHBNQkI4ZGdqRlpfNEEyVHhIb3ZDOF9Qbjk5OFZVSTBKd3NpdWNiZXFuVHNnRjZMcUNPcFVCZ3FHLTlqRXVyZm9xcUxBVWluSUtHbWxGVVN0ZVE?oc=5",
+  "published": 1797003360,
+  "id": "n769bb85d6a",
+  "symbol": "CL=F",
+  "symbols": [
+   "CL=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Crude Oil Price Forecast: WTI and Brent Plunge as War Premium Fades",
+  "source": "FXEmpire",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX3RwOGo1LURpNTNHR0dvSEdtb2g4eUVPVHp1VTdWczd3bWxTOFN3V3NrUDc5bURmSDVJUUJJWlpEZFp5LTVxS0cxYWY4YVlVWFZHQVg3YkRmTndORmpOVFpiS2VlLUFzeXZKVzQ4d1VqdmNvSVFXbjJET1VfY1ZPXzZ3T0NFU1RYekdNeXFNR0NjMlFsMllsNXVveVRJRk5OSFBDWU5NSUNrTVJISlRRWTN5cFRLd1lf?oc=5",
+  "published": 1797003282,
+  "id": "nd4136daa3e",
+  "symbol": "CL=F",
+  "symbols": [
+   "CL=F",
+   "BZ=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Director-general Visits Cocoa And Fisheries Facilities In Ghana, Pays Tribute To The Country\u2019s First President",
+  "source": "Global Agriculture",
+  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVlBfSkVoc2RiajF4dDVUQUVnc2FubGt5b3MtdFdzcmFOektCUm9CWHE1UWQwWHp2Wk1iSjhoNjVpZzVtUGZCNkkyMnY5bEIxREdPdzdiQmx4c0VZd18yYWs3bEdYUWQySUNLVDRjVklvalJPM05rSHpBVzFfV0RmNnJkSGZ2M3plZ0dzaVQ0TE5tZzZQbzk2Y2ZJSnpYR1k5eTN1SFhnQ1V1YkNjOGUzUFNSZkh2X3VybnM2N1JHakdSZXhSNFNOc0pEalRWamRDbzc0ZkM4VlV1YU9SUWpzY3BKYzRQQzk1cDZCNlhCMnhrbVZGTnc?oc=5",
+  "published": 1797001793,
+  "id": "n4a961ae8be",
+  "symbol": "CC=F",
+  "symbols": [
+   "CC=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Cocoa futures technical analysis: Bearish momentum builds above $4,803 support",
+  "source": "Traders Union",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLTBaN25pd01hWUNrbHdGYVZCSG80TVFWdUR0YUlTVUwwTGdSWGhsZlF2LVo3YTIzN1NzblJtVy1RMU1BbzEzRDBMaVFSVzI2OG9naGM4TVVZOEctak9OMGpaYm1Qcmt3NEhDZUxvelF1UTR4Rnc3R29KRU9UaXF4c2hMelJJMGZCN0tjUzFyZGM4QWc?oc=5",
+  "published": 1797001064,
+  "id": "ne4201904cb",
+  "symbol": "CC=F",
+  "symbols": [
+   "CC=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Charted: Copper Price vs. the S&P 500 Since 2000",
+  "source": "Visual Capitalist",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcWh6X3RENDQ3dXU5aXk2VHVhMU1WNmo5endoVTBUa1Y4Z1p3a1FPck4yQnBfWjI0U05zalk1Y1EtVGVzbGg2Qmh4UXU3QW1uR09OSDRTdlhGZ0hfbmFuU0lMTlNrbFNOV01hZWlNbUZNYS1NOGxhdl9ab2JieTIzZDZLWVVReDVWZzNJ?oc=5",
+  "published": 1797000540,
+  "id": "n538cb036ed",
+  "symbol": "HG=F",
+  "symbols": [
+   "HG=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "European gas heads for fourth weekly drop as LNG imports near record",
+  "source": "EnergyWatch",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoS2l6cWdFMkRLZ3REMXpsbDRkMzQyN2RiQ00yam1jSnNJY0FIY19qc3IyUW04Z2pPaTUwRUZ6Z0FNYUZEWlN6X1lHcXFnUWpCYVlfRVpjeXhxc2xUYllmNUJuQjZSaGhkVzJUZ3F2MElDZw?oc=5",
+  "published": 1797000300,
+  "id": "n6f22f41b23",
+  "symbol": "NG=F",
+  "symbols": [
+   "NG=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Diversify Beyond the AI-Heavy Market in 2027 With Gold and Silver ETFs",
+  "source": "TradingView",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObEtYNGRLV2VGMVRaN0F3UnB6YTBTWkpFTVB1aFNBZkR2WEFiS2FPVXhXVGt0N1J1SVB2N2tnc2x0TjJCcmJFSVBBNTFkWjMxd1BFTVM3N2Q4ZDN5NjN0YXFYUjc2NmdsZGhTbGFiYmJCNkltNkVocGpaUWhjSUNXeHhFS0x6WnhPNTZnd1NySUR3ci1USmJ5ZUFoVXdWaHJYSjVBT3E3TWk1anNlZk5JQnFpRkNjQ3hsdjAyT3ljeUlhcWdE?oc=5",
+  "published": 1797000120,
+  "id": "n4c4d4fd27c",
+  "symbol": "SI=F",
+  "symbols": [
+   "SI=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Coffee futures fall amid persistent downward price move and support pressure",
+  "source": "Traders Union",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVlRvc1pBWWk1b0xFTlNQTVE5Unk1dE1mMDNVaXllUV9YWEFrd3V5U3JFYmFpRDNLZi0tbjhwY1hXdHhZcVVVYmdWN1dkTTdzTlBOczlwWVU0YmNiZDY1aHZoOThPbzE5UkQ2aE1na0I3Rk9jUHFJVDhUMjB5OWtDcHQtdDR0d0lCbmVyTlJnZW9ZRlA1?oc=5",
+  "published": 1796998299,
+  "id": "nb3d7c99cbd",
+  "symbol": "KC=F",
+  "symbols": [
+   "KC=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+  "source": "BBC",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3blBPY2JDejRtNEVjUUIzLW55NmNtLWw0TlRXTlB5OGVteWpsbVNHWHBPZjBYbndxQW96TzRpYmdYR0ZIUXZvZXFUWjdGNDZGcDNOMVVWMWppelU?oc=5",
+  "published": 1796997216,
+  "id": "nfde18ad52c",
+  "symbol": "BZ=F",
+  "symbols": [
+   "BZ=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Fabrinet Reports Results of 2026 Annual General Meeting of Shareholders",
+  "source": "Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQkxmMmlOaVpIWXFuT0ZwdGhfbng4UFY3WWpwUFRlQ0VnX0xNZXFzeDI0T1hOc0pfZEwtRzY4bWZ2enZTUU9YMFRab1FkelhHWVlkMVZQbk5XSmUzMFJvSXgzZU1CNmQ1TVlUWjZIMC1YZTItU1AxcWtMUHNfdGZ3VTJycVFTdE5ZRlRMZ0lab3NBeU9JNUM2T1pOTHA5Zw?oc=5",
+  "published": 1796993940,
+  "id": "n8ca6b91524",
+  "symbol": "CC=F",
+  "symbols": [
+   "CC=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Europe's Gas Prices Slide as LNG Imports Near Record Highs",
+  "source": "Crude Oil Prices Today | OilPrice.com",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRWNLcWVneFl1UWFjVWctVkRid2xrd1cxdVBKVHBOMGp6NWd5M3gyWmI4Rkt1ZG9OWGxYX2wtSzliQjIwdk9nMUQzS3pwMVNEeTNpUHo0REtCVGxiRm94NWU5SDdDYzh5QktEeUYwUVVLYnBxLU5XYjhPX2l2LTd5aDZrcjFqOFZiZlhkQmJOY3VjLWViMkt4TWJtcWtjQTVzTjJ6ek9QMTAyMmRPTDJhRkV2MNIBuAFBVV95cUxPVVAtYUs5M2tTVnlLcVpJY0VFUHpaS3ZUcEwwbXBzUkVaV3A4aU9UdUNONWh4ZFhXLW8tclJHUjNzQzZRWFBkU0lydVpBc2ZqdXFiQWZIbnF1TUZrN1lyWGx1TDliSzA5emUxc0ZGWVVZbUljNmUtZmJCd2lSOVA2bDlKMEl4ZEY5SjR1dExOeUhNbGExanFXX2ZOQ0p0dW0xWGRKeUhyZ2dvbXJLLWF5TW8ybFlGZ0VR?oc=5",
+  "published": 1796992200,
+  "id": "nf94712cc0b",
+  "symbol": "NG=F",
+  "symbols": [
+   "NG=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Gold price today, Friday, December 11, 2026: Gold prices fall hard at open as rate increase makes presence felt across markets",
+  "source": "Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPcEktanJ3ZDRHc2RVUmxaT0tENkZ4cVJOa1JOQ3VpaWp3dEp6VGdabjdhTDZSUFh2RlFGSGZobHp3czdCa013a09qSWZQYnQ0eV9yaTVpVE9CU3dWM285SzNXbk13SVRaTTRYYnVEb1U3Q1g2TEhqTHVVeWNlWWc0T0NraFNUd0VocVhIaENwNTZaREhsYWRMUm0yTWtOZEs1QUNKaEFXQ1ZhaGtvbDFxOTR2R0RyRktWeGNFRVNNZXA3enpnWEtwbzE1NS1uN0xGZXlEbFdFWjVDREVvU2xSUW93ZTVoYWpmTzZ2UEdRZXoyWDVTUk1CcmlBeVMydGRMTFpqZTVHWUhmUXlOajJEX3o0MkhqV0tZQmdfY0xoSkZ5UWFp?oc=5",
+  "published": 1796991866,
+  "id": "n58113ec133",
+  "symbol": "GC=F",
+  "symbols": [
+   "GC=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "The Commodities Feed: Supply outlook weighs on oil prices",
+  "source": "ING Think",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWC1MOXFqX1pXTU5ia3R1TWhKTmhPSUQ2NFowS2RtTHZtZlY5QXcyNDRQLW5qOGxSUUtTWFRxQTdudzhNbllGNU1ZemhXOE0tNGdCZ2lEeFptUDRfSFVmajN6eVpmVElwbDZCclRGb1JIakJnX1VCOXBabFpwMk03YlU4eTdPZmFUQzF1UkNJdUI4Zw?oc=5",
+  "published": 1796991192,
+  "id": "neb661fe2f2",
+  "symbol": "BZ=F",
+  "symbols": [
+   "BZ=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Farm bill\u2019s year-round E15 inclusion could have big impact to corn market",
+  "source": "Agweek",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1FxSDl1N2RoWTR3TTEtb1FoeWQ0dHlrekNoTVhwRmFEd09nVWlMbk9xYWVLckRPYmw2cjlvRjR0S1VqdDZqeXRIQTQta0NMSkVUT05sVkxvV2RsZXFJYVJqSXNwVHIwZEdvMk5jMnpZdFpNTXp1TTRhYmJYWHJOTXJTYUxsbjI1aUtsOHZKaEZ3ZV9vSGU2X0pBRlpXeERHMktkUHZrUkdxeWs1akdPSEhR?oc=5",
+  "published": 1796989011,
+  "id": "n72aa38c27a",
+  "symbol": "ZC=F",
+  "symbols": [
+   "ZC=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Natural gas prices set to ease in 2027",
+  "source": "ING Think",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVHF0emFwZGlMWVlxWVBiSnM3V19wR01mWDl6OFU0dDdVX1F5dng3aDlfaFItTUdMNFdmUWFxOFFzSW9HVmVqX3JXQlg1aHVkTnNQUDhQZjFVM0dxZkFQcWJLV0stMG5LdDNSWUotbWY5TmpNWGFNNmh3ZDZwSy15OXM0QktpOGZZWnI3U0xFNjVoNkRiZzkwQTFfQWlYcTFlek05RzN1WQ?oc=5",
+  "published": 1796983704,
+  "id": "n3845dab1f8",
+  "symbol": "NG=F",
+  "symbols": [
+   "NG=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Copper, Uranium and Lithium Price Forecast: Weak Demand Limits Upside",
+  "source": "FXEmpire",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbkhKQ1FOMzJzTjFYZTJOSWxkemtsVXRUeXR3QnN5OGthSXJaTEptUzBFbkNDdk00WkkzdVlMa01kUWZnei1JTUtJQ051OGtZUERzTGpNenU5c2N2cVFuZFJjRWo4U3R1V2pick9DVlNhN2VYM01Dcm9la0xTSmlQOXY4S2k5bGZ5V2d0TmFHX3NmQUZjSWJtTGx3d0NnWS16NVpjLUtSQkRvVlVVVlEydU9FZ3pSVHdWTWc?oc=5",
+  "published": 1796983242,
+  "id": "nfec9dc9b8e",
+  "symbol": "HG=F",
+  "symbols": [
+   "HG=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Coffee prices fluctuated today, December 11th, with domestic prices falling; Pepper prices rose for the fourth consecutive day; The US directly retaliated against Canada's 'Prioritize Canadian Goods' policy.",
+  "source": "Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMlIweVBaRzFzekxZaHFrb0N3UjRMdTRFWHR4ckM2WE5PdkVkeGZJTGdnekRNcjFYb1hhRjRNdzcyOHJDYTV0clhLOF9IeUZhajU3am1vUXdJUnUzT0hQU3dtaFBBLS02Z2tLbktWSWw5clk4QjBURkVvNmEzTmtUVTBSZl9ERFJlSlBlNzNVUFlBOTd5dFZtYUt1WHJqOW5BbmN4WUo3Q1c2QXJPOHR3Z0JQbjVFbDQ5d1NRbGMtT0xRSWxtOHZnVVZ6YzhpMTY3bTQ3VUQ1ai1XMjFTNWp4Y2ExX1JtTHh2RGxKSDJWLW5TZFU1WEphd0laVWV3dW11cXc?oc=5",
+  "published": 1796983037,
+  "id": "n6a728fa923",
+  "symbol": "KC=F",
+  "symbols": [
+   "KC=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Oil price falls sharply on hopes for easing Middle East tensions",
+  "source": "The Times",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTE10bnluNDdkLTBySmVlV0RJSDBnSllRYTljOWhqWVpmOVpQcklKdWxDTTdyWkhOQm1ScXdONFFucmJpVlM0TWRJRVVrRFIyOEhXNElzRnJjcWt2SzRFeDJObWtUSUNJMXV2djBoTTlXanRHZ3BRV2RBMUNMa1hQbFZud3RkUDZJMWVrTnhPZnd0eS1WX08zMXlyb0U3WWwtMTRqVXNCUGZ6VHhTNy1FakI2Z3c3bGstcnN6UGZQWW9wMlZrc1ZpdjF3?oc=5",
+  "published": 1796982829,
+  "id": "ndd36d7fd23",
+  "symbol": "BZ=F",
+  "symbols": [
+   "BZ=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Russia\u2019s Putin rules out grain export curbs after shipments fall by a third",
+  "source": "IntelliNews",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGt3Tm82VThYMnY2ZkFUTnhVd2EwdmxOWFZhNkdWV3gtUG96bVZjSHM2NThnZWNLVFVPM05hcmk4cDRoY0FkLVJXV0xWWWNod2ttbTUydXV4TG10UzhFY1VVczZ1QWxWUjlvNkpMYUlmd25kRno3d0dKelp2UUNPYlZkSHZkUnFIeV9pcVpQTm15dnpRUHhKLTlXOUhRTlJLVkUyQ0V3?oc=5",
+  "published": 1796981454,
+  "id": "n9c61df62f6",
+  "symbol": "ZW=F",
+  "symbols": [
+   "ZW=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Silver price forecast 2027: Recovery or further losses?",
+  "source": "www.equiti.com",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVWljNzFoRWM5UHNMbF9aSzdYQ0t1MHd5Z0VhUV93OTlGbkVIVndHUXIxS0NXV0xFczA4Vl90T0UzNWZJNkxGX1RXclJBcnBnTTE0T0tuaGRoUFlpSTVHdy0xRVJ1Tk50eGlja2ZPdUNBNGwtNUpYdkUxNWI2b1Vsa1BGUVQ?oc=5",
+  "published": 1796981361,
+  "id": "na2a4c03bc7",
+  "symbol": "SI=F",
+  "symbols": [
+   "SI=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Wheat and soybeans rose while corn fell in Chicago on Thursday",
+  "source": "\u0423\u043a\u0440\u0410\u0433\u0440\u043e\u041a\u043e\u043d\u0441\u0430\u043b\u0442",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdkdwWXRDOW5CXzVHdnFVd2RZVnZrYWtEYjlCWDNUQ3NwQW1QSkpGUEpBVi14RlpaeW5wUnJMV19EN2RaWDNaV0pQRDRIdlIycWI5dVBSdVRjWUQ2ekp3SE1hVUluOHp6ZVE2TDRTZG9EbEI3WVQtd0g0WjZ4dU0yLVEtWmJzUVZYdnRnbHZFUGg2RlExWURSRGdMcWs2dEk?oc=5",
+  "published": 1796978507,
+  "id": "nb988ef2fb8",
+  "symbol": "ZW=F",
+  "symbols": [
+   "ZW=F",
+   "ZC=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "UAE Crude Output Nears Record Following OPEC Exit, Sources Say",
+  "source": "EnergyNow",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUFozdlNVRF9ZRVZwc1NxLU5DMWpfdmtFWmtyWW1hMU8talZKZVRvWFl6N1BxM2ZpRlBRR0ZnLXJnUk4xLTYwdlNXUzU0c1VaaDZTWnJGOWY2LXV4MVZSUkVjU1diR2dqSHhsZ0tROGJWVFFpdkhNT2ktejNaRnQ2Q21LbTM2N0JzSE5nSHpxRlV6cE02NUE?oc=5",
+  "published": 1796977826,
+  "id": "n8e589a6ac6",
+  "symbol": "CL=F",
+  "symbols": [
+   "CL=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Corn futures hit lowest since June 29 after December WASDE.",
+  "source": "CME Group",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONEFueXFWOTZJb1kyUDY3azZvV3JzYlp6Wl82YktsNzBhVHpEWVFlTWZCcmRsWGRsNl8wUFcyalNEQ0VOQU0yQUpmazhQZEVvZU5jOE9kRmpxQ1NwbFpuMTcyYmFzVHNIRHRxS1BlMS1rUTIxWmljeXlKY0pBc2I1U0Jydk5nT3B4Wmx6U2FZcm5RWDJXM1hBbTg4N3JFcmQ5TlFodmdGYkZyTFd5UHYtVw?oc=5",
+  "published": 1796977656,
+  "id": "n5395a98c0c",
+  "symbol": "ZC=F",
+  "symbols": [
+   "ZC=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "RANKED: The Top Crude Oil Producers in 2025 \u2013 Visual Capitalist \u2013 See How Countries Rank",
+  "source": "EnergyNow.com",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
+  "published": 1796977581,
+  "id": "nbef71a2740",
+  "symbol": "CL=F",
+  "symbols": [
+   "CL=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "US Natural Gas Falls on Warmer Outlook, Growing Storage Surplus",
+  "source": "EnergyNow.com",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdkwwbHRfd1d6NDM3UmZQOEt5Tm5JYVVlNmg1TXFRX2NaOG9OTlR6YlQ3cHNKSnFkbkZMVzA2SWFtZ0hmaWxGcjFwMFhVZGpBdzY3T2ZBb2NjU2NEQnVwTy1oSVZ0RkFnR2FmTFR4Tlh5cmxSQjFwcGZCLVE2QW9JVGtmSzlqSFZyRjljbmMwT0I4N29YLU5KQQ?oc=5",
+  "published": 1796976395,
+  "id": "n507000d1e9",
+  "symbol": "NG=F",
+  "symbols": [
+   "NG=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Gold and Silver Price Forecast: Dollar Surge Fuels Selloff After CPI",
+  "source": "FXEmpire",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV09ieUJpdUFHM3M0TEEzemhJdHpSZHBjMUxHVkRBa0RUX01YRFZMUWJyRmdKRjNEQ3VmZW5DNWFNbVFBdWVtWTI2WW01Um9yM3RHTnZoWVZ3YnFuYkVTUjloTGZqamx6Q05CbUJtbE50Zmo0eThaMkRCZGl1UG51ckc0X2d5SkE3TllEbzV4UmN1LXA1QzJlUUYtcUxXUGtuekd3MU1JOFJYSmdLUHlrQnNERVdFeXdhMGc?oc=5",
+  "published": 1796974960,
+  "id": "n50622db805",
+  "symbol": "SI=F",
+  "symbols": [
+   "SI=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "December mine supply and demand both weak; China mine TCs remain low [SMM Zinc Concentrates Weekly Review]",
+  "source": "Shanghai Metals Market",
+  "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNaEZfeEpYdEp0NnM2TFpFMmF3Z1NQbHNPaUVMMXNOSHQzWVR3NUVSbEEtcUVCNUpueURQRHVKMmk5X3BMZjdvTmEycGlPWlp5cklPQktXd1JTLWUxdGgzYVB5Z1BYT2JwamR0Uk9UX0ludnduUzhqcmsweVBHQVZqOURVaDFPdjJpUkdmZnNMTEY4Q1puYUx0OTZITk04dFZCU0lDdnFEYms2STVsQXRzM1Vwam9LeHBCd1hHSFVabDN3Mzl0Zkc5SVBfeTBiRnpwMF9xVXd0dmM2MmRPd2hIYzBkNGlwV1V6ZW52RmwzTzJBSmJnR2RhN2lvSG1NM3RvczZLTENWUmlBdw?oc=5",
+  "published": 1796974800,
+  "id": "nfb16fa353b",
+  "symbol": "HG=F",
+  "symbols": [
+   "HG=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Wheat Prices Rise in Europe, 11 Dec 2026: EUR 0.26/kg FOB",
+  "source": "CMB News",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbzFBajFmbktwY2VOY3N0ajF2MWtkd19EcWlYSnh5dEhPc3JPT3NnazdMam40a0FZY0NLYU1FclpKTFZDeXF6M3JET1laazZZUzZQclVYWGctODN2QncwNlk5Uzhab1h0aXlWZkNPeFpjZnozbGhJYU4zYklHR1NpeWhadG9yQ21nVUZkZlhzSGtCSDA1UmpkRXVnNA?oc=5",
+  "published": 1796974371,
+  "id": "nd324a1dc8c",
+  "symbol": "ZW=F",
+  "symbols": [
+   "ZW=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Gold slides after the Fed's December hike while central banks keep buying",
+  "source": "Startup Fortune",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbFBlUkx2amxNWkFNVm5mdTBsalVfZGlpUWh5bEZaTERaNUdPOVVtMGd0T1BRVVNIREtleGpGSDJBQVp0UmRQVUhMOUROR2d0OVBOV3A3NXpYZmdibTl4N3l4MnF3T1JWN3h0Nm83REVNQ2R0RlhZZWQxV25WYV9FamwyQ1dkanBnc1AwZlpVVW9UUTZwVDJJRHJxTy1LOHRsd1E?oc=5",
+  "published": 1796974293,
+  "id": "n79d76467b8",
+  "symbol": "GC=F",
+  "symbols": [
+   "GC=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Corn Prices Firm in Ukraine and EU, 11 Dec 2026: EUR 0.16/kg FCA",
+  "source": "CMB News",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUlpYR3gxdGIySzlWYTQ0c2p1QkxYRmxwbXBrbE93SmNrMFJHOEVodmN4Y2w2bzZhdGRoQlBtQXkyYTBwaVNNUzNMS2hvX29VeExZV0lOM05ob1RXWklabHdXcS12ZW93LWF4REtyenRrWDI2OGJ2dXJLT3lZWEFaYXg3R2M3YVUxaHY5LTZR?oc=5",
+  "published": 1796971972,
+  "id": "n055106e3f4",
+  "symbol": "ZC=F",
+  "symbols": [
+   "ZC=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Copper prices continue to fall, pushing finished products back into discounts; supply and demand converge ahead of delivery week [SMM Secondary Copper Rod Weekly Review]",
+  "source": "Shanghai Metals Market",
+  "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxONk5zT3ROamxYODlZSGQtS2JVblFDbFRqM0hSTkJsUW9EUVYycFVBMjRHdUpKMmc1bFZLbXRSa2tvYmtYYkpsQUFMSk1hWFZrRk12U2d4cE9jdjRVMndrbEFBWVVvOXBpRWZ4a3J0U3ViZmNLeUVKNE5oMjJ2SFV3Ym9hYVc4aDF6c19GdWpsMFFSNWV5bXJPWV85VWFNNzhPWHN3NmhpTGgwTzVlT1M1VHl0SFhuaERGYnBzM1ZXUFhwdThLVkhneWhsWjJ5NkE5UndhckdsOGRxckI4aUJFT3ptWmx0UUp2bkNhSHN4OHNzb0hVX3FDTHNnNTFjbDZmS2lKal9CdzZOR0ladjRKU3JlNzhxYU93dGl0YlhhWTVtUG9LYWtvcFhaUHpIRzJFTVhwQnN6Nm9XY3JpRTNxSUhwT1JHZ2pNMV9Zdjc2SmpIdG42ZU01dlAyUmY?oc=5",
+  "published": 1796968920,
+  "id": "naa27b0251d",
+  "symbol": "HG=F",
+  "symbols": [
+   "HG=F"
+  ],
+  "seen": 1797021722
+ },
+ {
+  "title": "Urban Growth Keeps Copper Demand Rising Through a 2027 Surplus",
+  "source": "Crux Investor",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHFzMVdONFVNMDlONkdVRk1QNDFiSGgteWlTcFJ4cV9LcHFkRDBDOVIxV0tTMktONEY1eU1FYjBJWHBlZktKTDdkVzhQbTdkcUNQc1lZSG1fbnJsRGtzbUp0RUFOZXNyeElTSmVWYkxKSlpEQkVfa3Z5OTRBb0VzUllTTUI5dXAzd2I3bTZ1VlA0V3FBNDVtYjhicG0xZw?oc=5",
+  "published": 1796961025,
+  "id": "n6b9ffcec00",
+  "symbol": "HG=F",
+  "symbols": [
+   "HG=F"
+  ],
+  "seen": 1797021722
+ },
+ {
   "title": "DAX 40 Climbs as AUD/USD and Copper Trade Sideways",
   "source": "www.ig.com",
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaFl3M0V4akVfSEhfQUJJZFQzeU5NLXR4Q3NYTXo0SnUtSjFWQjJMd1lxbE1DdkJSSS1KRGxNSVNVLThzSV92OWdWZzZJWWlHeGZka2VQbjZxcnprZkVKbFUzZWJrLWJyX19ZOTd6VTRtd0FWNUJPeEFvRkQ4UFZnUHBEQ3ZMYi1aU1VhaFZvanNoaDRsUEdkRnN3RG1MQ1U?oc=5",
@@ -142,6 +758,18 @@
    "ZC=F"
   ],
   "seen": 1796958954
+ },
+ {
+  "title": "Putin Once Said 'Nothing Can Prevent' Friendly Ties With Saudi Arabia. The Iran War Is Now Testing Their Oil Alliance.",
+  "source": "Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaUdmNlFOZHhja3Z5RFNjb1hoREVyTHVhR25oVFpQcW83X0ZwcEx0Yl9PQ3paZHc1ZmpIUTg0ZkFtdzlvSkFRZ1FRRjBxaFZ3N0s2UkNtcEUweGliakM1T3MtbnowUmExa1k2dktSWWVubEF1YWVmUF8zMnVvVlBudG1sd0YzV3NzVERFLXo5RS1idw?oc=5",
+  "published": 1796944982,
+  "id": "n45f79855b4",
+  "symbol": "CL=F",
+  "symbols": [
+   "CL=F"
+  ],
+  "seen": 1797021722
  },
  {
   "title": "Six signals that could put more pressure on silver",
@@ -494,6 +1122,18 @@
   "seen": 1796958954
  },
  {
+  "title": "American copper project updates tackle supply chain, AI demands",
+  "source": "Fastmarkets",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ3NGeXdNRHJudFZMamtKSFNmTDhyZXU1LWszLTJ6bTdnR0gyRTFzeDR1bWsxRGQ3NmhkSk84eGIyVnp5SFhKTzhLU3NISkdkeHh6NEFmV2J4MUVBMDYtZW5QdERiU2dvLVhrTVhsUVNqZHQwSEQ2YkdlSzJveFlUUDlLbWx4UGdvNDVXaHhHbUFFTWlzWW01T1dLbDFFbk9DaXc?oc=5",
+  "published": 1796917067,
+  "id": "ne2621f5ffd",
+  "symbol": "HG=F",
+  "symbols": [
+   "HG=F"
+  ],
+  "seen": 1797021722
+ },
+ {
   "title": "US natgas prices hit 10-month high as LNG flows, demand rise",
   "source": "BOE Report",
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLW5icDNHcTQwZjdFdWpoODJXZ2JjQlc5VVVlU1h5X0I0WUxOVlZ6cUNGbkFyUFRvVUxRTW14dzVzbzlkbGYwUjYydjZQeDRQWjZGQ0ZZbWRrWGpoWXNQSHhJNkpyZm1Hc1FuSG1PQzN5RVhXNnhIQURoOHJYN3RtZ0wxRmhxalNvTkR2ajFLS3M2cXVMV08yU9IBngFBVV95cUxPaXVjN0cyX0lqZVpTdk5kQzM3bm90OG5EaWpqSWd6ZG5jenRpanQ0dGFkcGlIbzJjSkExRk9kX2JOWUs3aGY4dmVsZnp3bjI4RENFQXJpb1R3ME9veXg5N0xEXzVYVHZfSjhzT3NYUks1M3ltblRfZkZaN3NjdkJhZ0ZyYXNsdVlnSnpsUFB3VTVFeXEwNExoRTBla0x5UQ?oc=5",
@@ -722,6 +1362,18 @@
   "seen": 1796958954
  },
  {
+  "title": "Wheat prices in Ukraine expected to gradually increase through the end of December \u2013 experts",
+  "source": "\u0410\u041f\u041a-\u0406\u043d\u0444\u043e\u0440\u043c",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NRVJWVjhEbmllUVY5LS04bzNnU2pjMzF5V2ZlQ2VqT0cwVVZ0TngyMzRMZXlBangxMnpoSUpjTHJpWU8xV3cxbG5QRElubzRmX2NnaA?oc=5",
+  "published": 1796888960,
+  "id": "n5feadb43af",
+  "symbol": "ZW=F",
+  "symbols": [
+   "ZW=F"
+  ],
+  "seen": 1797021722
+ },
+ {
   "title": "Corn Prices Edge Higher in Black Sea and EU, 10 Dec 2026: EUR 0.16/kg FCA",
   "source": "CMB News",
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcHNPbTB0S05iVENPVnBwbm9VTE0xRW9IY0dvaUZFcDNXZHZiWUpfYWJyMlJYd0pxMGFCcFFaZjBKYzRxNWppOHQzay1iTWNnQ1BPMjJzQTZNaHRHLTFlNjZmd0dKRzFMN3JReGV0NWs1X2dRUVJPbnZ6WVNBeUtwY1ZMcGhBLXpyNldmejdncEdkOUNBLVUtVXlrLV8xd2lYMG1VZWs5TE12YktYNVNyNzlueERFZw?oc=5",
@@ -819,18 +1471,6 @@
   "seen": 1796894626
  },
  {
-  "title": "Wheat Jumps Most in a Week on Dip-Buying Ahead of USDA Report",
-  "source": "Bloomberg.com",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUWNKbTMyc3hDYTNHbDY1TWdPMWUzaThUTWpZanNSZ0Vnb0s0LW8zRUxkeTVsU3BqYTZLUjlnamJqLWJzXzRiNnpUUUhveU1EU2dkY3ZaMnNrSHBsZjZhMlpNVnI0RWZpM1BKUGFqcnIyYmRBdEs1X0ZtcjZVc2t3TkZSU01VWlBadXVRUDl1anp3V2U3RWxQRDdJVk5Hd1VidUV6UVZhUUJHXzFGdGlLSnVB?oc=5",
-  "published": 1796878320,
-  "id": "n845706a55e",
-  "symbol": "ZW=F",
-  "symbols": [
-   "ZW=F"
-  ],
-  "seen": 1796894626
- },
- {
   "title": "Crude oil price today: Brent futures edge up despite US inventory build-up",
   "source": "BusinessLine",
   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYk1SVUdqSjRRNHBSdlpLYnZGMnJoZHRCVmhHQUhudTYxVkFIMHhCcm5RV21hSUlwR0RjSVFjVHJtMmhmNHo2SU53U2JZbWh3bDdxQnJxNDRsUTBhSjFzLVV5YkxRakNXQVNSd2VBWkRmRXJ2aHlIT0s1SEZ2dzZNQTdvR3RWSlFFeTNLUGIwRHBabjRiVkktVVJDYXg1S29iS05nYXRoU0NLcGhNdHZ6MktkQWJiS3RyNkFHbUFmWURiWUpHRnhBMi1oUkl3UmI1U1NNTDFR0gHcAUFVX3lxTE4tLVpXOFp0MWRkX2hZZnFiRVFFc042MGxCMWZDX2NqRHFQQmFFdGQ0WHZnOFl5WkM1enh6ME1DeTdJUVRsUzRtVTNEX0R3SVBwMmJWUk5XSnVHMmhBTHoxOFJOQmtOdk93QTVzUkJBLVBfcnZ1STJzZmxRbXk0dU9LZXJLcVlndUw0UFphLWtDSWVFTVJPQk41Zk1rUTdkNU9NaWJKV1huU25RWGxJN29PMHFWa2MxZnRsWE9yaG1nZ0RDb1VOR3Mxci14ZG5XT3JNQnhpMFp3SHRkeHM?oc=5",
@@ -902,18 +1542,6 @@
    "CC=F"
   ],
   "seen": 1796958954
- },
- {
-  "title": "Crude Oil Trading Alert: Inventory Pressure Weighs on Prices; WTI Crude Rallies Then Retreats, Watch for Accelerated Breakdown by Bears",
-  "source": "Moomoo",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVi1zbDZveHE0d0pTenA2R2RucUVldHZhZVNYT0ItREw0REhYRk53bHRiWjVMcnNUWjJYNTVMOXVrTWtacHZya1VJcHFUU3MzVm02SXh1aDIyRHI0czBwelliXzBXMTRmbllNNnZiU1hpMDQ2dW9oR085TVVRWlVtWFYwR0dQalRCbTJQQld0V3hNbDZ5VUZtZTk2Uk5na3I0R1F3LVczSjgyVTA?oc=5",
-  "published": 1796868687,
-  "id": "nb66fc4abd4",
-  "symbol": "CL=F",
-  "symbols": [
-   "CL=F"
-  ],
-  "seen": 1796894626
  },
  {
   "title": "Cattle Fades Lower into Wednesday\u2019s Close",
@@ -1000,6 +1628,18 @@
   "seen": 1796894626
  },
  {
+  "title": "Live Cattle",
+  "source": "CME Group",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52ZjVWcmlPT2hlZHJFdlA0OUxJN3FmbWdOQUJrdjNmb0ZDc3RselBpcnFjOGtjMm9ieFE3LWU5emR6TnVBYmVTNzRVcDFycjN4SWNPUkluMWI4NmZGWnVMZmZYYTZuMU9GU21CVVMwT1NqOTJT?oc=5",
+  "published": 1796852745,
+  "id": "n2d97a53b21",
+  "symbol": "KC=F",
+  "symbols": [
+   "KC=F"
+  ],
+  "seen": 1797021722
+ },
+ {
   "title": "Gold hits three-week high as Fed Chairman Warsh's dovish remarks weigh on yields",
   "source": "Reuters",
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
@@ -1012,28 +1652,16 @@
   "seen": 1796894626
  },
  {
-  "title": "Natural Gas Price Forecast \u2014 NG1! ($3.57) $3.70 Upside Target on Record LNG Feedgas vs Storage Surplus",
-  "source": "TradingNEWS",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZl9lMmJzQXgyd3dYNnJhMjZ4enJMT2d0ZFh3bDRNV2xEbnZVbUdULV9McTVmVlFLZ1VPaFRSLTNTQUZ0UnVUZFpwczNNa1NfYUFVTVZnT1JnWTlIYS1LRVhfSXIwbVVmVFJ5TGFydGZLQ0QtV3N3MDcxQnN2S1IyVDRuLUloTUF4V2FTVF8yYjlSalhvWUJsQzlsRk5BVHpnTllCSWhMVldXT2VWUE9QUTJ5c01HZDhDaVVR?oc=5",
-  "published": 1796850559,
-  "id": "n2c4b5afb24",
-  "symbol": "NG=F",
+  "title": "Cocoa Prices Slip as ICE Inventories Surge",
+  "source": "Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCZkNiQXlBQVBlS3JoTmRzam0yYnl3Y0owLTFuajFwNGg1SUFVRnJncnhxVFZvdl9RcTA2WTl1ZDdzOE9xcWVkbkJqLTlGenhudldUY3YzaFE3Tkd5US10ZHBJbUwtTXpqQWJsaGdvZzZfd1drTkZRbHI4Yw?oc=5",
+  "published": 1796850780,
+  "id": "n88c9b89b0d",
+  "symbol": "CC=F",
   "symbols": [
-   "NG=F"
+   "CC=F"
   ],
-  "seen": 1796894626
- },
- {
-  "title": "Opec oil output slips in November, still at 90% of pre-war rate | Gulf Times",
-  "source": "Gulf Times",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRkN3ZTFxQ180aXNRd0piWnAtSlk0NWxsNHQ3WWRlUzNDM3V6NWd0cDlLOXZlYkZ1R084dXlWWHdHbGlSVVNpaUs3cVhnSW9zMGd3bmJBWnZyQ2QyUlczTTFjMGxDcDZScWhBamk4RmlZU2VnTG1mbWhNeWtnRS1oS0RfRFdvZnlNNkRFbFdlLWxPOGU0b2tEUkh5RDN6N3F0N2tOMjJ5MUk3d1dvVTlod3Fn0gG3AUFVX3lxTFA2b253UXlPM1R0d1A4WUNwbzYtMXRfbFFhUE5FZThVdVltei1KVC1wcDdrZ2g5eVNkdDJIYnJ1Zl9DMzhqREFNRlVMSHFPekF0cWZRaVFhYW5jbWZtZVdWSnFncHFtYW9KODJoYjVnc2lIdjJTNlpKQzR4aUlxS1JzemdCOGFmeDhCS3N4QzVHYjN2a05DaWN1NXpaM3ZkN0FjOW01N0FDZkVTanZJbk9ycy1NbERycw?oc=5",
-  "published": 1796850000,
-  "id": "nb35c1fbda1",
-  "symbol": "CL=F",
-  "symbols": [
-   "CL=F"
-  ],
-  "seen": 1796958954
+  "seen": 1797021722
  },
  {
   "title": "Brazil may harvest record coffee crop, but low coffee stocks keep market volatile",
@@ -1044,30 +1672,6 @@
   "symbol": "KC=F",
   "symbols": [
    "KC=F"
-  ],
-  "seen": 1796894626
- },
- {
-  "title": "Natural Gas Price Forecast: Colder Weather Raises Short-Covering Risk",
-  "source": "FXEmpire",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSHd0TDNRckhUc1Ribk1vamlnYmJzTXpGSUNUNGFxWGhKbUJGS3VkeER0UGNwdE1yLW5KRjhkVUVWR1JpMURuT0tjLXVLNFNCYldLd3dib0JuZWI2UGs0UVJ2VTNjcWowRGl5VlVjV1lpOVR4UFIzMzliblR2dHpHTjctX25FSHE1UkhpZm1nQURQNktJZ1hPS1NjUTFNYk5BVUtRVjFsWWZBaDJZenR3S0hvMlZ6NmVDZFZF?oc=5",
-  "published": 1796847767,
-  "id": "nb09e73e89c",
-  "symbol": "NG=F",
-  "symbols": [
-   "NG=F"
-  ],
-  "seen": 1796848574
- },
- {
-  "title": "Gold price slips as Fed signals more rate hikes ahead in 2027",
-  "source": "Mining.com",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVE15SHlMSXI4N3ZZbWdUOU5QcGsteWViMm5tc0UwWWQ2U3d3eFVwUkJIVmZVUFlzcFA2U1AzLWY1SjFLbFRTZ3R6LTV3R2xjSmFEX3I3bHBXZ3d4V2xYLVVNN1pIZm9VNmxvQ09YVzFqdm9UNHhEeHJ1WkY5cU1OYlJBbS1FOHE3b3NKWHowSnlUR00?oc=5",
-  "published": 1796847244,
-  "id": "n5ddaad2fa2",
-  "symbol": "GC=F",
-  "symbols": [
-   "GC=F"
   ],
   "seen": 1796894626
  },
@@ -1084,55 +1688,6 @@
   "seen": 1796848574
  },
  {
-  "title": "After the Bell | Winter wheat futures fall despite gains in corn, soybeans",
-  "source": "Pro Farmer",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSVI0Q1phSWVjaVNCQU43N0VDMmJfYjFPQmp3OE55YnVzWng5cEZ6a2g0bkVXRHZtSHJ4LU5YYWFDeEV4R05NOTI2MF9nR1pIWWlfQ1l5UXhDaXI4TVdMaFZNY21oRzFpLVNVNGg1RG1VcGIzaERrWW1RQ0gxUzNhaWxMQlJOS3V5S0hsdkFjNVV1c2I1X3NaMUkwQkZVUFkzSHYyVTRpSkdxUQ?oc=5",
-  "published": 1796846888,
-  "id": "n98cc2ec19d",
-  "symbol": "ZW=F",
-  "symbols": [
-   "ZW=F",
-   "ZC=F"
-  ],
-  "seen": 1796848574
- },
- {
-  "title": "Copper price gives up gains after Fed hikes rates",
-  "source": "Mining.com",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvbENRQmlfanJvWmhvMWIwN2luR3otcjd0MkpFVjBUVlRHbzJaMWNmc0Y4QXl2X0cxcXFLcDJWeEpXX3ZfWkhLaV9xVkZqSERrT0N4dVJtc3M5a0FGczRLWEl0UTkxTUNSLThSeWkzQkw3Q1oyVHZaMl9wQ3oxQQ?oc=5",
-  "published": 1796845884,
-  "id": "ned350a9f81",
-  "symbol": "HG=F",
-  "symbols": [
-   "HG=F"
-  ],
-  "seen": 1796848574
- },
- {
-  "title": "Chile\u2019s exports hit $117bn record as mining output falls and copper prices retreat",
-  "source": "IntelliNews",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjZadktWNDNnNU1Kd0twWmZSRkV2OWNYcmhuTVgzemdyUEx5ZHoySHFreVB4RWhvZU83cjhrSTF4eXJIUVl0STlNTl9Ld0tta2hETGRGaHZ2QXJqdzRVcW5vWkVXczE3all6RHp1WTJVZGI0R25MTVpaVE9CVUNEVEV4dEZpSk0tS1psb2p6RFV1cUtnUEJodS1fdjB1dFhmOHN2NWh4Y1lIbWpXb0E?oc=5",
-  "published": 1796845128,
-  "id": "n41df13d268",
-  "symbol": "HG=F",
-  "symbols": [
-   "HG=F"
-  ],
-  "seen": 1796848574
- },
- {
-  "title": "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease",
-  "source": "FXEmpire",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVdjb1RpWF9uREEya0hOVUx6VHhfRnJxWVlxMEpERjhIY25yQU9YbDdabEhESGtZVUZ2NGJVWWtnRDVadENvMHo1X1RDRGJyN0hmUjRBbi1zNERXZjFuY3Fud3ZRUDltMHAyODNVWjJpTTlkWloyZ0QtSjk5NmNIN1hRS0d0YkZHVmt5Y19TVWpwSHRCUGVLel9HYlh2dUttOWdtV21lNDZuenFH?oc=5",
-  "published": 1796845064,
-  "id": "n4016fbcf47",
-  "symbol": "GC=F",
-  "symbols": [
-   "GC=F"
-  ],
-  "seen": 1796848574
- },
- {
   "title": "Commodity Index Rebalancing Supportive for Coffee Prices",
   "source": "TradingView",
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNE10aFMyalJMQmFDLXlkcHh0ZVZHcXFacVptOU5pTFdYaE5ZclQ1cW50X1d6Q2FxejE1cXdtNWIxWFJ4c0RrQnZMb2JMaTBKLTE1ZjljT3NTZWJubk04ZmV3cmc5WTB3cHNDTndPb2hsZTcwMUd2ZlRGMGJRc0RjZzVGNGh6YTRHZ3BRbU5NZkUxVk90REVITGVfTFZ4VXdjYU9pZVJTSmhYdXFseF9kcG9QWEFGUQ?oc=5",
@@ -1145,54 +1700,6 @@
   "seen": 1796894626
  },
  {
-  "title": "Ukrainian company rules out grain exports through Belarus",
-  "source": "\u041f\u043e\u0437\u0456\u0440\u043a",
-  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ac3ozTk5TeTREaVJZN2dDNTR6ZmlwaEVpdFlheFFheEt4OG50S283d0s1b1Q5VlNQNmxZSkdRQUcyTExYYWxwUnJ3QWYtZw?oc=5",
-  "published": 1796843948,
-  "id": "n41bd7cb9c0",
-  "symbol": "ZW=F",
-  "symbols": [
-   "ZW=F"
-  ],
-  "seen": 1796848574
- },
- {
-  "title": "Copper price extends gains in lead-up to Fed rate decision",
-  "source": "Mining.com.au",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1weFM3UW9kcjdRTk95dEtHRE15QjRGRU5yOFVUM2cwVUlNZjRtSzBMZXpwODM1WjZUaV9tS3NNUVk3NVJfNXhpVGpoRnBQVFB6SUdjS1ZZSzRIdWx4SWJzS21UZ0Nscmlja05GNTVsOC1LWG1HMVE?oc=5",
-  "published": 1796842539,
-  "id": "n6911c1e833",
-  "symbol": "HG=F",
-  "symbols": [
-   "HG=F"
-  ],
-  "seen": 1796848574
- },
- {
-  "title": "Crude Oil Prices Gain on Escalation of Attacks on Tankers in the Persian Gulf",
-  "source": "Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObW9hNGpwQXlvdi1oLV9ubnpWVkNJb2NhRUgzdF9YVHNlWnUxY3BCU1Vxb0dPck8tUG9TbFo3Y3o0Z092TGF0T0t2TFZNT2hFOXdlWUdnZVg5dkxRWXNpVzctdFczSy05SE1xUTJHTVlRLTVDMUw2T3NFcDNwR1o1N1ptUmI4a1NEQmtlX0JIMHBWWGZnQ0VyXw?oc=5",
-  "published": 1796841600,
-  "id": "n0f29da07ef",
-  "symbol": "CL=F",
-  "symbols": [
-   "CL=F"
-  ],
-  "seen": 1796848574
- },
- {
-  "title": "US stock overhang tests copper\u2019s tight market",
-  "source": "ING Think",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaWdVY0NrUVdzR2pxa082WnN4d0M0MmRnckRaM3d0TEJHNFhMU1hydm43dTVYMEo3SVNlUkwzVno2cHVuMDdCenJ6aTM4UmlxMDBtX0dscE10bGFfWF8zbjZPX244M3JqQVVidFRETDNLOHhNZ01UaVRDSF84R3RvTWV2ek1scmVTZDYtcW5EdE5HUzVhdFBpNjV4TEs0LXpXanZBd2JqOFJnUQ?oc=5",
-  "published": 1796841190,
-  "id": "n4feb33d12c",
-  "symbol": "HG=F",
-  "symbols": [
-   "HG=F"
-  ],
-  "seen": 1796894626
- },
- {
   "title": "Corn and Soybean Prices in 2026: Weather Moved Corn, Demand Moved Soybeans",
   "source": "Oklahoma Farm Report",
   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5ZXFnaFpIUTFhMW4xYU5jOS1RTDBkUjY0WHNMeURNdnpQNGJmdXdiRzZWMWVYa05IZVJ2M0t5aGdPYmE1MWRSRHpFTXhwb1FrR2FEdTNjZ3Y1NVk5d1VB?oc=5",
@@ -1201,18 +1708,6 @@
   "symbol": "ZC=F",
   "symbols": [
    "ZC=F"
-  ],
-  "seen": 1796848574
- },
- {
-  "title": "Gold price nears $3,800 as Fed decision puts 2027 rates in focus",
-  "source": "FXStreet",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZlppenl5UHhaN2sxRGRHeFpDUWpKYmtqY3pUWGlpZnlRcXB4VWMwWGhlbWlQMjhPY0tDUWVSZFRlQ2dhR252TWxheFNQM205d2Y5TV9JNzh6NTY2Wm82WUVhdVkwSkt6NnhtRkZhQXludUJRczF1YWx3U3IxMlhjcTZPS1AwcGpibzRvZi1DM1E3Yk80QVZBUGtyQmd6U3dZOTkwZU0yTGtFdw?oc=5",
-  "published": 1796839435,
-  "id": "n3693a369ea",
-  "symbol": "GC=F",
-  "symbols": [
-   "GC=F"
   ],
   "seen": 1796848574
  },
@@ -1253,30 +1748,6 @@
   "seen": 1796894626
  },
  {
-  "title": "Gold gains as dollar takes a breather, investors await Fed verdict",
-  "source": "Reuters",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
-  "published": 1796835133,
-  "id": "n24b38034bc",
-  "symbol": "GC=F",
-  "symbols": [
-   "GC=F"
-  ],
-  "seen": 1796848574
- },
- {
-  "title": "OPEC+ Oil Producers Set to Keep Output Targets Steady at Sunday Meeting",
-  "source": "EnergyNow",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaGdXMERCMDNJNHNpTERRUm1QR2pGTThwOVIxVEUtdVRPZU81TXRkWWZwS2NGOVB5UTRMV1NPcEdtN0VZU2JZZUpCYVFId2FOWTd4T3d5NmYxbE96WG4wLU1xeWxhTVJlakhPa3JrNFY4NHJZRDVKVFVDT0hzZFpzRmpTak0wR2lvekVqemlBOUJVYUo4OHVZSW83cXhsUy1PTXc?oc=5",
-  "published": 1796834053,
-  "id": "n49b4d7af11",
-  "symbol": "CL=F",
-  "symbols": [
-   "CL=F"
-  ],
-  "seen": 1796848574
- },
- {
   "title": "Ivory Coast Cocoa Smuggling Falls Short of Expectations",
   "source": "Global Agriculture",
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTWlncVBlcmNzb2FwQjhuTm43cXFXQW1jekFmSDZYdVhWUzdCUlBTTVlXSVdkRnJVdGJrMUVsQnRDRTFzV0pnZU1UcWlmbmNHeUZ2OU1yNGlub2V5NVNac3Bra2NzRFViRlpZQ056b0lQMUlUWHlpa1gxYXFNdnZEeW5MNHlISGFvNVZJRVVuSDAzdlhlVVlsV2Q0V3gxaEt6aWZMUVlOVzRTNk1rYmJ2MzNR?oc=5",
@@ -1289,67 +1760,6 @@
   "seen": 1796848574
  },
  {
-  "title": "Will KC wheat futures defend 607 support amid ongoing short-term selling momentum?",
-  "source": "Traders Union",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORlZyUEJBckVpYjNMSUJUb1k4QWFuczJwT2FjdFo1YTctbTZaZ3dnek1KVjJGR0NIZTh1T3hIdVozQ0czdXlDbnlqOHdhY1ZzM1lfTzZFeXNZTWd2V1pzcW04X1FTWUZnT05qY0FEbHNfa0R3RjNka1ZaSVBYOWo4bEJMaTRtYm9BZDFiWGNLZzBfSms?oc=5",
-  "published": 1796831196,
-  "id": "n8720ac2888",
-  "symbol": "ZW=F",
-  "symbols": [
-   "ZW=F"
-  ],
-  "seen": 1796848574
- },
- {
-  "title": "Indonesia\u2019s ore curbs offer nickel limited support",
-  "source": "ing think",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVWJtTk5Wb2N6a2J6NkpyU3U5S2NjTm9zbzhYdlc3UkpvRDYyTUFRWjZ6N2tqNEFKcFNGRlRJX3ZWRW9CUGhiSUIzUDVkUE9UX2k4eUhmdHM5Z3B2LWdxMm9tNGpHYVBjN0pWTGtOXzRUZDNuXzJkazUwSXRJcDVnNDRlVzdIZ2h1b0trWDZ4WWhHNVZQR2ZndEJZRmxpVWg3bmRGRHdhNEdvMXFObEt3Tw?oc=5",
-  "published": 1796831076,
-  "id": "ndfe01d1a06",
-  "symbol": "HG=F",
-  "symbols": [
-   "HG=F"
-  ],
-  "seen": 1796848574
- },
- {
-  "title": "Grain markets set to tighten further into 2027",
-  "source": "ing think",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTTlpaWxlMUNwYUZFYVBaZktIdUpDRnZkODRDeWg5ZXplclZudzI0OVdoVS1Zemhxd1F5OGR4WDFPWlJDMC05emhvcTJpZWl4S1ZOV0V3UEU2OFJYNFJWTVc4UFh2LV84TjVMUWpqVFRBUmlCWEozNnA2VzRCMEE3eDlHak9ZV3VlWEY2X3htem1MSV9PTHE5TC1VMnNGeFFyR2NsakxBdDNtTTFoS1QwTVpxcXhfUQ?oc=5",
-  "published": 1796831076,
-  "id": "ndc3e04e3bb",
-  "symbol": "ZW=F",
-  "symbols": [
-   "ZW=F"
-  ],
-  "seen": 1796848574
- },
- {
-  "title": "Gold recovery to build through 2027",
-  "source": "ing think",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN0c5M3pMeXFwUHBMU2lDTllBTmJCX2NFX2hEWVhSM0NLRU1SVUl6aDNfR3RrcWc1NERXQUY4YXZIZUE5VGZiVk45aHJYR09ra2hIRjBPOVJhei1hVmE1cm1GajdYMmpJSndGaGZWM0w2aVQ5aDlZNVJFS1doQkowc0dXWDlvWW1qWHpxVDNPTnFhc2U0Yk9Z?oc=5",
-  "published": 1796831076,
-  "id": "n85215b23d3",
-  "symbol": "GC=F",
-  "symbols": [
-   "GC=F",
-   "SI=F"
-  ],
-  "seen": 1796894626
- },
- {
-  "title": "Wheat Weakness Pushing to Wednesday AM Trade",
-  "source": "Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41MW5OVGF6Tzh3dXJhc3gwYXNVci0xYk45YTlGLTFoMHg0UE9GRG8tQzhuWklyY3BMWF94b3UzYXJYT1FLR2FTeDQ4T0g4WTBSVDdSTmJoWTdmRVpPb1VxdlpNcDhXRng0UWNkMkFwd0tTWjRMZHhTbWNWaWZQZw?oc=5",
-  "published": 1796829300,
-  "id": "n448d3a501d",
-  "symbol": "ZW=F",
-  "symbols": [
-   "ZW=F"
-  ],
-  "seen": 1796848574
- },
- {
   "title": "Cotton Rallying Back Higher on Wednesday Morning",
   "source": "Nasdaq",
   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUURxQnk1UDFXT3VycGRkN3hiYzdOY0ZyVXZhNlNrN0d6c1BvMUNXSUhlR0VZanJ5MGxHMVhST1ZtRVVtaE53U0R2Nms3ZENqVlU1Q01ROUNHRkRKY1M0Vjh0NER4MGdSV3ZSbFBMaXNQU2RpSGpQdE5TbzFzaW95UkZ1NA?oc=5",
@@ -1358,31 +1768,6 @@
   "symbol": "CC=F",
   "symbols": [
    "CC=F"
-  ],
-  "seen": 1796848574
- },
- {
-  "title": "Oil Price Forecast: WTI and Brent Struggle Below Key Moving Averages",
-  "source": "FXEmpire",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR3lMRTNYWlJYMVN3SW1ZMnNiRF9FMEJWNG9GM3lpckk0WGRwemREMDR0Y2xWazZpeVZVOHg2WnY0eEYySEt5NWlhRWs4M2Z2enUzZ1oyeG5aN2xLUVdlNDgzVEdJczk3YWgxRFQ1SERVcVIxTDNDV05lZDFnUHg1YmlpWXNqRFdreWRtTHNCNlg0QXFDalBjVWNrQUNVTnJ5WXRQeE5hY1JGOWdfZ0g5ZUs4SERHc0RLZUE?oc=5",
-  "published": 1796828450,
-  "id": "n53459cfe27",
-  "symbol": "CL=F",
-  "symbols": [
-   "CL=F",
-   "BZ=F"
-  ],
-  "seen": 1796848574
- },
- {
-  "title": "The world has found alternatives to Ukrainian grain?",
-  "source": "Miller Magazine",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSnE5d2ZidkkwelZRTjExMzBmZi00al9QS05hTU1ZLW51bXp5UmdkSzFuT2JqRFhaMVd3YnRxTzNBeFZuSTQ1MFU1cnQ1QVJQalVqckhNY3RlYnRhblU1RFZtY2ZMYUR1ZmhrQVF4ZmhZTTdDMjItYUtnUVBZQlcwalRTWHBKMFJ2MllYOTMxbEdRdw?oc=5",
-  "published": 1796826072,
-  "id": "na152bf7ae6",
-  "symbol": "ZW=F",
-  "symbols": [
-   "ZW=F"
   ],
   "seen": 1796848574
  },
@@ -1411,18 +1796,6 @@
   "seen": 1796848574
  },
  {
-  "title": "Natural Gas Prices Turn on Winter Weather, Storage and LNG Export Flows",
-  "source": "kalkine.ca",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEZ2dXJZd3BGbjVzTUh4em9Xb3dFSkc4WURRclZpVV92MlBUNHQ3eFVnSVRWXzVUVC1zUm9QMWl6SFdrLVIxeDBiNkVrb1F0bXMyaTlyMUJQd0dveDRWX3FwQWg1Nnd1cmhObHQ0OUdhdmRYYmltSGxTU1U5YXNMOWUxbllJS0tkalFlM3pvUjNKTjd2YW9wYXBFWGxRdHFmb2FEbWtRRUxQTFk?oc=5",
-  "published": 1796824602,
-  "id": "n568db594ba",
-  "symbol": "NG=F",
-  "symbols": [
-   "NG=F"
-  ],
-  "seen": 1796848574
- },
- {
   "title": "Silver Faces a Two-Way Test from Industrial Demand and Monetary Policy",
   "source": "kalkine.ca",
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS2x1NzhGR3NiOXFidGF3ME9KajAzX1ZVUFpKd3VDbDVyVVlwX0FuQTlKYlByaHJPZDVENk1TVlpTZVFwUUpmVmpWTXpPOXhDbDVScENVN3BnNGxVV2J3NjNZNFZKd0VtQnBJU0licUhkYjZzNWNoVzJLZnNPMW16VklHbm02bjVUMy1LRjBmcEhvZFppZ3VWRDlSYUEyWkt0blB0Q3ZjaG1mWkk?oc=5",
@@ -1431,30 +1804,6 @@
   "symbol": "SI=F",
   "symbols": [
    "SI=F"
-  ],
-  "seen": 1796848574
- },
- {
-  "title": "Natural Gas Gains Rebuffed at $3.61 as Traders Await Weather Signals",
-  "source": "Natural Gas Intelligence",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOckxHZFNNN2R1ZWhxdlZEM1RYbDBsbGtLZlI1cHItQWhVY0E0cFIzaE5wMWExU2VBRGpSTWYtOVpFWDZmTmRRblp1SWdMUFlRS0dqLXBCOGhpaUN1RWVPclBGRjh0bUlaR0dPcWZtMXEtdzlvRXU2T2wzdDZyWEFmSXhlLU9PMW04WmxJRXQ2N2JHZjdSbUxMQ1QtcHJxV21wWGc?oc=5",
-  "published": 1796824334,
-  "id": "n977eb5915c",
-  "symbol": "NG=F",
-  "symbols": [
-   "NG=F"
-  ],
-  "seen": 1796848574
- },
- {
-  "title": "Why Is Copper Price Falling? Gold, Silver and Oil Fell Too",
-  "source": "Phemex",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3S1hkTFNTOVdjRFlQYktqTEhVZnBlUGUxUm9SUE9mZVZZTW5Rb2wzVy1HaFBUR0Z5YzRrVFBOOTV4ajBUejZzT1F6OUJqSjFzdWx0LWt2RjlSUTRlckZEazN3?oc=5",
-  "published": 1796824033,
-  "id": "n7eb9f525a2",
-  "symbol": "HG=F",
-  "symbols": [
-   "HG=F"
   ],
   "seen": 1796848574
  },
@@ -1479,31 +1828,6 @@
   "symbol": "SI=F",
   "symbols": [
    "SI=F"
-  ],
-  "seen": 1796848574
- },
- {
-  "title": "Current price of silver as of Wednesday, Dec. 9, 2026",
-  "source": "Fortune",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tX28xTkhyN2txY21TSWdnVG1nZVdocTNURHljUEIwOTNJaFBVRFpJNFVzczRIYUJFNDdFVE03ekpzN1J1QTFrbHFXOWQ5OTRfRGxqbW14NzJUb0hsZ0stZHhpSTZGS3lBSllMTkVMRQ?oc=5",
-  "published": 1796820300,
-  "id": "n24ebc25859",
-  "symbol": "SI=F",
-  "symbols": [
-   "SI=F"
-  ],
-  "seen": 1796848574
- },
- {
-  "title": "Oil Prices Hold Steady as Middle East Supply Threats Offset Larger-Than-Expected U.S. Inventory Builds",
-  "source": "EnergyNow.com",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZEZ6dHNJZ0JQc3BYRzVHOHhOLWZobGwyNnMxa1JGUUVzUy1aZjdaSEpmWHhfWTNVVzNsWlVYU2RrMGF1OXBaajBQRXN3VjZPYU5zSWczNG9takNjSUZ4SG9QZm45b2VmQTRVN0lOXzdzOWd4U19hdjNlWjBWQjhyVGphRzl0YUtYQzlmanB0UW9ILUNXZVB5X3cwS2FaZElMbDBjd2tha1NfRnRzcG5mLVJnR0lYQ0hra1ZqTGM2RmhtWUd6RFp5VUR6N0c?oc=5",
-  "published": 1796815740,
-  "id": "nda5e299eb8",
-  "symbol": "CL=F",
-  "symbols": [
-   "CL=F",
-   "BZ=F"
   ],
   "seen": 1796848574
  },
@@ -1544,18 +1868,6 @@
   "seen": 1796894626
  },
  {
-  "title": "Looking ahead: Energy predictions for 2027",
-  "source": "Rystad Energy",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SSm4zclFtOEgwWFl4ZFJyZzBoZ0pxUXJOUHhCdU1YS3JMekZSY1lwLUJ5LXVBVk5HbWJxWFV3ZGJOak1zSkotTkNDblNLUVJ5VERoU3hFLU90bTZCV0ZZMGFDVnZ6TURsN29SQUVR?oc=5",
-  "published": 1796805474,
-  "id": "n0af2cdff93",
-  "symbol": "BZ=F",
-  "symbols": [
-   "BZ=F"
-  ],
-  "seen": 1796894626
- },
- {
   "title": "Corn Prices Slip in EU Import Market, 9 Dec 2026: EUR 0.129/kg CPT",
   "source": "CMB News",
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb1A4a3ZfQzRKQ3NXVE1jSEpuMTdfekRGMUtwcDkyNmlFUGRXUzByRmpfemtWSTdreVBrZXlIVGlrY0ZLb2pCTjJMRl9rb1NtNU1JTGZ1cjdLdnlLR1RvbFNxMDRfZWdPRFZYV3ZXcjdrX3BGRFhmdmdMWTREblRWNkdfdXRjLXZScVk1ZjkyemhEd05qMHJPWA?oc=5",
@@ -1580,103 +1892,6 @@
   "seen": 1796848574
  },
  {
-  "title": "Silver Price Forecast: XAG/USD advances towards $45.50 despite odds of a Fed rate hike",
-  "source": "www.tmgm.com",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTlI5bXhHdTdkcHVjZElFZFIwUGszb1VTWUxXNDZYdWZKaWdTYVdFR1lMUGg3R29veUo1YlhXQ1gydFZnYVRydTVuR2pWZ3JLU3pNc1NQYl9zQjZldDRWaGtrYnR0QzItNUQxLTZyd0lsenJtUDF5LWk5NmNReVhzSDl3OVhaTjFJUlNUV080dVpTSWNyWDFIVE94Zk5xTTlDcURXYjREd1RrN2Rrdm8tTnVZWGJqNTd3YWsySFBQamx4dG9HM0tjYTJWNUdsVTNGYklZc0dsQ2lqSjg2?oc=5",
-  "published": 1796793622,
-  "id": "nf9c88c0aa0",
-  "symbol": "SI=F",
-  "symbols": [
-   "SI=F"
-  ],
-  "seen": 1796848574
- },
- {
-  "title": "WTI Price Forecast: Crude Oil Tests Critical Trend Support",
-  "source": "FXEmpire",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQWZ0N2hsWm5veXQwWDlmSF8zWkNaeUNXMEdUcXVvRUQ1WnIwNzNuNFpacnBIcFJDaXNBczFlSVQxUjRMWDRMck1wS0tobjNaZTJyNjdUSHRLdUpjMFRHWlBQcEd1RVJ6aUx0N21UeEwtQTNHSFJnVm56S3gyOVUzcENpbGZvMEV6bVhaYnI4SmpHZE5vMlRxR1d0cUVVaGRGcFdvWFpFZ0dpWmJo?oc=5",
-  "published": 1796793509,
-  "id": "n6fda2caf66",
-  "symbol": "CL=F",
-  "symbols": [
-   "CL=F"
-  ],
-  "seen": 1796794363
- },
- {
-  "title": "Gold and Silver Price Forecast: Fed Guidance Could Revive the Rally",
-  "source": "FXEmpire",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNU1nOGRFU2NQRDNQZHdVRE1ERl9xSVVsQkpwZFQzYTBSdWJNM1N2SEkwU0pFX3lhSFFGUmtmdmNUaFoxVG40VE01NG9rVTIwTlZIeDBvQnpYZnItcVBJRWI5M3lOVjAyNHRPRi1DRVZrbmJQbFYtSEExU1VSOGpRYzE5elE5QkhzTGxjeFlrbWlLZ3lKNGpac25sRUVCRl9NdVBadDlGUzlJWEZ3SS1wSWEzNVRHUUs1?oc=5",
-  "published": 1796791440,
-  "id": "naa90b56236",
-  "symbol": "SI=F",
-  "symbols": [
-   "SI=F"
-  ],
-  "seen": 1796794363
- },
- {
-  "title": "Morgan Stanley Turns Bearish on 2027 Oil Market, Cuts First-Quarter Brent Crude Target to $95",
-  "source": "BigGo Finance",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOZGFQcTJxNnA4MXZIelozdXRVUzlmTDVfZmdXcnNkOUFyUzAtNUFMN2YweU1ocmtpampNWjlQUmJ1VVpNNzMyZHd3eHpDSzIwRk5oVHo2Sk5VVnU3cGRxanltWGttR3VRWFQ1Rm9VN2dNMm9abEE?oc=5",
-  "published": 1796790960,
-  "id": "n1d8121dffa",
-  "symbol": "BZ=F",
-  "symbols": [
-   "BZ=F"
-  ],
-  "seen": 1796794363
- },
- {
-  "title": "Natural Gas Rises as Firm LNG Demand Offsets Bearish Weather and Supply Factors By Kedia Advisory",
-  "source": "Investing.com India",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMkZpRlhZTmxqRlEzN05LcUY4aFIyaEFoLU44aFlTMG9qOXpuakJucEpISXp5eHAtSVROZURid3JGbnJlNUtwS09XQkNuSVVMZUU3dGFqNGdIZmt1Z0RkQ1JOdjNPVXNpWldUVmhtOEJ3di1POHZZLTBXTUlNVUF4VjROSnFlZDkyLUZQdkMwMkdCOXhsMjhvb3BCa0h6ZGo4Z1FpMl9OSVFZSHRPQ3NNSzU0NXdTcHFKMXFic2VZV3J5UGtJbGw5NDFSRzVIbFk?oc=5",
-  "published": 1796790900,
-  "id": "n4bd3381944",
-  "symbol": "NG=F",
-  "symbols": [
-   "NG=F"
-  ],
-  "seen": 1796794363
- },
- {
-  "title": "Silver Streaming and Industrial Demand Put Silver Supply in Focus",
-  "source": "kalkine.co.uk",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYnBRdVYzVW5fejlYYU92eDdYaDljNWZPanhueGlwOFFwSnJGTmMzcUtzVWljQjh3Q1ZyWXRsNG5XWkc4NkFqVGRTRDN1bS0wMzI3eGN4dVJROWxmY1NLbXFaY3g5SnZadTlRSGhEVkRIaEFpZEx3S0lpZjRYTHhKUVk2U0lQODhRbVQxbjBNSDJrcUU3S0dYNDBsVllTVGlNa1pZcHRDcDM?oc=5",
-  "published": 1796788740,
-  "id": "n52fa9d4ce5",
-  "symbol": "SI=F",
-  "symbols": [
-   "SI=F"
-  ],
-  "seen": 1796848574
- },
- {
-  "title": "WTI holds above mid-$81.00s as Middle East shipping risks offset surplus concerns",
-  "source": "www.tmgm.com",
-  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVGVOS25teERKRGdFT19Oc19EUnpfcUlVYUhTd3EwaGxXd1FXZFNOTFlIaWFMV2VkUE9OczlMSmZNSEFLaU9BYU1HZkRMZFV5WjVLYVAxTEJtRldRVVdXLTY2NEZWbmo5dlRjVmlybjlJUFB1LWlrM1IwaGRzaThxc3Fxc0piVUJkRl94MEhqZVJfWUwtQk55NXJqdUhjYWkwTGZFSkNPMGhRVmhtY296SG9KZjBPTkY5OHVhMHRUc3FGWUpIems0SWV1QWlKSlZmNWhreXVFem5mMUxBcG5lZzZxQlI5Rnc?oc=5",
-  "published": 1796786985,
-  "id": "n60e70d5269",
-  "symbol": "BZ=F",
-  "symbols": [
-   "BZ=F"
-  ],
-  "seen": 1796794363
- },
- {
-  "title": "Meta Platforms, Inc. Reports Leadership Designation Update for Chief Technology Officer",
-  "source": "Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYzd4dHpQaW4tdy04ZEt0Nl9tS205WkFIeFc3cy1Yc3paLVpVUXE3SWhfUVlTbGNBamtJdm1kMXlFVU1xS04zOVZEYU1lR1dYclpVX2dVWUtfTFFHZHBhakFLV3R5OC1rc2JWMWNiNlhLN1JBdWFLWUJsUkZ1SGQycFBkbnNhTWFrNmJFQlpWdTIwNkRTd0JBeGt4NTVwUlpFTW0zSHpIZHFvaXZSTU1tSlNuRQ?oc=5",
-  "published": 1796783280,
-  "id": "nd46ec94c68",
-  "symbol": "KC=F",
-  "symbols": [
-   "KC=F",
-   "CC=F"
-  ],
-  "seen": 1796794363
- },
- {
   "title": "MIND Technology, Inc. Reports Fiscal 2027 Third Quarter Revenues of $2.8 million",
   "source": "Nasdaq",
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcEdER1Fwc040Mzk2X3d6bzNVQkZaR0NwRG9vVVdJaGJnaS1tclpSWV95ZHN4c2djbTJCTTFxVTlxbzgxalcxdUptMXdGR1RVeHJwSmlWT3lYUnZKREFQTy1aTzBDSWh3eFlfbDFuZElfTHNSYU1hM2JaVzlVVmpEazR2eFdObG5CdEtpYklFV3FBUVBkNUswcHJTNVliM1BIeHlWYVNBejg?oc=5",
@@ -1685,42 +1900,6 @@
   "symbol": "CC=F",
   "symbols": [
    "CC=F"
-  ],
-  "seen": 1796794363
- },
- {
-  "title": "LNG Exports Could Lift Canadian Gas Prices to U.S. Levels, Not Asia's",
-  "source": "Crude Oil Prices Today | OilPrice.com",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOWUyczd2X3lmM0dQc2xIRU51SHRrbU5sVldQbEoySklyLTVHenNWTVZmQkhra0NYQTlBYWxQXzFfSXJlQ3JTRGJBYXEwNG5tLXhySFdURFZiUHNzZWpsUVYwSHlnMWxIb0VjWlBVNnpNWkNFcWhZUWhzc2tMeTg3R3hpZ0lfdWNJQW5OZTk5eUJkc2lUdmF6U3lKeVdHajk2NnRNYkhLeTkyam10VzN30gG0AUFVX3lxTE1MUWg2dVJGQW1sM2VhOFBrdFdOWXZ2S1JvaV9MQTJ1YjNPanhZcGduRjFZZmlsNmZnX0RRbFk3Z20tX0VLTm1rOEl5WVJzVFFWbEpLd3FmaTF6VGFIdldzcFlsTzhlaVdFallSaS05bVE0Um1xZVlqckJkdkl6QU9xNGNFUERaZnM2S0o5SFQ4RjQ2cUdLMllKYVFZR2lDT0hfMVRucmNOWU1aZVFsQjRTazZBUg?oc=5",
-  "published": 1796778000,
-  "id": "nae5973e57d",
-  "symbol": "NG=F",
-  "symbols": [
-   "NG=F"
-  ],
-  "seen": 1796794363
- },
- {
-  "title": "December Silver Price Outlook: What Could Sustain the Rebound?",
-  "source": "GoldSilver",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeTVPa3o0anRMSmwzZWd1SkxSTjI1MzZLWExpcFg4ZlExTGJvQmhPWFdwZWMxQWh1MzBRaHpfZ0VrVzZsOGFNcU5RZlVqb09vZW9Za2lhNXpQZFpqSTJ5TXAwRWFDRjFXY3Zrb2pYRVhaVTNycjZCM000SzNpQnZUbjgydDd2RUE?oc=5",
-  "published": 1796776030,
-  "id": "n531d888431",
-  "symbol": "SI=F",
-  "symbols": [
-   "SI=F"
-  ],
-  "seen": 1796794363
- },
- {
-  "title": "While Asia and Europe Scramble for Natural Gas, the US Glut Has Nowhere to Go",
-  "source": "EnergyNow.com",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR0NqbzFZdzY2b2wzLTV2emVwQjJzT05rLWdwVVNzYXJWYzdBejJtVjNtTjdRcGg1dFhfVVVUWlQxRGFFNGZoNWp0YzJRVWlPV1dXYU8zSEdtUVV4WkxUY0VReDBUbDU0NFl4X3RmM3ByVWltVXliay12STItUDI1aW5sbk10ZU9UcUdjX3hTWm4ya2FrdTdjbE5Rb3VPMmVjdFVWX1NvejZfMFE?oc=5",
-  "published": 1796775435,
-  "id": "n89384008f1",
-  "symbol": "NG=F",
-  "symbols": [
-   "NG=F"
   ],
   "seen": 1796794363
  },
@@ -1737,18 +1916,6 @@
   "seen": 1796848574
  },
  {
-  "title": "Brent Crude Oil Price Jumps After Attack on Iran\u2019s South Pars Field",
-  "source": "EnergyNow.com",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1BJTnRPVzRvWThVQmxiYVA5SDRZc1lJVXhCeENHMGVpaThRRTVJN0hvbGtXaWsxZmc2VEctOE1SRjhhR0lRcUVWeVdtdGJZbzVIWUpNelVha0M2aFctTEZzYUxKOHpiVkpvMlp6LVotLXF1MVlrWTNFemRsVjlmcE1Rd2hoT2FTUElLLUVCUEN1ZUhXTjRjdDNoZw?oc=5",
-  "published": 1796774237,
-  "id": "n3cd9fbc547",
-  "symbol": "BZ=F",
-  "symbols": [
-   "BZ=F"
-  ],
-  "seen": 1796794363
- },
- {
   "title": "Soybeans Rally as Corn Slips Ahead of Key USDA Report",
   "source": "AgroLatam",
   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRUhHalpOZDJIWWpnOXZsOV9NOS02SGN5ekJqSGRQOE5hNkFaMW1KTTBydHBiMEotSEpleG16dnBJbHBNQ2YwcVpZRDVnRHFRc1NiWVRsVmF3b3N5UTkyR1VOZnZkV3A0WTR6MVhNdHZ5YmlIMzZzZnRzeGpwRTdBc0JpS1ZEajBJdXY3ZTJsSDBHYVk?oc=5",
@@ -1759,173 +1926,5 @@
    "ZC=F"
   ],
   "seen": 1796794363
- },
- {
-  "title": "Robusta Coffee Sinks on Robust Global Supplies",
-  "source": "Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd2JpbmU3dEJCZ3JQYUdUVVJjM09sVTRBSTM4Vk9wY29nYjdsOVBNVGFycWdkM3NPcEFoUW02N1cwdXh6NzRxcFNvTDg1OUs4di03a0RDV0I4Tkd2VjlYMTh5S3p0SU0td3V1OGY2a3AxMUQ5U2VBTXlkWm0wYU9pOQ?oc=5",
-  "published": 1796763540,
-  "id": "nba440d0715",
-  "symbol": "KC=F",
-  "symbols": [
-   "KC=F"
-  ],
-  "seen": 1796794363
- },
- {
-  "title": "Oil prices rise as Middle East supply concerns offset demand fears",
-  "source": "Reuters",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
-  "published": 1796762607,
-  "id": "ne0870fe292",
-  "symbol": "BZ=F",
-  "symbols": [
-   "BZ=F"
-  ],
-  "seen": 1796794363
- },
- {
-  "title": "Cotton Fading Back on Tuesday",
-  "source": "Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5RjBwYWoyendCX25qMFdJQ3puZ3ppYkVneHdQdkYxM2tvaF95eW5rSmFNR0ZhcTgzT0FrTGloMGJKZ3B2Qno5a1hrMjJ5QkVDdTVlU1VHNDNtQkg5eVdYNmhaem9BUlpyRHc?oc=5",
-  "published": 1796761200,
-  "id": "nb8db11e574",
-  "symbol": "CC=F",
-  "symbols": [
-   "CC=F"
-  ],
-  "seen": 1796794363
- },
- {
-  "title": "Corn Pushing Lower on Tuesday",
-  "source": "Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2RUtVel91V3V5OWVYckQ1SmF3MHQtY2JrZmhLNkhka1loSDh2dmp2ZWM1Tkl2dkcyZHc2TnVKUGFnR1JfTVZEQlhfQzBMdFZFZWxlbEJuU29UN3dIUjZzZUI3SWxVZ0VRLUE?oc=5",
-  "published": 1796760900,
-  "id": "n14c09d8ffc",
-  "symbol": "ZC=F",
-  "symbols": [
-   "ZC=F"
-  ],
-  "seen": 1796794363
- },
- {
-  "title": "Dollar Strength and Soaring ICE Inventories Weigh on Cocoa Prices",
-  "source": "TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa3NRVnVmdUdGaXJWY0ZiN0lUbV9EZEtQUW15TWZrWGctOUdYNW55WmVjRXNzMk5fME9Ub2ttZldoY0RuVjhxOWVtZ1FjRldqLU9ULXpzdkllWjVtWGZnTlg2YVZRVjFzZFJibWUxNk9SQ0YtSUJRa1ZTekhxNnVQM2c1aVdqa2VTZWZZXzlHUGVfLV9HODVDRVY3R1ZqdkNjM0ItemY0ZjJzVHRoNFlEcFFwTGV1clM2T2VidlB2OEplQQ?oc=5",
-  "published": 1796757708,
-  "id": "n7560d52e41",
-  "symbol": "CC=F",
-  "symbols": [
-   "CC=F"
-  ],
-  "seen": 1796794363
- },
- {
-  "title": "Coffee TAS Mar '27 Futures Price History",
-  "source": "Barchart.com",
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tUDFYT1l2ZGxLd01GRTZoVERrQUM3YjB1TFV3YlBVNVdHTG1aSFNfNmVlU25TamJkUk5PWDZVVGE1MEZKRkRBcDV3eEFOZ0llUTBKRE9abUFGRnVZbW1ZSk42SE1MRGRWa1JPVmdoTHU3MXppNUhQVDFPQQ?oc=5",
-  "published": 1796756517,
-  "id": "n66942fe112",
-  "symbol": "KC=F",
-  "symbols": [
-   "KC=F"
-  ],
-  "seen": 1796794363
- },
- {
-  "title": "Sputtering Post-Harvest Rallies Look for Fundamental Support in Thursday's WASDE",
-  "source": "DTN Progressive Farmer",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUHZWZ0FSQVZzclpZa2R3QUE1Q2dJbGxuVzBKN1otd1pFNWNidWJjc3YtZkpmSTVqSVA4YjhCT1pEWUJlaC11My10M2tYZklIMnE3UERaajZ4WnNYeUhuQTBWb2VuTUpWUUJ3Z3pXRkRTZ2JuQnoxU0huT3hqcUFuanR0RTd4WWJmNEJyM3JzZmxuajFPVHZuc0RGSjZDX1pxQ2o0?oc=5",
-  "published": 1796753340,
-  "id": "nfc9a05e07c",
-  "symbol": "ZC=F",
-  "symbols": [
-   "ZC=F"
-  ],
-  "seen": 1796894626
- },
- {
-  "title": "Cocoa Prices Erase Early Gains on Dollar Strength",
-  "source": "Barchart.com",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeURhSmNqMUd2ZlhlQ0RYdERJc3RkZlY3MUlzZDN0N3hWSXFTOFBRbDZWTTM2R0pNVWRQZFhDaEhNRFV0UVd0bU04cG5ITTNUeEdPZ3Q1TGhWTVpNcWtGNGxsd0RUcUZ1WURvRWtqWnUzRGdxVkVpUEV6Rk5uaE4xM2thS2NUZDZSMWp6aVhjcnNDNmRhZ0JLaw?oc=5",
-  "published": 1796749545,
-  "id": "n8ab8e36a7d",
-  "symbol": "CC=F",
-  "symbols": [
-   "CC=F"
-  ],
-  "seen": 1796760917
- },
- {
-  "title": "Brazil Real Weakness and Ample Supplies Pressure Coffee Prices",
-  "source": "Barchart.com",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONFd6VzdQZFNVdmpqOUVhaVRlU0R4MXhac05Nb0hHWlZ1d2JRdmJrVUNacUhkTVoydlJxYkVsX0NyTEpTVVQ5UG9yV0kwMzZUS1ZpRUNfTEVWOVdOYWpCRXp6Rmt5M1Y2Y2hFVFpIQ1lxdnU3dWpqSXgwazU2dmRLMTQzUUg3VEU3SU1lSG5qRWU4QTFaZzU2Wmt3U1YtM2tUbWpBVW1zSE1OUQ?oc=5",
-  "published": 1796748276,
-  "id": "nce94a8672a",
-  "symbol": "KC=F",
-  "symbols": [
-   "KC=F"
-  ],
-  "seen": 1796760917
- },
- {
-  "title": "Corn Showing Fractional Tuesday Losses",
-  "source": "Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HZzJVWnFyMXNlUkdOSkt0M2laUGg1cTgwNktkeDl5MTFla2RVT3gwMjZURmk2VjM0QzhCU0xHcS1pbkY3Zjk0eEJ3OHhqLTZWQ2lPSS1HUHV5cjhwQlk0SmlkTGc3VkxyTjNoQ0t3c0haV20xLS16bUl3?oc=5",
-  "published": 1796744340,
-  "id": "n7b517ef4e6",
-  "symbol": "ZC=F",
-  "symbols": [
-   "ZC=F"
-  ],
-  "seen": 1796760917
- },
- {
-  "title": "2027 Grain Market Outlook: What Will Drive Prices and Farm Profitability?",
-  "source": "AgroLatam",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRDFzYmgxTnhIeGNvSEh5N2lmNnpvb1hSOEZPZzVuc0FKdG5rbDR4R2JpSXB6dWlUeFQ3cGlVSXh3RUZsWTJoS3hURkJKeklvR3FCVFJRUmhQYmhvcGItQ0Y5UkRGTDdRbHFOQ2Y5V01mdWM5MWl4Zzc4WFFubXdlb1VwSHZPcHJ3dzhtUGFaM29VNXRZNy15NTA5bTc2aE95V2NTSHd0SUtxMWM?oc=5",
-  "published": 1796742675,
-  "id": "n5077e1d138",
-  "symbol": "ZC=F",
-  "symbols": [
-   "ZC=F"
-  ],
-  "seen": 1796760917
- },
- {
-  "title": "Coffee futures consolidate near 262.52 support as weak momentum persists",
-  "source": "Traders Union",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUHBLR0otR2JHX1VzZHVhQ3UyRnQ2dmlHMmhLNUUzbnRQdHp6Y2V3M3IwNWl4S05EdXdSeUU3U0JUUEtiaV9ubmlWaXhvOUR0bWpDRTBNNzVyTUgzeWsyVEVueFNwcFB2RW52TmhhM25FOG1XWFFKT2xsMzJVMFpuR0Q5Sm9ZSmFfa1dsVnNydmVscDNGRnByUA?oc=5",
-  "published": 1796739162,
-  "id": "nba5c683dcb",
-  "symbol": "KC=F",
-  "symbols": [
-   "KC=F"
-  ],
-  "seen": 1796760917
- },
- {
-  "title": "Cocoa futures technical analysis: Sellers control momentum as price nears $5,334 support",
-  "source": "Traders Union",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdnY1ZHBSVlNkeVBFdTZueXNNT2dwMHRNVmhTNHhyeGFDMVo3WmoxdUJzNkZCSUJ5LTJHOUZZQjJDVjRsYWZ0YUtzTXVoQldGaFl4ZjFWRDZTWmxXWXp3bEJ1QnlxNUs5QUw1QW5CSUdFaUQ3bU9HcXI0RXI4ZGhPbkdJemowRWFzeHJfeTRoSERwUWVTSEh3?oc=5",
-  "published": 1796738801,
-  "id": "n9ccfaf72df",
-  "symbol": "CC=F",
-  "symbols": [
-   "CC=F"
-  ],
-  "seen": 1796760917
- },
- {
-  "title": "Coffee prices in the Central Highlands of Vietnam rise against the trend on the London exchange: Temporary support or a signal of supply-demand divergence?",
-  "source": "Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMUtha1JyODZvWkYycEhUMEwyNzczOGlCWE9WZWhzVWx5ejhWM3BSMC1ld0Fpc0pBMEpqR3VNZjNMbThhSTNlNms1TEpid29TUEQ5cWVRd20wb1d2ZDl2bTBwUVJpUWZINUF6NWdxdU94NGpDdTFPaTNqcnJPblJGczJPNThlYXk2Q3dGdnRTeGFUd1UxcDdVcjBXSzF5d20zcmxFTWNaSzZkUWRsWXdQTVA2RTJYVmVuNm1PNkc0OVM?oc=5",
-  "published": 1796712509,
-  "id": "n1f5efd1493",
-  "symbol": "KC=F",
-  "symbols": [
-   "KC=F"
-  ],
-  "seen": 1796715217
  }
 ]
