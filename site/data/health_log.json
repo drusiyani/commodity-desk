@@ -1,14 +1,5 @@
 [
  {
-  "t": 1791387140,
-  "problems": [
-   "claude"
-  ],
-  "missing": [],
-  "kronos_skipped": [],
-  "kronos_seconds": 135.2
- },
- {
   "t": 1791390208,
   "problems": [
    "claude"
@@ -2885,5 +2876,12 @@
   "missing": [],
   "kronos_skipped": [],
   "kronos_seconds": 118.7
+ },
+ {
+  "t": 1797256232,
+  "problems": [],
+  "missing": [],
+  "kronos_skipped": [],
+  "kronos_seconds": 118.2
  }
 ]
