@@ -1,22 +1,22 @@
 {
  "DX-Y.NYB": {
   "name": "US dollar index",
-  "last": 105.817,
-  "chg": 0.00291
+  "last": 105.959,
+  "chg": 0.00037
  },
  "^TNX": {
   "name": "US 10-year yield",
-  "last": 4.885,
-  "chg": 0.00041
+  "last": 4.859,
+  "chg": -0.00491
  },
  "GBPUSD=X": {
   "name": "GBP/USD",
-  "last": 1.2881,
-  "chg": -0.00207
+  "last": 1.2832,
+  "chg": -0.00661
  },
  "^GSPC": {
   "name": "S&P 500",
-  "last": 7066.1699,
-  "chg": 0.00278
+  "last": 6984.5801,
+  "chg": -0.01155
  }
 }
