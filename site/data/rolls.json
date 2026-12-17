@@ -1,5 +1,5 @@
 {
- "t": 1797531550,
+ "t": 1797547465,
  "applied": {
   "CL=F": 1797292800,
   "BZ=F": 1795392000,
@@ -28,8 +28,8 @@
    "note": "holding Feb 2027 (CLG27.NYM), priced from that contract's own prices; 2 rolls measured from both contracts' prices, 1 estimated from the jump on Yahoo's switch date",
    "rolls": [
     {
-     "t": 1792620000,
-     "ratio": 1.000612,
+     "t": 1792548000,
+     "ratio": 1.000804,
      "how": "detected",
      "from": "Nov 2026",
      "to": "Dec 2026"
@@ -61,7 +61,7 @@
    "rolls": [
     {
      "t": 1793574000,
-     "ratio": 0.985455,
+     "ratio": 0.985457,
      "how": "detected",
      "from": "Dec 2026",
      "to": "Jan 2027"
@@ -78,8 +78,8 @@
    "note": "holding Jan 2027 (NGF27.NYM), priced from that contract's own prices; 1 roll measured from both contracts' prices, 1 estimated from the jump on Yahoo's switch date",
    "rolls": [
     {
-     "t": 1793322000,
-     "ratio": 1.002458,
+     "t": 1793138400,
+     "ratio": 1.001647,
      "how": "detected",
      "from": "Nov 2026",
      "to": "Dec 2026"
@@ -121,8 +121,8 @@
    "note": "holding Mar 2027 (SIH27.CMX), priced from that contract's own prices; 1 roll measured from both contracts' prices, 1 estimated from the jump on Yahoo's switch date",
    "rolls": [
     {
-     "t": 1793322000,
-     "ratio": 0.994331,
+     "t": 1793311200,
+     "ratio": 1.000507,
      "how": "detected",
      "from": "Oct 2026",
      "to": "Nov 2026"
@@ -147,7 +147,7 @@
    "rolls": [
     {
      "t": 1793138400,
-     "ratio": 0.998809,
+     "ratio": 0.998807,
      "how": "detected",
      "from": "Oct 2026",
      "to": "Nov 2026"
