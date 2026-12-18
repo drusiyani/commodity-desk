@@ -1,6 +1,6 @@
 {
- "date": "2026-12-17",
- "fetched": 1797485945,
+ "date": "2026-12-18",
+ "fetched": 1797559534,
  "markets": {
   "CL=F": {
    "weekly": [
@@ -1834,30 +1834,30 @@
     {
      "time": 1797724800,
      "open": 76.1759,
-     "high": 79.57,
+     "high": 80.75,
      "low": 75.18,
-     "close": 79.45
+     "close": 80.64
     }
    ],
    "stats": {
-    "last": 79.45,
+    "last": 80.64,
     "hi5": 112.9232,
     "lo5": 51.4902,
     "hi5_date": "Mar 2026",
     "lo5_date": "Dec 2025",
-    "pos5": 0.455,
-    "from_high": -0.2964,
+    "pos5": 0.474,
+    "from_high": -0.2859,
     "hi1": 112.9232,
     "lo1": 51.6962,
-    "r1": 0.5349156379783564,
-    "r3": 0.22417279961202374,
-    "r5": 0.36958690067631816,
-    "ma200": 83.7343,
-    "vol": 0.568,
-    "move": 0.0206,
+    "r1": 0.5579056118827832,
+    "r3": 0.24250846576932328,
+    "r5": 0.3901005799478803,
+    "ma200": 83.7402,
+    "vol": 0.5686,
+    "move": 0.0208,
     "month": 12,
     "season": {
-     "avg": -0.0089,
+     "avg": -0.0059,
      "up": 1,
      "n": 5
     },
@@ -1867,7 +1867,7 @@
      "n": 5
     }
    },
-   "text": "5-year range 51.4902 (Dec 2025) to 112.923 (Mar 2026), now at 46% of it and -30% from the high; 1-year range 51.6962-112.923; returns 1y +53%, 3y +22%, 5y +37%; below its 200-day average (83.7343); volatility 57% a year, typical daily move 2.1%; Dec has averaged -0.9% (up 1 of 5 years); Jan has averaged +8.0% (up 4 of 5 years)",
+   "text": "5-year range 51.4902 (Dec 2025) to 112.923 (Mar 2026), now at 47% of it and -29% from the high; 1-year range 51.6962-112.923; returns 1y +56%, 3y +24%, 5y +39%; below its 200-day average (83.7402); volatility 57% a year, typical daily move 2.1%; Dec has averaged -0.6% (up 1 of 5 years); Jan has averaged +8.0% (up 4 of 5 years)",
    "data": "holding Feb 2027 (CLG27.NYM), priced from that contract's own prices; 2 rolls measured from both contracts' prices, 31 estimated from the jump on Yahoo's switch date"
   },
   "BZ=F": {
@@ -3702,30 +3702,30 @@
     {
      "time": 1797724800,
      "open": 84.5,
-     "high": 88.11,
+     "high": 89.54,
      "low": 82.6,
-     "close": 87.96
+     "close": 89.49
     }
    ],
    "stats": {
-    "last": 87.96,
+    "last": 89.49,
     "hi5": 109.4809,
     "lo5": 32.722,
     "hi5_date": "Oct 2026",
     "lo5_date": "Dec 2021",
-    "pos5": 0.72,
-    "from_high": -0.1966,
+    "pos5": 0.74,
+    "from_high": -0.1826,
     "hi1": 109.4809,
     "lo1": 43.1668,
-    "r1": 1.0373314443284993,
-    "r3": 0.8213589521855853,
-    "r5": 1.5323452789716052,
-    "ma200": 82.6803,
-    "vol": 0.5367,
-    "move": 0.0195,
+    "r1": 1.0727693098956896,
+    "r3": 0.8530401368435023,
+    "r5": 1.5763935421129438,
+    "ma200": 82.688,
+    "vol": 0.5375,
+    "move": 0.0198,
     "month": 12,
     "season": {
-     "avg": -0.0146,
+     "avg": -0.0113,
      "up": 1,
      "n": 5
     },
@@ -3735,7 +3735,7 @@
      "n": 5
     }
    },
-   "text": "5-year range 32.722 (Dec 2021) to 109.481 (Oct 2026), now at 72% of it and -20% from the high; 1-year range 43.1668-109.481; returns 1y +104%, 3y +82%, 5y +153%; above its 200-day average (82.6803); volatility 54% a year, typical daily move 1.9%; Dec has averaged -1.5% (up 1 of 5 years); Jan has averaged +8.1% (up 4 of 5 years)",
+   "text": "5-year range 32.722 (Dec 2021) to 109.481 (Oct 2026), now at 74% of it and -18% from the high; 1-year range 43.1668-109.481; returns 1y +107%, 3y +85%, 5y +158%; above its 200-day average (82.688); volatility 54% a year, typical daily move 2.0%; Dec has averaged -1.1% (up 1 of 5 years); Jan has averaged +8.1% (up 4 of 5 years)",
    "data": "holding Feb 2027 (BZG27.NYM), priced from that contract's own prices; 1 roll measured from both contracts' prices, 43 estimated from the jump on Yahoo's switch date"
   },
   "NG=F": {
@@ -5571,29 +5571,29 @@
      "time": 1797724800,
      "open": 3.906,
      "high": 4.032,
-     "low": 3.8,
-     "close": 3.928
+     "low": 3.618,
+     "close": 3.624
     }
    ],
    "stats": {
-    "last": 3.928,
+    "last": 3.624,
     "hi5": 32.349,
     "lo5": 1.8159,
     "hi5_date": "Jun 2022",
     "lo5_date": "Aug 2025",
-    "pos5": 0.069,
-    "from_high": -0.8786,
+    "pos5": 0.059,
+    "from_high": -0.888,
     "hi1": 5.7028,
     "lo1": 1.9883,
-    "r1": 0.7953571340977534,
-    "r3": 0.03042490756140781,
-    "r5": -0.5306518927634379,
-    "ma200": 3.6819,
-    "vol": 0.7348,
-    "move": 0.0282,
+    "r1": 0.6564089685150927,
+    "r3": -0.049322819482488844,
+    "r5": -0.5669761745910686,
+    "ma200": 3.6804,
+    "vol": 0.7384,
+    "move": 0.0293,
     "month": 12,
     "season": {
-     "avg": -0.0647,
+     "avg": -0.0827,
      "up": 2,
      "n": 5
     },
@@ -5603,7 +5603,7 @@
      "n": 5
     }
    },
-   "text": "5-year range 1.8159 (Aug 2025) to 32.349 (Jun 2022), now at 7% of it and -88% from the high; 1-year range 1.9883-5.7028; returns 1y +80%, 3y +3%, 5y -53%; above its 200-day average (3.6819); volatility 73% a year, typical daily move 2.8%; Dec has averaged -6.5% (up 2 of 5 years); Jan has averaged +35.3% (up 2 of 5 years)",
+   "text": "5-year range 1.8159 (Aug 2025) to 32.349 (Jun 2022), now at 6% of it and -89% from the high; 1-year range 1.9883-5.7028; returns 1y +66%, 3y -5%, 5y -57%; below its 200-day average (3.6804); volatility 74% a year, typical daily move 2.9%; Dec has averaged -8.3% (up 2 of 5 years); Jan has averaged +35.3% (up 2 of 5 years)",
    "data": "holding Jan 2027 (NGF27.NYM), priced from that contract's own prices; 1 roll measured from both contracts' prices, 45 estimated from the jump on Yahoo's switch date"
   },
   "GC=F": {
@@ -7440,28 +7440,28 @@
      "open": 3756.3,
      "high": 3770.5,
      "low": 3632.7,
-     "close": 3699.3
+     "close": 3724.0
     }
    ],
    "stats": {
-    "last": 3699.3,
+    "last": 3724.0,
     "hi5": 5743.7652,
     "lo5": 2028.9234,
     "hi5_date": "Jan 2026",
     "lo5_date": "Nov 2022",
-    "pos5": 0.45,
-    "from_high": -0.3559,
+    "pos5": 0.456,
+    "from_high": -0.3516,
     "hi1": 5743.7652,
     "lo1": 3453.8,
-    "r1": -0.18160053421179834,
-    "r3": 0.5521327695683775,
-    "r5": 0.6185405171069023,
-    "ma200": 4382.2389,
-    "vol": 0.292,
-    "move": 0.0124,
+    "r1": -0.17613614187345294,
+    "r3": 0.5624962445811035,
+    "r5": 0.6293473917087358,
+    "ma200": 4382.3624,
+    "vol": 0.2924,
+    "move": 0.0125,
     "month": 12,
     "season": {
-     "avg": 0.0104,
+     "avg": 0.0118,
      "up": 4,
      "n": 5
     },
@@ -7471,7 +7471,7 @@
      "n": 5
     }
    },
-   "text": "5-year range 2028.92 (Nov 2022) to 5743.77 (Jan 2026), now at 45% of it and -36% from the high; 1-year range 3453.8-5743.77; returns 1y -18%, 3y +55%, 5y +62%; below its 200-day average (4382.24); volatility 29% a year, typical daily move 1.2%; Dec has averaged +1.0% (up 4 of 5 years); Jan has averaged +3.4% (up 3 of 5 years)",
+   "text": "5-year range 2028.92 (Nov 2022) to 5743.77 (Jan 2026), now at 46% of it and -35% from the high; 1-year range 3453.8-5743.77; returns 1y -18%, 3y +56%, 5y +63%; below its 200-day average (4382.36); volatility 29% a year, typical daily move 1.2%; Dec has averaged +1.2% (up 4 of 5 years); Jan has averaged +3.4% (up 3 of 5 years)",
    "data": "holding Feb 2027 (GCG27.CMX), priced from that contract's own prices; 1 roll measured from both contracts' prices, 21 estimated from the jump on Yahoo's switch date"
   },
   "SI=F": {
@@ -9308,28 +9308,28 @@
      "open": 44.075,
      "high": 44.335,
      "low": 41.54,
-     "close": 43.14
+     "close": 43.395
     }
    ],
    "stats": {
-    "last": 43.14,
+    "last": 43.395,
     "hi5": 124.3045,
     "lo5": 17.3322,
     "hi5_date": "Jan 2026",
     "lo5_date": "Sep 2022",
-    "pos5": 0.241,
-    "from_high": -0.6529,
+    "pos5": 0.244,
+    "from_high": -0.6509,
     "hi1": 124.3045,
     "lo1": 38.42,
-    "r1": -0.2705667875624018,
-    "r3": 0.8680022047288627,
-    "r5": 0.939151113245299,
-    "ma200": 65.4025,
-    "vol": 0.6624,
-    "move": 0.024,
+    "r1": -0.2662550988530379,
+    "r3": 0.8790439887851178,
+    "r5": 0.9506134593767421,
+    "ma200": 65.4038,
+    "vol": 0.6628,
+    "move": 0.0241,
     "month": 12,
     "season": {
-     "avg": 0.0374,
+     "avg": 0.0386,
      "up": 2,
      "n": 5
     },
@@ -9339,7 +9339,7 @@
      "n": 5
     }
    },
-   "text": "5-year range 17.3322 (Sep 2022) to 124.305 (Jan 2026), now at 24% of it and -65% from the high; 1-year range 38.42-124.305; returns 1y -27%, 3y +87%, 5y +94%; below its 200-day average (65.4025); volatility 66% a year, typical daily move 2.4%; Dec has averaged +3.7% (up 2 of 5 years); Jan has averaged +5.5% (up 3 of 5 years)",
+   "text": "5-year range 17.3322 (Sep 2022) to 124.305 (Jan 2026), now at 24% of it and -65% from the high; 1-year range 38.42-124.305; returns 1y -27%, 3y +88%, 5y +95%; below its 200-day average (65.4038); volatility 66% a year, typical daily move 2.4%; Dec has averaged +3.9% (up 2 of 5 years); Jan has averaged +5.5% (up 3 of 5 years)",
    "data": "holding Mar 2027 (SIH27.CMX), priced from that contract's own prices; 2 rolls measured from both contracts' prices, 19 estimated from the jump on Yahoo's switch date"
   },
   "HG=F": {
@@ -11176,28 +11176,28 @@
      "open": 5.488,
      "high": 5.5165,
      "low": 5.2455,
-     "close": 5.4165
+     "close": 5.486
     }
    ],
    "stats": {
-    "last": 5.4165,
+    "last": 5.486,
     "hi5": 7.039,
     "lo5": 2.9679,
     "hi5_date": "Sep 2026",
     "lo5_date": "Jul 2022",
-    "pos5": 0.601,
-    "from_high": -0.2305,
+    "pos5": 0.619,
+    "from_high": -0.2206,
     "hi1": 7.039,
     "lo1": 5.2455,
-    "r1": -0.05583135090060176,
-    "r3": 0.5118940843866504,
-    "r5": 0.34915478003561984,
-    "ma200": 6.3912,
-    "vol": 0.2796,
-    "move": 0.013,
+    "r1": -0.0437165736109264,
+    "r3": 0.5312934365420021,
+    "r5": 0.36646599843396754,
+    "ma200": 6.3915,
+    "vol": 0.281,
+    "move": 0.0132,
     "month": 12,
     "season": {
-     "avg": 0.0146,
+     "avg": 0.0171,
      "up": 3,
      "n": 5
     },
@@ -11207,7 +11207,7 @@
      "n": 5
     }
    },
-   "text": "5-year range 2.9679 (Jul 2022) to 7.039 (Sep 2026), now at 60% of it and -23% from the high; 1-year range 5.2455-7.039; returns 1y -6%, 3y +51%, 5y +35%; below its 200-day average (6.3912); volatility 28% a year, typical daily move 1.3%; Dec has averaged +1.5% (up 3 of 5 years); Jan has averaged +3.6% (up 4 of 5 years)",
+   "text": "5-year range 2.9679 (Jul 2022) to 7.039 (Sep 2026), now at 62% of it and -22% from the high; 1-year range 5.2455-7.039; returns 1y -4%, 3y +53%, 5y +37%; below its 200-day average (6.3915); volatility 28% a year, typical daily move 1.3%; Dec has averaged +1.7% (up 3 of 5 years); Jan has averaged +3.6% (up 4 of 5 years)",
    "data": "holding Mar 2027 (HGH27.CMX), priced from that contract's own prices; 2 rolls measured from both contracts' prices, 16 estimated from the jump on Yahoo's switch date"
   },
   "KC=F": {
@@ -13042,30 +13042,30 @@
     {
      "time": 1797724800,
      "open": 273.1,
-     "high": 276.85,
+     "high": 283.8,
      "low": 266.15,
-     "close": 272.5
+     "close": 282.6
     }
    ],
    "stats": {
-    "last": 272.5,
+    "last": 282.6,
     "hi5": 381.4123,
     "lo5": 98.3658,
     "hi5_date": "Oct 2025",
     "lo5_date": "Jan 2023",
-    "pos5": 0.615,
-    "from_high": -0.2856,
+    "pos5": 0.651,
+    "from_high": -0.2591,
     "hi1": 339.2666,
     "lo1": 217.6503,
-    "r1": -0.19294991007052353,
-    "r3": 0.8769950994700335,
-    "r5": 0.6781089787233141,
-    "ma200": 274.6545,
-    "vol": 0.3966,
-    "move": 0.0151,
+    "r1": -0.144501728354126,
+    "r3": 0.8935470100594674,
+    "r5": 0.7403068169892586,
+    "ma200": 274.7828,
+    "vol": 0.3978,
+    "move": 0.0155,
     "month": 12,
     "season": {
-     "avg": -0.0219,
+     "avg": -0.0144,
      "up": 2,
      "n": 5
     },
@@ -13075,7 +13075,7 @@
      "n": 5
     }
    },
-   "text": "5-year range 98.3658 (Jan 2023) to 381.412 (Oct 2025), now at 62% of it and -29% from the high; 1-year range 217.65-339.267; returns 1y -19%, 3y +88%, 5y +68%; below its 200-day average (274.654); volatility 40% a year, typical daily move 1.5%; Dec has averaged -2.2% (up 2 of 5 years); Jan has averaged +5.8% (up 4 of 5 years)",
+   "text": "5-year range 98.3658 (Jan 2023) to 381.412 (Oct 2025), now at 65% of it and -26% from the high; 1-year range 217.65-339.267; returns 1y -14%, 3y +89%, 5y +74%; above its 200-day average (274.783); volatility 40% a year, typical daily move 1.6%; Dec has averaged -1.4% (up 2 of 5 years); Jan has averaged +5.8% (up 4 of 5 years)",
    "data": "holding Mar 2027 (KCH27.NYB), priced from that contract's own prices; 2 rolls measured from both contracts' prices, 19 estimated from the jump on Yahoo's switch date"
   },
   "ZW=F": {
@@ -14912,28 +14912,28 @@
      "open": 560.25,
      "high": 563.75,
      "low": 546.0,
-     "close": 551.25
+     "close": 553.0
     }
    ],
    "stats": {
-    "last": 551.25,
+    "last": 553.0,
     "hi5": 2073.2054,
     "lo5": 530.6441,
     "hi5_date": "Mar 2022",
     "lo5_date": "Oct 2025",
-    "pos5": 0.013,
-    "from_high": -0.7341,
+    "pos5": 0.014,
+    "from_high": -0.7333,
     "hi1": 815.8312,
     "lo1": 545.1837,
-    "r1": -0.004749296922092139,
-    "r3": -0.2541086329047427,
-    "r5": -0.5110148973907047,
-    "ma200": 659.6651,
-    "vol": 0.2735,
-    "move": 0.0104,
+    "r1": -0.0015897708805749922,
+    "r3": -0.25174072380285306,
+    "r5": -0.5094625637316275,
+    "ma200": 659.6738,
+    "vol": 0.2736,
+    "move": 0.0105,
     "month": 12,
     "season": {
-     "avg": 0.0054,
+     "avg": 0.006,
      "up": 1,
      "n": 5
     },
@@ -14943,7 +14943,7 @@
      "n": 5
     }
    },
-   "text": "5-year range 530.644 (Oct 2025) to 2073.21 (Mar 2022), now at 1% of it and -73% from the high; 1-year range 545.184-815.831; returns 1y -0%, 3y -25%, 5y -51%; below its 200-day average (659.665); volatility 27% a year, typical daily move 1.0%; Dec has averaged +0.5% (up 1 of 5 years); Jan has averaged -0.5% (up 2 of 5 years)",
+   "text": "5-year range 530.644 (Oct 2025) to 2073.21 (Mar 2022), now at 1% of it and -73% from the high; 1-year range 545.184-815.831; returns 1y -0%, 3y -25%, 5y -51%; below its 200-day average (659.674); volatility 27% a year, typical daily move 1.1%; Dec has averaged +0.6% (up 1 of 5 years); Jan has averaged -0.5% (up 2 of 5 years)",
    "data": "holding Mar 2027 (ZWH27.CBT), priced from that contract's own prices; 1 roll measured from both contracts' prices, 24 estimated from the jump on Yahoo's switch date"
   },
   "ZC=F": {
@@ -16780,28 +16780,28 @@
      "open": 444.75,
      "high": 447.0,
      "low": 437.5,
-     "close": 439.5
+     "close": 441.5
     }
    ],
    "stats": {
-    "last": 439.5,
+    "last": 441.5,
     "hi5": 858.8901,
     "lo5": 431.9029,
     "hi5_date": "Jun 2023",
     "lo5_date": "Jun 2026",
-    "pos5": 0.018,
-    "from_high": -0.4883,
+    "pos5": 0.022,
+    "from_high": -0.486,
     "hi1": 566.0195,
     "lo1": 431.9029,
-    "r1": -0.12548314374307767,
-    "r3": -0.3313945440716298,
-    "r5": -0.23890561431094626,
-    "ma200": 493.0029,
-    "vol": 0.2086,
-    "move": 0.0087,
+    "r1": -0.12150354485226122,
+    "r3": -0.3283519708933438,
+    "r5": -0.235442158630905,
+    "ma200": 493.0129,
+    "vol": 0.2088,
+    "move": 0.0088,
     "month": 12,
     "season": {
-     "avg": -0.0015,
+     "avg": -0.0006,
      "up": 2,
      "n": 5
     },
@@ -16811,1751 +16811,1751 @@
      "n": 5
     }
    },
-   "text": "5-year range 431.903 (Jun 2026) to 858.89 (Jun 2023), now at 2% of it and -49% from the high; 1-year range 431.903-566.019; returns 1y -13%, 3y -33%, 5y -24%; below its 200-day average (493.003); volatility 21% a year, typical daily move 0.9%; Dec has averaged -0.1% (up 2 of 5 years); Jan has averaged +0.6% (up 3 of 5 years)",
+   "text": "5-year range 431.903 (Jun 2026) to 858.89 (Jun 2023), now at 2% of it and -49% from the high; 1-year range 431.903-566.019; returns 1y -12%, 3y -33%, 5y -24%; below its 200-day average (493.013); volatility 21% a year, typical daily move 0.9%; Dec has averaged -0.1% (up 2 of 5 years); Jan has averaged +0.6% (up 3 of 5 years)",
    "data": "holding Mar 2027 (ZCH27.CBT), priced from that contract's own prices; 1 roll measured from both contracts' prices, 24 estimated from the jump on Yahoo's switch date"
   },
   "CC=F": {
    "weekly": [
     {
      "time": 1639872000,
-     "open": 1128.8695,
-     "high": 1133.3139,
-     "low": 1101.3144,
-     "close": 1109.7587
+     "open": 1093.6151,
+     "high": 1097.9207,
+     "low": 1066.9206,
+     "close": 1075.1012
     },
     {
      "time": 1640476800,
-     "open": 1096.4256,
-     "high": 1115.5364,
-     "low": 1074.2038,
-     "close": 1099.0922
+     "open": 1062.1845,
+     "high": 1080.6984,
+     "low": 1040.6566,
+     "close": 1064.7678
     },
     {
      "time": 1641081600,
-     "open": 1095.0923,
-     "high": 1144.8692,
-     "low": 1081.3148,
-     "close": 1119.9808
+     "open": 1060.8928,
+     "high": 1109.1152,
+     "low": 1047.5455,
+     "close": 1085.004
     },
     {
      "time": 1641686400,
-     "open": 1128.8695,
-     "high": 1134.6472,
-     "low": 1070.2039,
-     "close": 1120.4252
+     "open": 1093.6151,
+     "high": 1099.2124,
+     "low": 1036.7816,
+     "close": 1085.4346
     },
     {
      "time": 1642291200,
-     "open": 1117.3142,
-     "high": 1192.424,
-     "low": 1110.6476,
-     "close": 1181.7575
+     "open": 1082.4207,
+     "high": 1155.1848,
+     "low": 1075.9623,
+     "close": 1144.8514
     },
     {
      "time": 1642896000,
-     "open": 1185.7574,
-     "high": 1197.7572,
-     "low": 1144.4248,
-     "close": 1144.8692
+     "open": 1148.7265,
+     "high": 1160.3515,
+     "low": 1108.6846,
+     "close": 1109.1152
     },
     {
      "time": 1643500800,
-     "open": 1141.7582,
-     "high": 1144.8692,
-     "low": 1083.9814,
-     "close": 1108.4254
+     "open": 1106.1013,
+     "high": 1109.1152,
+     "low": 1050.1289,
+     "close": 1073.8095
     },
     {
      "time": 1644105600,
-     "open": 1114.6475,
-     "high": 1190.2018,
-     "low": 1107.0921,
-     "close": 1185.7574
+     "open": 1079.8373,
+     "high": 1153.032,
+     "low": 1072.5178,
+     "close": 1148.7265
     },
     {
      "time": 1644710400,
-     "open": 1181.7575,
-     "high": 1239.9787,
-     "low": 1162.2023,
-     "close": 1229.3122
+     "open": 1144.8514,
+     "high": 1201.2544,
+     "low": 1125.9069,
+     "close": 1190.9211
     },
     {
      "time": 1645315200,
-     "open": 1214.6458,
-     "high": 1214.6458,
-     "low": 1137.7583,
-     "close": 1143.5359
+     "open": 1176.7127,
+     "high": 1176.7127,
+     "low": 1102.2263,
+     "close": 1107.8235
     },
     {
      "time": 1645920000,
-     "open": 1151.0914,
-     "high": 1167.98,
-     "low": 1137.7583,
-     "close": 1144.8692
+     "open": 1115.143,
+     "high": 1131.5042,
+     "low": 1102.2263,
+     "close": 1109.1152
     },
     {
      "time": 1646524800,
-     "open": 1112.4254,
-     "high": 1147.5359,
-     "low": 1101.3144,
-     "close": 1147.5359
+     "open": 1077.6845,
+     "high": 1111.6985,
+     "low": 1066.9206,
+     "close": 1111.6985
     },
     {
      "time": 1647129600,
-     "open": 1154.2024,
-     "high": 1168.4244,
-     "low": 1146.647,
-     "close": 1146.647
+     "open": 1118.1569,
+     "high": 1131.9347,
+     "low": 1110.8374,
+     "close": 1110.8374
     },
     {
      "time": 1647734400,
-     "open": 1142.6471,
-     "high": 1179.3472,
-     "low": 1128.1714,
-     "close": 1169.6653
+     "open": 1106.9624,
+     "high": 1142.5164,
+     "low": 1092.9389,
+     "close": 1133.1369
     },
     {
      "time": 1648339200,
-     "open": 1164.5938,
-     "high": 1223.1462,
-     "low": 1151.6846,
-     "close": 1181.1914
+     "open": 1128.2238,
+     "high": 1184.9476,
+     "low": 1115.7177,
+     "close": 1144.303
     },
     {
      "time": 1648944000,
-     "open": 1178.8861,
-     "high": 1235.1333,
-     "low": 1175.1978,
-     "close": 1198.2499
+     "open": 1142.0698,
+     "high": 1196.5604,
+     "low": 1138.4966,
+     "close": 1160.8288
     },
     {
      "time": 1649548800,
-     "open": 1198.2499,
-     "high": 1222.6852,
-     "low": 1165.0549,
-     "close": 1207.9318
+     "open": 1160.8288,
+     "high": 1184.501,
+     "low": 1128.6704,
+     "close": 1170.2084
     },
     {
      "time": 1650153600,
-     "open": 1208.3929,
-     "high": 1220.38,
-     "low": 1179.3472,
-     "close": 1190.8733
+     "open": 1170.655,
+     "high": 1182.2678,
+     "low": 1142.5164,
+     "close": 1153.6825
     },
     {
      "time": 1650758400,
-     "open": 1185.3407,
-     "high": 1186.2628,
-     "low": 1136.9313,
-     "close": 1155.373
+     "open": 1148.3228,
+     "high": 1149.2161,
+     "low": 1101.4251,
+     "close": 1119.2909
     },
     {
      "time": 1651363200,
-     "open": 1158.1392,
-     "high": 1221.7631,
-     "low": 1120.3337,
-     "close": 1197.3278
+     "open": 1121.9708,
+     "high": 1183.6077,
+     "low": 1085.3459,
+     "close": 1159.9355
     },
     {
      "time": 1651968000,
-     "open": 1213.4643,
-     "high": 1215.7696,
-     "low": 1152.6067,
-     "close": 1152.6067
+     "open": 1175.5681,
+     "high": 1177.8013,
+     "low": 1116.611,
+     "close": 1116.611
     },
     {
      "time": 1652572800,
-     "open": 1144.769,
-     "high": 1160.4444,
-     "low": 1134.626,
-     "close": 1144.769
+     "open": 1109.0181,
+     "high": 1124.204,
+     "low": 1099.1919,
+     "close": 1109.0181
     },
     {
      "time": 1653177600,
-     "open": 1144.769,
-     "high": 1165.5159,
-     "low": 1108.3466,
-     "close": 1119.8727
+     "open": 1109.0181,
+     "high": 1129.1171,
+     "low": 1073.7332,
+     "close": 1084.8993
     },
     {
      "time": 1653782400,
-     "open": 1121.2558,
-     "high": 1142.0027,
-     "low": 1102.3531,
-     "close": 1135.0871
+     "open": 1086.2392,
+     "high": 1106.3382,
+     "low": 1067.9268,
+     "close": 1099.6385
     },
     {
      "time": 1654387200,
-     "open": 1154.9119,
-     "high": 1171.5095,
-     "low": 1132.3208,
-     "close": 1138.3144
+     "open": 1118.8442,
+     "high": 1134.9234,
+     "low": 1096.9587,
+     "close": 1102.765
     },
     {
      "time": 1654992000,
-     "open": 1143.3859,
-     "high": 1155.834,
-     "low": 1095.8985,
-     "close": 1099.5868
+     "open": 1107.6781,
+     "high": 1119.7375,
+     "low": 1061.6738,
+     "close": 1065.2469
     },
     {
      "time": 1655596800,
-     "open": 1094.5153,
-     "high": 1107.4245,
-     "low": 1059.015,
-     "close": 1100.5089
+     "open": 1060.3338,
+     "high": 1072.8399,
+     "low": 1025.9422,
+     "close": 1066.1402
     },
     {
      "time": 1656201600,
-     "open": 1107.4245,
-     "high": 1117.5675,
-     "low": 1090.3659,
-     "close": 1097.7426
+     "open": 1072.8399,
+     "high": 1082.666,
+     "low": 1056.314,
+     "close": 1063.4603
     },
     {
      "time": 1656806400,
-     "open": 1093.1322,
-     "high": 1093.1322,
-     "low": 1044.2617,
-     "close": 1044.2617
+     "open": 1058.9939,
+     "high": 1058.9939,
+     "low": 1011.6496,
+     "close": 1011.6496
     },
     {
      "time": 1657411200,
-     "open": 1044.7227,
-     "high": 1071.0022,
-     "low": 1044.7227,
-     "close": 1046.1058
+     "open": 1012.0962,
+     "high": 1037.555,
+     "low": 1012.0962,
+     "close": 1013.4362
     },
     {
      "time": 1658016000,
-     "open": 1071.4632,
-     "high": 1097.3945,
-     "low": 1035.669,
-     "close": 1093.625
+     "open": 1038.0016,
+     "high": 1063.1231,
+     "low": 1003.3253,
+     "close": 1059.4713
     },
     {
      "time": 1658620800,
-     "open": 1100.2216,
-     "high": 1124.7234,
-     "low": 1077.6047,
-     "close": 1082.3165
+     "open": 1065.8619,
+     "high": 1089.5985,
+     "low": 1043.9513,
+     "close": 1048.516
     },
     {
      "time": 1659225600,
-     "open": 1082.3165,
-     "high": 1135.5607,
-     "low": 1076.6623,
-     "close": 1094.5674
+     "open": 1048.516,
+     "high": 1100.0973,
+     "low": 1043.0383,
+     "close": 1060.3843
     },
     {
      "time": 1659830400,
-     "open": 1096.9233,
-     "high": 1116.7132,
-     "low": 1064.4114,
-     "close": 1086.086
+     "open": 1062.6666,
+     "high": 1081.8384,
+     "low": 1031.1701,
+     "close": 1052.1678
     },
     {
      "time": 1660435200,
-     "open": 1086.5572,
-     "high": 1144.9844,
-     "low": 1083.2589,
-     "close": 1108.2318
+     "open": 1052.6242,
+     "high": 1109.2268,
+     "low": 1049.4289,
+     "close": 1073.622
     },
     {
      "time": 1661040000,
-     "open": 1111.0589,
-     "high": 1146.398,
-     "low": 1092.2115,
-     "close": 1112.9437
+     "open": 1076.3608,
+     "high": 1110.5962,
+     "low": 1058.1019,
+     "close": 1078.1867
     },
     {
      "time": 1661644800,
-     "open": 1114.8284,
-     "high": 1137.4454,
-     "low": 1078.0759,
-     "close": 1137.4454
+     "open": 1080.0126,
+     "high": 1101.9232,
+     "low": 1044.4078,
+     "close": 1101.9232
     },
     {
      "time": 1662249600,
-     "open": 1114.8284,
-     "high": 1144.9844,
-     "low": 1112.4725,
-     "close": 1144.9844
+     "open": 1080.0126,
+     "high": 1109.2268,
+     "low": 1077.7302,
+     "close": 1109.2268
     },
     {
      "time": 1662854400,
-     "open": 1148.7539,
-     "high": 1148.7539,
-     "low": 1077.1335,
-     "close": 1112.0013
+     "open": 1112.8785,
+     "high": 1112.8785,
+     "low": 1043.4948,
+     "close": 1077.2737
     },
     {
      "time": 1663459200,
-     "open": 1124.2522,
-     "high": 1128.0217,
-     "low": 1071.825,
-     "close": 1086.558
+     "open": 1089.142,
+     "high": 1092.7938,
+     "low": 1038.3521,
+     "close": 1052.625
     },
     {
      "time": 1664064000,
-     "open": 1081.9539,
-     "high": 1102.6722,
-     "low": 1032.2301,
-     "close": 1034.5321
+     "open": 1048.1647,
+     "high": 1068.236,
+     "low": 999.9938,
+     "close": 1002.2239
     },
     {
      "time": 1664668800,
-     "open": 1024.4032,
-     "high": 1093.4641,
-     "low": 1009.2098,
-     "close": 1083.7956
+     "open": 992.4113,
+     "high": 1059.3154,
+     "low": 977.6924,
+     "close": 1049.9488
     },
     {
      "time": 1665273600,
-     "open": 1085.6372,
-     "high": 1115.1032,
-     "low": 1068.6022,
-     "close": 1103.1326
+     "open": 1051.733,
+     "high": 1080.2787,
+     "low": 1035.2299,
+     "close": 1068.682
     },
     {
      "time": 1665878400,
-     "open": 1102.6722,
-     "high": 1110.4991,
-     "low": 1063.0773,
-     "close": 1094.3849
+     "open": 1068.236,
+     "high": 1075.8184,
+     "low": 1029.8776,
+     "close": 1060.2075
     },
     {
      "time": 1666483200,
-     "open": 1089.3204,
-     "high": 1102.6722,
-     "low": 1047.4235,
-     "close": 1061.6961
+     "open": 1055.3012,
+     "high": 1068.236,
+     "low": 1014.7127,
+     "close": 1028.5395
     },
     {
      "time": 1667088000,
-     "open": 1068.1418,
-     "high": 1081.0331,
-     "low": 1047.4235,
-     "close": 1059.8545
+     "open": 1034.7839,
+     "high": 1047.2727,
+     "low": 1014.7127,
+     "close": 1026.7554
     },
     {
      "time": 1667692800,
-     "open": 1057.5524,
-     "high": 1132.1382,
-     "low": 1056.6316,
-     "close": 1120.628
+     "open": 1024.5253,
+     "high": 1096.7817,
+     "low": 1023.6332,
+     "close": 1085.631
     },
     {
      "time": 1668297600,
-     "open": 1124.3113,
-     "high": 1187.8473,
-     "low": 1121.5489,
-     "close": 1160.223
+     "open": 1089.1993,
+     "high": 1150.7511,
+     "low": 1086.5231,
+     "close": 1123.9894
     },
     {
      "time": 1668902400,
-     "open": 1152.8565,
-     "high": 1178.1788,
-     "low": 1101.291,
-     "close": 1110.4991
+     "open": 1116.853,
+     "high": 1141.3845,
+     "low": 1066.8979,
+     "close": 1075.8184
     },
     {
      "time": 1669507200,
-     "open": 1106.3555,
-     "high": 1117.8656,
-     "low": 1085.6372,
-     "close": 1122.0093
+     "open": 1071.8042,
+     "high": 1082.9549,
+     "low": 1051.733,
+     "close": 1086.9691
     },
     {
      "time": 1670112000,
-     "open": 1121.0884,
-     "high": 1149.6336,
-     "low": 1120.1676,
-     "close": 1145.9504
+     "open": 1086.0771,
+     "high": 1113.7308,
+     "low": 1085.185,
+     "close": 1110.1626
     },
     {
      "time": 1670716800,
-     "open": 1119.7072,
-     "high": 1147.3316,
-     "low": 1119.7072,
-     "close": 1129.8362
+     "open": 1084.739,
+     "high": 1111.5006,
+     "low": 1084.739,
+     "close": 1094.5516
     },
     {
      "time": 1671321600,
-     "open": 1128.9153,
-     "high": 1153.5793,
-     "low": 1119.1171,
-     "close": 1122.2912
+     "open": 1093.6595,
+     "high": 1117.5533,
+     "low": 1084.1673,
+     "close": 1087.2423
     },
     {
      "time": 1671926400,
-     "open": 1121.8378,
-     "high": 1202.0986,
-     "low": 1119.5705,
-     "close": 1191.6692
+     "open": 1086.803,
+     "high": 1164.5573,
+     "low": 1084.6066,
+     "close": 1154.4536
     },
     {
      "time": 1672531200,
-     "open": 1192.5761,
-     "high": 1211.1676,
-     "low": 1161.7415,
-     "close": 1178.9726
+     "open": 1155.3322,
+     "high": 1173.3431,
+     "low": 1125.4605,
+     "close": 1142.1535
     },
     {
      "time": 1673136000,
-     "open": 1173.0777,
-     "high": 1197.1106,
-     "low": 1149.4983,
-     "close": 1181.2399
+     "open": 1136.4428,
+     "high": 1159.7251,
+     "low": 1113.5997,
+     "close": 1144.35
     },
     {
      "time": 1673740800,
-     "open": 1189.402,
-     "high": 1223.8643,
-     "low": 1175.7984,
-     "close": 1202.0986
+     "open": 1152.2572,
+     "high": 1185.6432,
+     "low": 1139.0785,
+     "close": 1164.5573
     },
     {
      "time": 1674345600,
-     "open": 1198.0175,
-     "high": 1212.9814,
-     "low": 1136.8017,
-     "close": 1164.9156
+     "open": 1160.6037,
+     "high": 1175.1003,
+     "low": 1101.2996,
+     "close": 1128.5355
     },
     {
      "time": 1674950400,
-     "open": 1166.7294,
-     "high": 1199.3779,
-     "low": 1162.6484,
-     "close": 1191.2158
+     "open": 1130.2927,
+     "high": 1161.9216,
+     "low": 1126.3391,
+     "close": 1154.0143
     },
     {
      "time": 1675555200,
-     "open": 1191.2158,
-     "high": 1204.3659,
-     "low": 1151.7655,
-     "close": 1164.9156
+     "open": 1154.0143,
+     "high": 1166.7537,
+     "low": 1115.7961,
+     "close": 1128.5355
     },
     {
      "time": 1676160000,
-     "open": 1164.9156,
-     "high": 1179.8795,
-     "low": 1147.231,
-     "close": 1162.6484
+     "open": 1128.5355,
+     "high": 1143.0321,
+     "low": 1111.4032,
+     "close": 1126.3391
     },
     {
      "time": 1676764800,
-     "open": 1171.2639,
-     "high": 1246.9903,
-     "low": 1169.9036,
-     "close": 1234.2936
+     "open": 1134.6856,
+     "high": 1208.047,
+     "low": 1133.3677,
+     "close": 1195.7469
     },
     {
      "time": 1677369600,
-     "open": 1241.5488,
-     "high": 1254.2455,
-     "low": 1228.3988,
-     "close": 1227.4919
+     "open": 1202.7755,
+     "high": 1215.0756,
+     "low": 1190.0361,
+     "close": 1189.1575
     },
     {
      "time": 1677974400,
-     "open": 1231.1195,
-     "high": 1283.7198,
-     "low": 1231.1195,
-     "close": 1237.9212
+     "open": 1192.6718,
+     "high": 1243.6295,
+     "low": 1192.6718,
+     "close": 1199.2612
     },
     {
      "time": 1678579200,
-     "open": 1251.9782,
-     "high": 1251.9782,
-     "low": 1196.2037,
-     "close": 1212.528
+     "open": 1212.8792,
+     "high": 1212.8792,
+     "low": 1158.8465,
+     "close": 1174.661
     },
     {
      "time": 1679184000,
-     "open": 1184.8675,
-     "high": 1217.2456,
-     "low": 1172.6243,
-     "close": 1213.6994
+     "open": 1147.8643,
+     "high": 1179.2313,
+     "low": 1136.0035,
+     "close": 1175.7958
     },
     {
      "time": 1679788800,
-     "open": 1203.5039,
-     "high": 1281.9644,
-     "low": 1202.6174,
-     "close": 1278.4182
+     "open": 1165.9187,
+     "high": 1241.9289,
+     "low": 1165.0599,
+     "close": 1238.4934
     },
     {
      "time": 1680393600,
-     "open": 1277.0883,
-     "high": 1313.4373,
-     "low": 1262.4601,
-     "close": 1300.1389
+     "open": 1237.2051,
+     "high": 1272.4189,
+     "low": 1223.0337,
+     "close": 1259.5358
     },
     {
      "time": 1680998400,
-     "open": 1297.4792,
-     "high": 1301.4687,
-     "low": 1263.79,
-     "close": 1293.933
+     "open": 1256.9592,
+     "high": 1260.8241,
+     "low": 1224.322,
+     "close": 1253.5237
     },
     {
      "time": 1681603200,
-     "open": 1293.933,
-     "high": 1348.8996,
-     "low": 1269.5526,
-     "close": 1322.7461
+     "open": 1253.5237,
+     "high": 1306.7737,
+     "low": 1229.9047,
+     "close": 1281.437
     },
     {
      "time": 1682208000,
-     "open": 1320.5297,
-     "high": 1427.8034,
-     "low": 1318.3133,
-     "close": 1405.6394
+     "open": 1279.2898,
+     "high": 1383.2134,
+     "low": 1277.1427,
+     "close": 1361.7416
     },
     {
      "time": 1682812800,
-     "open": 1421.5975,
-     "high": 1422.484,
-     "low": 1381.7023,
-     "close": 1406.9692
+     "open": 1377.2013,
+     "high": 1378.0601,
+     "low": 1338.552,
+     "close": 1363.0299
     },
     {
      "time": 1683417600,
-     "open": 1418.4945,
-     "high": 1418.4945,
-     "low": 1324.5192,
-     "close": 1378.1561
+     "open": 1374.1952,
+     "high": 1374.1952,
+     "low": 1283.1548,
+     "close": 1335.1165
     },
     {
      "time": 1684022400,
-     "open": 1413.1752,
-     "high": 1453.5136,
-     "low": 1408.7424,
-     "close": 1430.0198
+     "open": 1369.042,
+     "high": 1408.1206,
+     "low": 1364.7476,
+     "close": 1385.3605
     },
     {
      "time": 1684627200,
-     "open": 1400.7633,
-     "high": 1441.6268,
-     "low": 1391.9155,
-     "close": 1438.8129
+     "open": 1357.0178,
+     "high": 1396.605,
+     "low": 1348.4462,
+     "close": 1393.8791
     },
     {
      "time": 1685232000,
-     "open": 1441.6268,
-     "high": 1443.9716,
-     "low": 1399.8881,
-     "close": 1402.7019
+     "open": 1396.605,
+     "high": 1398.8767,
+     "low": 1356.1698,
+     "close": 1358.8958
     },
     {
      "time": 1685836800,
-     "open": 1402.7019,
-     "high": 1428.9645,
-     "low": 1402.7019,
-     "close": 1419.116
+     "open": 1358.8958,
+     "high": 1384.3382,
+     "low": 1358.8958,
+     "close": 1374.7973
     },
     {
      "time": 1686441600,
-     "open": 1416.3021,
-     "high": 1492.276,
-     "low": 1407.8606,
-     "close": 1491.338
+     "open": 1372.0713,
+     "high": 1445.6725,
+     "low": 1363.8934,
+     "close": 1444.7638
     },
     {
      "time": 1687046400,
-     "open": 1486.6483,
-     "high": 1529.3249,
-     "low": 1467.4203,
-     "close": 1495.0898
+     "open": 1440.2205,
+     "high": 1481.5644,
+     "low": 1421.5931,
+     "close": 1448.3985
     },
     {
      "time": 1687651200,
-     "open": 1496.9657,
-     "high": 1496.9657,
-     "low": 1455.696,
-     "close": 1464.6065
+     "open": 1450.2158,
+     "high": 1450.2158,
+     "low": 1410.2349,
+     "close": 1418.8671
     },
     {
      "time": 1688256000,
-     "open": 1477.2688,
-     "high": 1558.8703,
-     "low": 1477.2688,
-     "close": 1556.0565
+     "open": 1431.134,
+     "high": 1510.1871,
+     "low": 1431.134,
+     "close": 1507.4611
     },
     {
      "time": 1688860800,
-     "open": 1550.4288,
-     "high": 1573.8775,
-     "low": 1536.8285,
-     "close": 1535.4216
+     "open": 1502.0092,
+     "high": 1524.7256,
+     "low": 1488.8337,
+     "close": 1487.4707
     },
     {
      "time": 1689465600,
-     "open": 1551.8357,
-     "high": 1551.8357,
-     "low": 1514.7867,
-     "close": 1521.0498
+     "open": 1503.3722,
+     "high": 1503.3722,
+     "low": 1467.4802,
+     "close": 1473.5477
     },
     {
      "time": 1690070400,
-     "open": 1541.2875,
-     "high": 1581.763,
-     "low": 1528.409,
-     "close": 1570.7243
+     "open": 1493.1534,
+     "high": 1532.3649,
+     "low": 1480.6771,
+     "close": 1521.6708
     },
     {
      "time": 1690675200,
-     "open": 1568.4245,
-     "high": 1656.7346,
-     "low": 1559.6855,
-     "close": 1621.3186
+     "open": 1519.4429,
+     "high": 1604.9951,
+     "low": 1510.9768,
+     "close": 1570.6851
     },
     {
      "time": 1691280000,
-     "open": 1622.2385,
-     "high": 1647.5357,
-     "low": 1602.4607,
-     "close": 1614.4194
+     "open": 1571.5763,
+     "high": 1596.0834,
+     "low": 1552.4162,
+     "close": 1564.0014
     },
     {
      "time": 1691884800,
-     "open": 1608.9,
-     "high": 1679.7321,
-     "low": 1488.8534,
-     "close": 1516.4503
+     "open": 1558.6543,
+     "high": 1627.2743,
+     "low": 1442.3568,
+     "close": 1469.0919
     },
     {
      "time": 1692489600,
-     "open": 1520.1299,
-     "high": 1582.223,
-     "low": 1514.6105,
-     "close": 1548.1868
+     "open": 1472.6566,
+     "high": 1532.8104,
+     "low": 1467.3095,
+     "close": 1499.8372
     },
     {
      "time": 1693094400,
-     "open": 1543.1273,
-     "high": 1582.223,
-     "low": 1516.9103,
-     "close": 1577.6235
+     "open": 1494.9358,
+     "high": 1532.8104,
+     "low": 1469.5375,
+     "close": 1528.3546
     },
     {
      "time": 1693699200,
-     "open": 1593.7217,
-     "high": 1670.993,
-     "low": 1584.0628,
-     "close": 1643.8561
+     "open": 1543.9501,
+     "high": 1618.8082,
+     "low": 1534.5928,
+     "close": 1592.5188
     },
     {
      "time": 1694304000,
-     "open": 1673.2928,
-     "high": 1673.2928,
-     "low": 1639.7165,
-     "close": 1659.9543
+     "open": 1621.0362,
+     "high": 1621.0362,
+     "low": 1588.5085,
+     "close": 1608.1142
     },
     {
      "time": 1694908800,
-     "open": 1664.0938,
-     "high": 1781.8406,
-     "low": 1664.0938,
-     "close": 1775.3687
+     "open": 1612.1245,
+     "high": 1726.1941,
+     "low": 1612.1245,
+     "close": 1719.9243
     },
     {
      "time": 1695513600,
-     "open": 1770.6432,
-     "high": 1773.9511,
-     "low": 1678.9686,
-     "close": 1692.6725
+     "open": 1715.3464,
+     "high": 1718.5509,
+     "low": 1626.5347,
+     "close": 1639.8107
     },
     {
      "time": 1696118400,
-     "open": 1693.1451,
-     "high": 1693.1451,
-     "low": 1605.7234,
-     "close": 1615.1744
+     "open": 1640.2685,
+     "high": 1640.2685,
+     "low": 1555.577,
+     "close": 1564.7328
     },
     {
      "time": 1696723200,
-     "open": 1621.7901,
-     "high": 1665.7372,
-     "low": 1593.9097,
-     "close": 1631.7136
+     "open": 1571.1419,
+     "high": 1613.7166,
+     "low": 1544.1322,
+     "close": 1580.7555
     },
     {
      "time": 1697328000,
-     "open": 1635.0215,
-     "high": 1660.5392,
-     "low": 1609.5038,
-     "close": 1653.4509
+     "open": 1583.9601,
+     "high": 1608.6808,
+     "low": 1559.2393,
+     "close": 1601.814
     },
     {
      "time": 1697932800,
-     "open": 1660.0666,
-     "high": 1753.1589,
-     "low": 1656.7588,
-     "close": 1745.5981
+     "open": 1608.2231,
+     "high": 1698.4081,
+     "low": 1605.0185,
+     "close": 1691.0834
     },
     {
      "time": 1698537600,
-     "open": 1760.7197,
-     "high": 1829.2394,
-     "low": 1748.9059,
-     "close": 1820.2609
+     "open": 1705.7327,
+     "high": 1772.1126,
+     "low": 1694.2879,
+     "close": 1763.4145
     },
     {
      "time": 1699142400,
-     "open": 1824.0413,
-     "high": 1845.7786,
-     "low": 1786.7099,
-     "close": 1841.9982
+     "open": 1767.0769,
+     "high": 1788.1353,
+     "low": 1730.9113,
+     "close": 1784.473
     },
     {
      "time": 1699747200,
-     "open": 1842.9433,
-     "high": 1895.8688,
-     "low": 1816.4805,
-     "close": 1885.9453
+     "open": 1785.3885,
+     "high": 1836.6612,
+     "low": 1759.7522,
+     "close": 1827.0476
     },
     {
      "time": 1700352000,
-     "open": 1889.2532,
-     "high": 1942.1787,
-     "low": 1836.3276,
-     "close": 1929.4199
+     "open": 1830.2521,
+     "high": 1881.5248,
+     "low": 1778.9794,
+     "close": 1869.1645
     },
     {
      "time": 1700956800,
-     "open": 1922.8042,
-     "high": 2016.369,
-     "low": 1900.1218,
-     "close": 1993.6866
+     "open": 1862.7554,
+     "high": 1953.3982,
+     "low": 1840.7814,
+     "close": 1931.4242
     },
     {
      "time": 1701561600,
-     "open": 1994.1592,
-     "high": 2108.9887,
-     "low": 1994.1592,
-     "close": 2078.273
+     "open": 1931.882,
+     "high": 2043.1254,
+     "low": 1931.882,
+     "close": 2013.3689
     },
     {
      "time": 1702166400,
-     "open": 2009.7533,
-     "high": 2070.2396,
-     "low": 1987.5435,
-     "close": 2070.2396
+     "open": 1946.9891,
+     "high": 2005.5865,
+     "low": 1925.4729,
+     "close": 2005.5865
     },
     {
      "time": 1702771200,
-     "open": 2088.1965,
-     "high": 2116.0769,
-     "low": 2051.1628,
-     "close": 2057.4652
+     "open": 2022.9825,
+     "high": 2049.9923,
+     "low": 1987.1054,
+     "close": 1993.2109
     },
     {
      "time": 1703376000,
-     "open": 2062.7979,
-     "high": 2101.0966,
-     "low": 2056.0108,
-     "close": 2089.9464
+     "open": 1998.3771,
+     "high": 2035.4798,
+     "low": 1991.802,
+     "close": 2024.6777
     },
     {
      "time": 1703980800,
-     "open": 2094.3095,
-     "high": 2105.4598,
-     "low": 2032.7407,
-     "close": 2034.1951
+     "open": 2028.9046,
+     "high": 2039.7067,
+     "low": 1969.2586,
+     "close": 1970.6675
     },
     {
      "time": 1704585600,
-     "open": 2040.4974,
-     "high": 2078.3113,
-     "low": 2033.2255,
-     "close": 2038.0734
+     "open": 1976.773,
+     "high": 2013.406,
+     "low": 1969.7282,
+     "close": 1974.4248
     },
     {
      "time": 1705190400,
-     "open": 2033.2255,
-     "high": 2112.7317,
-     "low": 1955.6585,
-     "close": 2095.7639
+     "open": 1969.7282,
+     "high": 2046.7515,
+     "low": 1894.5836,
+     "close": 2030.3136
     },
     {
      "time": 1705795200,
-     "open": 2111.2773,
-     "high": 2233.4453,
-     "low": 2094.7943,
-     "close": 2221.8103
+     "open": 2045.3425,
+     "high": 2163.6953,
+     "low": 2029.3743,
+     "close": 2152.4236
     },
     {
      "time": 1706400000,
-     "open": 2224.7191,
-     "high": 2346.4023,
-     "low": 2195.6314,
-     "close": 2264.9569
+     "open": 2155.2415,
+     "high": 2273.1246,
+     "low": 2127.0623,
+     "close": 2194.2228
     },
     {
      "time": 1707004800,
-     "open": 2268.3505,
-     "high": 2439.4827,
-     "low": 2245.5652,
-     "close": 2428.3325
+     "open": 2197.5104,
+     "high": 2363.2982,
+     "low": 2175.4366,
+     "close": 2352.4961
     },
     {
      "time": 1707609600,
-     "open": 2440.9371,
-     "high": 2923.307,
-     "low": 2428.8173,
-     "close": 2854.4663
+     "open": 2364.7071,
+     "high": 2832.0127,
+     "low": 2352.9658,
+     "close": 2765.3219
     },
     {
      "time": 1708214400,
-     "open": 2844.7704,
-     "high": 2927.6702,
-     "low": 2757.9923,
-     "close": 2766.2338
+     "open": 2755.9288,
+     "high": 2836.2396,
+     "low": 2671.8607,
+     "close": 2679.8449
     },
     {
      "time": 1708819200,
-     "open": 2787.5647,
-     "high": 3272.3586,
-     "low": 2787.5647,
-     "close": 3181.2173
+     "open": 2700.5096,
+     "high": 3170.1635,
+     "low": 2700.5096,
+     "close": 3081.8685
     },
     {
      "time": 1709424000,
-     "open": 3279.6305,
-     "high": 3359.1367,
-     "low": 3084.2586,
-     "close": 3309.2029
+     "open": 3177.2083,
+     "high": 3254.2315,
+     "low": 2987.9378,
+     "close": 3205.8572
     },
     {
      "time": 1710028800,
-     "open": 3421.1903,
-     "high": 3475.972,
-     "low": 3358.6519,
-     "close": 3392.1027
+     "open": 3314.3472,
+     "high": 3367.4181,
+     "low": 3253.7619,
+     "close": 3286.168
     },
     {
      "time": 1710633600,
-     "open": 3553.0542,
-     "high": 4378.3032,
-     "low": 3553.0542,
-     "close": 4288.4479
+     "open": 3442.093,
+     "high": 4241.5696,
+     "low": 3442.093,
+     "close": 4154.5205
     },
     {
      "time": 1711238400,
-     "open": 4374.5592,
-     "high": 4792.2791,
-     "low": 4126.9225,
-     "close": 4781.0472
+     "open": 4237.9426,
+     "high": 4642.6171,
+     "low": 3998.0395,
+     "close": 4631.736
     },
     {
      "time": 1711843200,
-     "open": 4771.4198,
-     "high": 5391.3139,
-     "low": 4754.3045,
-     "close": 5223.3702
+     "open": 4622.4093,
+     "high": 5222.9442,
+     "low": 4605.8285,
+     "close": 5060.2454
     },
     {
      "time": 1712448000,
-     "open": 5198.767,
-     "high": 5521.818,
-     "low": 4893.901,
-     "close": 5238.881
+     "open": 5036.4105,
+     "high": 5349.3727,
+     "low": 4741.0655,
+     "close": 5075.2717
     },
     {
      "time": 1713052800,
-     "open": 5323.3877,
-     "high": 5904.2376,
-     "low": 5162.9319,
-     "close": 5876.4252
+     "open": 5157.1393,
+     "high": 5719.8494,
+     "low": 5001.6945,
+     "close": 5692.9056
     },
     {
      "time": 1713657600,
-     "open": 5821.3354,
-     "high": 6557.8274,
-     "low": 5342.1075,
-     "close": 6352.9789
+     "open": 5639.5362,
+     "high": 6353.0277,
+     "low": 5175.2745,
+     "close": 6154.5766
     },
     {
      "time": 1714262400,
-     "open": 6400.5807,
-     "high": 6490.9708,
-     "low": 5466.7282,
-     "close": 5738.4333
+     "open": 6200.6918,
+     "high": 6288.2591,
+     "low": 5296.0033,
+     "close": 5559.2231
     },
     {
      "time": 1714867200,
-     "open": 5523.4225,
-     "high": 5523.4225,
-     "low": 4407.1852,
-     "close": 4548.9211
+     "open": 5350.9271,
+     "high": 5350.9271,
+     "low": 4269.5497,
+     "close": 4406.8592
     },
     {
      "time": 1715472000,
-     "open": 4583.6866,
-     "high": 5281.1343,
-     "low": 4583.6866,
-     "close": 5281.1343
+     "open": 4440.5389,
+     "high": 5116.2055,
+     "low": 4440.5389,
+     "close": 5116.2055
     },
     {
      "time": 1716076800,
-     "open": 4358.5136,
-     "high": 4848.9734,
-     "low": 4324.209,
-     "close": 4452.051
+     "open": 4222.3981,
+     "high": 4697.5409,
+     "low": 4189.1648,
+     "close": 4313.0143
     },
     {
      "time": 1716681600,
-     "open": 4409.0331,
-     "high": 5111.2551,
-     "low": 4100.0312,
-     "close": 5025.2193
+     "open": 4271.3399,
+     "high": 4951.6316,
+     "low": 3971.988,
+     "close": 4868.2826
     },
     {
      "time": 1717286400,
-     "open": 4968.266,
-     "high": 5786.2122,
-     "low": 4811.9474,
-     "close": 5653.5231
+     "open": 4813.108,
+     "high": 5605.5099,
+     "low": 4661.6712,
+     "close": 5476.9647
     },
     {
      "time": 1717891200,
-     "open": 5653.5231,
-     "high": 6118.2378,
-     "low": 5515.3811,
-     "close": 6018.2666
+     "open": 5476.9647,
+     "high": 5927.1664,
+     "low": 5343.1368,
+     "close": 5830.3173
     },
     {
      "time": 1718496000,
-     "open": 6018.2666,
-     "high": 6664.747,
-     "low": 5701.994,
-     "close": 6236.9914
+     "open": 5830.3173,
+     "high": 6456.6083,
+     "low": 5523.9219,
+     "close": 6042.2114
     },
     {
      "time": 1719100800,
-     "open": 6195.1853,
-     "high": 6244.868,
-     "low": 5210.6204,
-     "close": 5449.9454
+     "open": 6001.7109,
+     "high": 6049.8419,
+     "low": 5047.8937,
+     "close": 5279.7447
     },
     {
      "time": 1719705600,
-     "open": 5326.9505,
-     "high": 5370.5743,
-     "low": 4459.9275,
-     "close": 4682.8936
+     "open": 5160.5909,
+     "high": 5202.8523,
+     "low": 4320.6449,
+     "close": 4536.6478
     },
     {
      "time": 1720310400,
-     "open": 4544.1457,
-     "high": 4732.5763,
-     "low": 4389.6447,
-     "close": 4678.0465
+     "open": 4402.2329,
+     "high": 4584.7788,
+     "low": 4252.557,
+     "close": 4531.952
     },
     {
      "time": 1720915200,
-     "open": 4678.0465,
-     "high": 5163.9672,
-     "low": 4677.4406,
-     "close": 5163.9672
+     "open": 4531.952,
+     "high": 5002.6975,
+     "low": 4531.3651,
+     "close": 5002.6975
     },
     {
      "time": 1721520000,
-     "open": 5088.8373,
-     "high": 5218.6637,
-     "low": 4766.4757,
-     "close": 4822.2936
+     "open": 4929.9139,
+     "high": 5055.6859,
+     "low": 4617.6196,
+     "close": 4671.6943
     },
     {
      "time": 1722124800,
-     "open": 4844.8717,
-     "high": 5321.5192,
-     "low": 4841.1087,
-     "close": 5041.1752
+     "open": 4693.5673,
+     "high": 5155.3292,
+     "low": 4689.9218,
+     "close": 4883.7403
     },
     {
      "time": 1722729600,
-     "open": 5017.97,
-     "high": 5174.1348,
-     "low": 4652.9583,
-     "close": 4716.3023
+     "open": 4861.2598,
+     "high": 5012.5476,
+     "low": 4507.6473,
+     "close": 4569.0131
     },
     {
      "time": 1723334400,
-     "open": 4666.1288,
-     "high": 5786.2506,
-     "low": 4602.7849,
-     "close": 5705.9731
+     "open": 4520.4065,
+     "high": 5605.5471,
+     "low": 4459.0408,
+     "close": 5527.7767
     },
     {
      "time": 1723939200,
-     "open": 5644.5107,
-     "high": 5694.0569,
-     "low": 5241.2418,
-     "close": 5416.8488
+     "open": 5468.2337,
+     "high": 5516.2326,
+     "low": 5077.5588,
+     "close": 5247.6816
     },
     {
      "time": 1724544000,
-     "open": 5504.6523,
-     "high": 6208.3346,
-     "low": 5424.3748,
-     "close": 6159.4155
+     "open": 5332.743,
+     "high": 6014.4495,
+     "low": 5254.9726,
+     "close": 5967.0581
     },
     {
      "time": 1725148800,
-     "open": 6177.6034,
-     "high": 6230.2855,
-     "low": 5967.5021,
-     "close": 6062.2045
+     "open": 5984.678,
+     "high": 6035.7149,
+     "low": 5781.1382,
+     "close": 5872.883
     },
     {
      "time": 1725753600,
-     "open": 6001.3692,
-     "high": 6102.3432,
-     "low": 5867.1553,
-     "close": 5932.3807
+     "open": 5813.9476,
+     "high": 5911.7682,
+     "low": 5683.9251,
+     "close": 5747.1136
     },
     {
      "time": 1726358400,
-     "open": 6170.7045,
-     "high": 6344.43,
-     "low": 5218.0365,
-     "close": 6321.2248
+     "open": 5977.9946,
+     "high": 6146.2947,
+     "low": 5055.0783,
+     "close": 6123.8142
     },
     {
      "time": 1726963200,
-     "open": 6282.1518,
-     "high": 6456.9737,
-     "low": 6104.8791,
-     "close": 6256.0102
+     "open": 6085.9614,
+     "high": 6255.3236,
+     "low": 5914.2249,
+     "close": 6060.6362
     },
     {
      "time": 1727568000,
-     "open": 6210.2624,
-     "high": 7185.6706,
-     "low": 6180.0362,
-     "close": 6764.9543
+     "open": 6016.3171,
+     "high": 6961.2635,
+     "low": 5987.0348,
+     "close": 6553.6861
     },
     {
      "time": 1728172800,
-     "open": 6779.659,
-     "high": 6779.659,
-     "low": 5595.9349,
-     "close": 5774.8414
+     "open": 6567.9315,
+     "high": 6567.9315,
+     "low": 5421.1749,
+     "close": 5594.4943
     },
     {
      "time": 1728777600,
-     "open": 5707.8536,
-     "high": 6413.6766,
-     "low": 5605.738,
-     "close": 6322.1811
+     "open": 5529.5984,
+     "high": 6213.3788,
+     "low": 5430.6719,
+     "close": 6124.7406
     },
     {
      "time": 1729382400,
-     "open": 6289.5041,
-     "high": 6675.9095,
-     "low": 6050.1451,
-     "close": 6086.0898
+     "open": 6093.0841,
+     "high": 6467.4221,
+     "low": 5861.2002,
+     "close": 5896.0224
     },
     {
      "time": 1729987200,
-     "open": 6008.4819,
-     "high": 6241.3055,
-     "low": 5249.5588,
-     "close": 5530.5809
+     "open": 5820.8382,
+     "high": 6046.3907,
+     "low": 5085.6161,
+     "close": 5357.862
     },
     {
      "time": 1730592000,
-     "open": 5537.1163,
-     "high": 6118.7668,
-     "low": 5458.6915,
-     "close": 5997.045
+     "open": 5364.1933,
+     "high": 5927.6789,
+     "low": 5288.2177,
+     "close": 5809.7584
     },
     {
      "time": 1731196800,
-     "open": 5955.3818,
-     "high": 6144.9084,
-     "low": 5626.9781,
-     "close": 5814.0538
+     "open": 5769.3964,
+     "high": 5953.0041,
+     "low": 5451.2486,
+     "close": 5632.4821
     },
     {
      "time": 1731801600,
-     "open": 5803.4338,
-     "high": 7262.4615,
-     "low": 5768.306,
-     "close": 7031.2718
+     "open": 5622.1937,
+     "high": 7035.6562,
+     "low": 5588.163,
+     "close": 6811.6865
     },
     {
      "time": 1732406400,
-     "open": 7018.201,
-     "high": 7434.0157,
-     "low": 6688.1634,
-     "close": 7268.18
+     "open": 6799.0239,
+     "high": 7201.8529,
+     "low": 6479.2933,
+     "close": 7041.1961
     },
     {
      "time": 1733011200,
-     "open": 7323.7309,
-     "high": 7532.0467,
-     "low": 7224.883,
-     "close": 7532.0467
+     "open": 7095.0122,
+     "high": 7296.8223,
+     "low": 6999.2513,
+     "close": 7296.8223
     },
     {
      "time": 1733616000,
-     "open": 7513.2574,
-     "high": 8071.2171,
-     "low": 7215.8968,
-     "close": 7978.9046
+     "open": 7278.6199,
+     "high": 7819.1545,
+     "low": 6990.5457,
+     "close": 7729.7249
     },
     {
      "time": 1734220800,
-     "open": 8150.4588,
-     "high": 9134.0362,
-     "low": 8150.4588,
-     "close": 9134.0362
+     "open": 7895.9215,
+     "high": 8848.7821,
+     "low": 7895.9215,
+     "close": 8848.7821
     },
     {
      "time": 1734825600,
-     "open": 9231.2503,
-     "high": 10563.6547,
-     "low": 9223.0811,
-     "close": 9765.5191
+     "open": 8942.9601,
+     "high": 10233.7538,
+     "low": 8935.046,
+     "close": 9460.5438
     },
     {
      "time": 1735430400,
-     "open": 9696.8974,
-     "high": 9843.9439,
-     "low": 8031.1878,
-     "close": 8270.5467
+     "open": 9394.0652,
+     "high": 9536.5194,
+     "low": 7780.3753,
+     "close": 8012.2592
     },
     {
      "time": 1736035200,
-     "open": 8290.1529,
-     "high": 9656.0512,
-     "low": 8286.8852,
-     "close": 9180.601
+     "open": 8031.253,
+     "high": 9354.4946,
+     "low": 8028.0874,
+     "close": 8893.8926
     },
     {
      "time": 1736640000,
-     "open": 9331.732,
-     "high": 9706.7005,
-     "low": 8451.0871,
-     "close": 8634.8952
+     "open": 9040.3039,
+     "high": 9403.5622,
+     "low": 8187.1613,
+     "close": 8365.2291
     },
     {
      "time": 1737244800,
-     "open": 8577.7105,
-     "high": 9225.5318,
-     "low": 8537.6811,
-     "close": 9127.5008
+     "open": 8309.8302,
+     "high": 8937.4202,
+     "low": 8271.051,
+     "close": 8842.4508
     },
     {
      "time": 1737849600,
-     "open": 9229.6164,
-     "high": 9620.9234,
-     "low": 9229.6164,
-     "close": 9470.6093
+     "open": 8941.3773,
+     "high": 9320.4639,
+     "low": 8941.3773,
+     "close": 9174.844
     },
     {
      "time": 1738454400,
-     "open": 9393.8183,
-     "high": 9630.7265,
-     "low": 8604.669,
-     "close": 8975.5528
+     "open": 9100.4512,
+     "high": 9329.9608,
+     "low": 8335.9468,
+     "close": 8695.2481
     },
     {
      "time": 1739059200,
-     "open": 9002.5114,
-     "high": 9250.8565,
-     "low": 7807.3504,
-     "close": 8183.9527
+     "open": 8721.3647,
+     "high": 8961.954,
+     "low": 7563.5283,
+     "close": 7928.3694
     },
     {
      "time": 1739664000,
-     "open": 8005.0462,
-     "high": 8614.4721,
-     "low": 7827.7735,
-     "close": 8299.1391
+     "open": 7755.0501,
+     "high": 8345.4438,
+     "low": 7583.3136,
+     "close": 8039.9586
     },
     {
      "time": 1740268800,
-     "open": 8262.3775,
-     "high": 8456.8056,
-     "low": 7291.0539,
-     "close": 7298.4062
+     "open": 8004.345,
+     "high": 8192.7012,
+     "low": 7063.3557,
+     "close": 7070.4784
     },
     {
      "time": 1740873600,
-     "open": 7388.2679,
-     "high": 7434.0157,
-     "low": 6853.9991,
-     "close": 7363.7602
+     "open": 7157.5338,
+     "high": 7201.8529,
+     "low": 6639.95,
+     "close": 7133.7914
     },
     {
      "time": 1741478400,
-     "open": 6602.3863,
-     "high": 6719.2065,
-     "low": 6465.9598,
-     "close": 6650.5848
+     "open": 6396.195,
+     "high": 6509.367,
+     "low": 6264.0292,
+     "close": 6442.8884
     },
     {
      "time": 1742083200,
-     "open": 6763.3205,
-     "high": 6874.4222,
-     "low": 6499.2712,
-     "close": 6499.2712
+     "open": 6552.1033,
+     "high": 6659.7354,
+     "low": 6296.3002,
+     "close": 6296.3002
     },
     {
      "time": 1742688000,
-     "open": 6585.0535,
-     "high": 7027.4211,
-     "low": 6424.4219,
-     "close": 6530.3883
+     "open": 6379.4036,
+     "high": 6807.9561,
+     "low": 6223.7885,
+     "close": 6326.4455
     },
     {
      "time": 1743292800,
-     "open": 6565.7104,
-     "high": 6917.2497,
-     "low": 6564.8694,
-     "close": 6763.3461
+     "open": 6360.6646,
+     "high": 6701.2253,
+     "low": 6359.8498,
+     "close": 6552.1281
     },
     {
      "time": 1743897600,
-     "open": 6705.3169,
-     "high": 7982.8005,
-     "low": 6566.5514,
-     "close": 7158.6176
+     "open": 6495.9112,
+     "high": 7733.4992,
+     "low": 6361.4793,
+     "close": 6935.0553
     },
     {
      "time": 1744502400,
-     "open": 7089.6553,
-     "high": 7341.1152,
-     "low": 6438.719,
-     "close": 7157.7765
+     "open": 6868.2467,
+     "high": 7111.8536,
+     "low": 6237.639,
+     "close": 6934.2406
     },
     {
      "time": 1745107200,
-     "open": 7086.2913,
-     "high": 7253.6509,
-     "low": 6604.3966,
-     "close": 7034.9901
+     "open": 6864.9878,
+     "high": 7027.1208,
+     "low": 6398.1425,
+     "close": 6815.2887
     },
     {
      "time": 1745712000,
-     "open": 7047.6052,
-     "high": 8117.361,
-     "low": 7047.6052,
-     "close": 8117.361
+     "open": 6827.5098,
+     "high": 7863.8574,
+     "low": 6827.5098,
+     "close": 7863.8574
     },
     {
      "time": 1746316800,
-     "open": 7821.3279,
-     "high": 7969.3444,
-     "low": 7546.3199,
-     "close": 7675.8344
+     "open": 7577.0694,
+     "high": 7720.4634,
+     "low": 7310.6498,
+     "close": 7436.1196
     },
     {
      "time": 1746921600,
-     "open": 7365.5043,
-     "high": 7894.4952,
-     "low": 7365.5043,
-     "close": 7894.4952
+     "open": 7135.481,
+     "high": 7647.9516,
+     "low": 7135.481,
+     "close": 7647.9516
     },
     {
      "time": 1747526400,
-     "open": 7863.3781,
-     "high": 9308.2212,
-     "low": 7801.1438,
-     "close": 9165.2507
+     "open": 7617.8063,
+     "high": 9017.5273,
+     "low": 7557.5156,
+     "close": 8879.0217
     },
     {
      "time": 1748131200,
-     "open": 9003.7781,
-     "high": 9486.5139,
-     "low": 8098.8589,
-     "close": 8211.5533
+     "open": 8722.5919,
+     "high": 9190.2519,
+     "low": 7845.9331,
+     "close": 7955.1081
     },
     {
      "time": 1748736000,
-     "open": 8256.1265,
-     "high": 8547.1135,
-     "low": 7614.4412,
-     "close": 8234.2604
+     "open": 7998.2892,
+     "high": 8280.1888,
+     "low": 7376.6437,
+     "close": 7977.106
     },
     {
      "time": 1749340800,
-     "open": 8094.6539,
-     "high": 8856.6026,
-     "low": 7863.3781,
-     "close": 8627.8498
+     "open": 7841.8594,
+     "high": 8580.0126,
+     "low": 7617.8063,
+     "close": 8358.4037
     },
     {
      "time": 1749945600,
-     "open": 8536.1805,
-     "high": 8643.8289,
-     "low": 7843.194,
-     "close": 8214.9173
+     "open": 8269.5972,
+     "high": 8373.8837,
+     "low": 7598.2526,
+     "close": 7958.367
     },
     {
      "time": 1750550400,
-     "open": 8256.1265,
-     "high": 8652.2389,
-     "low": 7006.396,
-     "close": 7114.0444
+     "open": 7998.2892,
+     "high": 8382.0311,
+     "low": 6787.5876,
+     "close": 6891.8742
     },
     {
      "time": 1751155200,
-     "open": 7194.7807,
-     "high": 7913.8382,
-     "low": 6976.1199,
-     "close": 7763.2987
+     "open": 6970.0891,
+     "high": 7666.6906,
+     "low": 6758.257,
+     "close": 7520.8524
     },
     {
      "time": 1751760000,
-     "open": 7868.4241,
-     "high": 7868.4241,
-     "low": 7384.0064,
-     "close": 7384.0064
+     "open": 7622.6947,
+     "high": 7622.6947,
+     "low": 7153.4053,
+     "close": 7153.4053
     },
     {
      "time": 1752364800,
-     "open": 7467.2657,
-     "high": 7636.3073,
-     "low": 7352.0482,
-     "close": 7434.4665
+     "open": 7234.0644,
+     "high": 7397.8269,
+     "low": 7122.4452,
+     "close": 7202.2896
     },
     {
      "time": 1752969600,
-     "open": 7526.9769,
-     "high": 7526.9769,
-     "low": 6658.2983,
-     "close": 7205.1508
+     "open": 7291.9108,
+     "high": 7291.9108,
+     "low": 6450.3609,
+     "close": 6980.1353
     },
     {
      "time": 1753574400,
-     "open": 7158.9639,
-     "high": 7916.4285,
-     "low": 7120.167,
-     "close": 7693.8078
+     "open": 6935.3909,
+     "high": 7669.2,
+     "low": 6897.8055,
+     "close": 7453.5317
     },
     {
      "time": 1754179200,
-     "open": 7670.7144,
-     "high": 8057.7603,
-     "low": 7497.0518,
-     "close": 7604.2053
+     "open": 7431.1594,
+     "high": 7806.118,
+     "low": 7262.9203,
+     "close": 7366.7274
     },
     {
      "time": 1754784000,
-     "open": 7598.6629,
-     "high": 8142.7441,
-     "low": 7306.7619,
-     "close": 7875.784
+     "open": 7361.3581,
+     "high": 7888.4478,
+     "low": 7078.5731,
+     "close": 7629.8248
     },
     {
      "time": 1755388800,
-     "open": 8061.4552,
-     "high": 8614.7739,
-     "low": 7496.128,
-     "close": 7606.9765
+     "open": 7809.6976,
+     "high": 8345.7361,
+     "low": 7262.0254,
+     "close": 7369.4121
     },
     {
      "time": 1755993600,
-     "open": 7647.6209,
-     "high": 7797.2664,
-     "low": 6777.4604,
-     "close": 7003.7761
+     "open": 7408.7872,
+     "high": 7553.7593,
+     "low": 6565.8016,
+     "close": 6785.0495
     },
     {
      "time": 1756598400,
-     "open": 6940.0382,
-     "high": 7329.8553,
-     "low": 6940.0382,
-     "close": 7052.7341
+     "open": 6723.3021,
+     "high": 7100.9454,
+     "low": 6723.3021,
+     "close": 6832.4786
     },
     {
      "time": 1757203200,
-     "open": 6854.1306,
-     "high": 6904.9362,
-     "low": 6655.5271,
-     "close": 6819.0286
+     "open": 6640.0774,
+     "high": 6689.2963,
+     "low": 6447.6763,
+     "close": 6606.0717
     },
     {
      "time": 1757808000,
-     "open": 6587.1705,
-     "high": 6882.7665,
-     "low": 6587.1705,
-     "close": 6757.1382
+     "open": 6381.4545,
+     "high": 6667.819,
+     "low": 6381.4545,
+     "close": 6546.1141
     },
     {
      "time": 1758412800,
-     "open": 6801.6428,
-     "high": 6896.3732,
-     "low": 6492.1901,
-     "close": 6534.5933
+     "open": 6589.2288,
+     "high": 6681.0008,
+     "low": 6289.4403,
+     "close": 6330.5192
     },
     {
      "time": 1759017600,
-     "open": 6522.8647,
-     "high": 6522.8647,
-     "low": 6165.5958,
-     "close": 6232.3582
+     "open": 6319.1569,
+     "high": 6319.1569,
+     "low": 5973.0454,
+     "close": 6037.7228
     },
     {
      "time": 1759622400,
-     "open": 6245.8911,
-     "high": 6385.7312,
-     "low": 5556.6147,
-     "close": 5584.5827
+     "open": 6050.8331,
+     "high": 6186.3061,
+     "low": 5383.0827,
+     "close": 5410.1772
     },
     {
      "time": 1760227200,
-     "open": 5521.4291,
-     "high": 5754.1952,
-     "low": 5242.651,
-     "close": 5276.0322
+     "open": 5348.9959,
+     "high": 5574.4928,
+     "low": 5078.9241,
+     "close": 5111.2628
     },
     {
      "time": 1760832000,
-     "open": 5255.2818,
-     "high": 5521.4291,
-     "low": 5080.2561,
-     "close": 5318.4354
+     "open": 5091.1603,
+     "high": 5348.9959,
+     "low": 4921.6007,
+     "close": 5152.3417
     },
     {
      "time": 1761436800,
-     "open": 5322.9463,
-     "high": 5846.219,
-     "low": 5244.4554,
-     "close": 5700.9657
+     "open": 5156.7117,
+     "high": 5663.6427,
+     "low": 5080.6721,
+     "close": 5522.9257
     },
     {
      "time": 1762041600,
-     "open": 5644.1275,
-     "high": 5736.1513,
-     "low": 5307.609,
-     "close": 5549.3971
+     "open": 5467.8625,
+     "high": 5557.0124,
+     "low": 5141.8534,
+     "close": 5376.0905
     },
     {
      "time": 1762646400,
-     "open": 5570.1476,
-     "high": 5978.8416,
-     "low": 5400.535,
-     "close": 5424.8943
+     "open": 5396.1929,
+     "high": 5792.1235,
+     "low": 5231.8774,
+     "close": 5255.4759
     },
     {
      "time": 1763251200,
-     "open": 5440.2316,
-     "high": 5537.6686,
-     "low": 4643.594,
-     "close": 4769.9012
+     "open": 5270.3342,
+     "high": 5364.7283,
+     "low": 4498.5755,
+     "close": 4620.9381
     },
     {
      "time": 1763856000,
-     "open": 4739.2266,
-     "high": 4840.2724,
-     "low": 4433.3828,
-     "close": 4586.7558
+     "open": 4591.2215,
+     "high": 4689.1116,
+     "low": 4294.9291,
+     "close": 4443.5123
     },
     {
      "time": 1764460800,
-     "open": 4592.169,
-     "high": 4875.458,
-     "low": 4510.0693,
-     "close": 4875.458
+     "open": 4448.7564,
+     "high": 4723.1984,
+     "low": 4369.2207,
+     "close": 4723.1984
     },
     {
      "time": 1765065600,
-     "open": 4922.3721,
-     "high": 5091.0824,
-     "low": 4872.7514,
-     "close": 5091.0824
+     "open": 4768.6473,
+     "high": 4932.0889,
+     "low": 4720.5763,
+     "close": 4932.0889
     },
     {
      "time": 1765670400,
-     "open": 5120.8548,
-     "high": 5625.1814,
-     "low": 5120.8548,
-     "close": 5617.0617
+     "open": 4960.9315,
+     "high": 5449.5081,
+     "low": 4960.9315,
+     "close": 5441.6419
     },
     {
      "time": 1766275200,
-     "open": 5569.0613,
-     "high": 5821.5484,
-     "low": 5527.9365,
-     "close": 5590.1019
+     "open": 5395.1406,
+     "high": 5639.7426,
+     "low": 5355.3001,
+     "close": 5415.5241
     },
     {
      "time": 1766880000,
-     "open": 5542.2824,
-     "high": 5793.8131,
-     "low": 5508.8087,
-     "close": 5693.3921
+     "open": 5369.198,
+     "high": 5612.8734,
+     "low": 5336.7697,
+     "close": 5515.5885
     },
     {
      "time": 1767484800,
-     "open": 5704.8688,
-     "high": 6068.2971,
-     "low": 5569.0613,
-     "close": 5614.9681
+     "open": 5526.7068,
+     "high": 5878.7854,
+     "low": 5395.1406,
+     "close": 5439.6137
     },
     {
      "time": 1768089600,
-     "open": 5740.2552,
-     "high": 6002.3062,
-     "low": 5068.8691,
-     "close": 5111.9067
+     "open": 5560.9881,
+     "high": 5814.8553,
+     "low": 4910.5693,
+     "close": 4952.2629
     },
     {
      "time": 1768694400,
-     "open": 5097.5609,
-     "high": 5254.4089,
-     "low": 4627.9732,
-     "close": 4854.6377
+     "open": 4938.365,
+     "high": 5090.3147,
+     "low": 4483.4425,
+     "close": 4703.0283
     },
     {
      "time": 1769299200,
-     "open": 4723.6122,
-     "high": 4753.2603,
-     "low": 3877.2067,
-     "close": 4017.7961
+     "open": 4576.0947,
+     "high": 4604.8169,
+     "low": 3756.1223,
+     "close": 3892.3211
     },
     {
      "time": 1769904000,
-     "open": 4092.3945,
-     "high": 4293.2365,
-     "low": 3759.5707,
-     "close": 3983.366
+     "open": 3964.5899,
+     "high": 4159.1596,
+     "low": 3642.16,
+     "close": 3858.9663
     },
     {
      "time": 1770508800,
-     "open": 3924.0698,
-     "high": 4206.205,
-     "low": 3768.1782,
-     "close": 4013.9705
+     "open": 3801.5219,
+     "high": 4074.846,
+     "low": 3650.4987,
+     "close": 3888.615
     },
     {
      "time": 1771113600,
-     "open": 3990.0608,
-     "high": 4052.2261,
-     "low": 3407.619,
-     "close": 3424.834
+     "open": 3865.4519,
+     "high": 3925.6759,
+     "low": 3301.1997,
+     "close": 3317.8771
     },
     {
      "time": 1771718400,
-     "open": 3385.622,
-     "high": 3418.1393,
-     "low": 2807.9622,
-     "close": 2945.6824
+     "open": 3279.8897,
+     "high": 3311.3915,
+     "low": 2720.2701,
+     "close": 2853.6894
     },
     {
      "time": 1772323200,
-     "open": 3026.9756,
-     "high": 3026.9756,
-     "low": 2675.9804,
-     "close": 2675.9804
+     "open": 2932.4438,
+     "high": 2932.4438,
+     "low": 2592.41,
+     "close": 2592.41
     },
     {
      "time": 1772928000,
-     "open": 2803.1803,
-     "high": 3001.1531,
-     "low": 2803.1803,
-     "close": 3001.1531
+     "open": 2715.6375,
+     "high": 2907.4277,
+     "low": 2715.6375,
+     "close": 2907.4277
     },
     {
      "time": 1773532800,
-     "open": 3057.5801,
-     "high": 3213.4718,
-     "low": 3057.5801,
-     "close": 3065.2312
+     "open": 2962.0925,
+     "high": 3113.1157,
+     "low": 2962.0925,
+     "close": 2969.5047
     },
     {
      "time": 1774137600,
-     "open": 3088.9644,
-     "high": 3176.2128,
-     "low": 2943.241,
-     "close": 3021.2077
+     "open": 2992.4967,
+     "high": 3077.0203,
+     "low": 2851.3242,
+     "close": 2926.856
     },
     {
      "time": 1774742400,
-     "open": 3042.5557,
-     "high": 3092.6771,
-     "low": 2858.7772,
-     "close": 2937.672
+     "open": 2947.5373,
+     "high": 2996.0934,
+     "low": 2769.4981,
+     "close": 2845.9291
     },
     {
      "time": 1775347200,
-     "open": 2927.4621,
-     "high": 3135.3731,
-     "low": 2881.9815,
-     "close": 3011.9259
+     "open": 2836.038,
+     "high": 3037.456,
+     "low": 2791.9778,
+     "close": 2917.8641
     },
     {
      "time": 1775952000,
-     "open": 3030.4894,
-     "high": 3060.191,
-     "low": 2777.0978,
-     "close": 3012.8541
+     "open": 2935.8478,
+     "high": 2964.6218,
+     "low": 2690.3696,
+     "close": 2918.7633
     },
     {
      "time": 1776556800,
-     "open": 3019.3513,
-     "high": 3350.7096,
-     "low": 2891.2633,
-     "close": 2957.1637
+     "open": 2925.0576,
+     "high": 3246.0676,
+     "low": 2800.9697,
+     "close": 2864.812
     },
     {
      "time": 1777161600,
-     "open": 2973.8708,
-     "high": 3157.6493,
-     "low": 2968.3018,
-     "close": 3108.4561
+     "open": 2880.9974,
+     "high": 3059.0366,
+     "low": 2875.6023,
+     "close": 3011.3796
     },
     {
      "time": 1777766400,
-     "open": 3045.3402,
-     "high": 3268.1021,
-     "low": 3010.9978,
-     "close": 3268.1021
+     "open": 2950.2348,
+     "high": 3166.0399,
+     "low": 2916.9649,
+     "close": 3166.0399
     },
     {
      "time": 1778371200,
-     "open": 3538.2008,
-     "high": 4043.1277,
-     "low": 3538.2008,
-     "close": 3817.5813
+     "open": 3427.7035,
+     "high": 3916.8616,
+     "low": 3427.7035,
+     "close": 3698.359
     },
     {
      "time": 1778976000,
-     "open": 4299.3039,
-     "high": 4312.157,
-     "low": 3799.4222,
-     "close": 3842.6302
+     "open": 4165.0374,
+     "high": 4177.4892,
+     "low": 3680.767,
+     "close": 3722.6256
     },
     {
      "time": 1779580800,
-     "open": 3751.4134,
-     "high": 3800.3824,
-     "low": 3505.6079,
-     "close": 3644.8337
+     "open": 3634.2575,
+     "high": 3681.6972,
+     "low": 3396.1285,
+     "close": 3531.0062
     },
     {
      "time": 1780185600,
-     "open": 3639.0726,
-     "high": 4161.4092,
-     "low": 3615.0682,
-     "close": 3766.7762
+     "open": 3525.4251,
+     "high": 4031.4492,
+     "low": 3502.1703,
+     "close": 3649.1405
     },
     {
      "time": 1780790400,
-     "open": 3720.6877,
-     "high": 4031.7852,
-     "low": 3571.8602,
-     "close": 3612.1876
+     "open": 3604.4913,
+     "high": 3905.8733,
+     "low": 3460.3117,
+     "close": 3499.3797
     },
     {
      "time": 1781395200,
-     "open": 3720.6877,
-     "high": 3801.3426,
-     "low": 3546.8956,
-     "close": 3628.5107
+     "open": 3604.4913,
+     "high": 3682.6274,
+     "low": 3436.1267,
+     "close": 3515.193
     },
     {
      "time": 1782000000,
-     "open": 3783.0992,
-     "high": 4128.7631,
-     "low": 3712.0461,
-     "close": 3978.0153
+     "open": 3664.9538,
+     "high": 3999.8226,
+     "low": 3596.1196,
+     "close": 3853.7826
     },
     {
      "time": 1782604800,
-     "open": 4055.7896,
-     "high": 4896.9051,
-     "low": 4043.3073,
-     "close": 4814.3298
+     "open": 3929.1281,
+     "high": 4743.9757,
+     "low": 3917.0356,
+     "close": 4663.9792
     },
     {
      "time": 1783209600,
-     "open": 4715.4316,
-     "high": 4806.6484,
-     "low": 4608.8519,
-     "close": 4751.9183
+     "open": 4568.1695,
+     "high": 4656.5377,
+     "low": 4464.9183,
+     "close": 4603.5168
     },
     {
      "time": 1783814400,
-     "open": 4924.7502,
-     "high": 6057.7597,
-     "low": 4856.5776,
-     "close": 5683.2904
+     "open": 4770.9512,
+     "high": 5868.577,
+     "low": 4704.9077,
+     "close": 5505.8024
     },
     {
      "time": 1784419200,
-     "open": 5469.1709,
-     "high": 6013.207,
-     "low": 5434.6045,
-     "close": 5769.217
+     "open": 5298.3697,
+     "high": 5825.4157,
+     "low": 5264.8828,
+     "close": 5589.0455
     },
     {
      "time": 1785024000,
-     "open": 5747.3204,
-     "high": 5977.7555,
-     "low": 5385.5062,
-     "close": 5605.5143
+     "open": 5567.8327,
+     "high": 5791.0713,
+     "low": 5217.3179,
+     "close": 5430.4551
     },
     {
      "time": 1785628800,
-     "open": 5559.6358,
-     "high": 5798.4124,
-     "low": 5205.1204,
-     "close": 5627.4108
+     "open": 5386.0095,
+     "high": 5617.3291,
+     "low": 5042.5655,
+     "close": 5451.6679
     },
     {
      "time": 1786233600,
-     "open": 5667.0331,
-     "high": 6487.632,
-     "low": 5607.5997,
-     "close": 6028.8474
+     "open": 5490.0528,
+     "high": 6285.0245,
+     "low": 5432.4754,
+     "close": 5840.5676
     },
     {
      "time": 1786838400,
-     "open": 5954.8162,
-     "high": 6183.1659,
-     "low": 5664.3325,
-     "close": 5906.8265
+     "open": 5768.8485,
+     "high": 5990.0668,
+     "low": 5479.9515,
+     "close": 5792.0814
     },
     {
      "time": 1787443200,
-     "open": 5897.6179,
-     "high": 6302.7978,
-     "low": 5828.0416,
-     "close": 6173.8769
+     "open": 5784.0004,
+     "high": 6232.4978,
+     "low": 5697.1293,
+     "close": 6050.6745
     },
     {
      "time": 1788048000,
-     "open": 6139.0887,
-     "high": 6842.0144,
-     "low": 5854.6443,
-     "close": 6802.1103
+     "open": 5976.9351,
+     "high": 6742.6131,
+     "low": 5746.6256,
+     "close": 6593.114
     },
     {
      "time": 1788652800,
-     "open": 6706.9544,
-     "high": 6979.1207,
-     "low": 6164.6683,
-     "close": 6331.4468
+     "open": 6666.8534,
+     "high": 6669.8838,
+     "low": 6110.2722,
+     "close": 6143.6064
     },
     {
      "time": 1789257600,
-     "open": 6260.8473,
-     "high": 6381.5827,
-     "low": 5862.8297,
-     "close": 6099.1847
+     "open": 6141.5862,
+     "high": 6141.5862,
+     "low": 5984.006,
+     "close": 5993.0972
     },
     {
      "time": 1789862400,
-     "open": 6076.6747,
-     "high": 6254.7082,
+     "open": 6055.7252,
+     "high": 6108.2519,
      "low": 5412.6299,
      "close": 5450.4876
     },
@@ -18646,30 +18646,30 @@
     {
      "time": 1797724800,
      "open": 5134.0,
-     "high": 5324.0,
+     "high": 5440.0,
      "low": 5043.0,
-     "close": 5195.0
+     "close": 5420.0
     }
    ],
    "stats": {
-    "last": 5195.0,
-    "hi5": 10563.6547,
-    "lo5": 1009.2098,
+    "last": 5420.0,
+    "hi5": 10233.7538,
+    "lo5": 977.6924,
     "hi5_date": "Dec 2024",
     "lo5_date": "Sep 2022",
-    "pos5": 0.438,
-    "from_high": -0.5082,
-    "hi1": 6979.1207,
-    "lo1": 2675.9804,
-    "r1": -0.06716775127198171,
-    "r3": 1.5013778858923161,
-    "r5": 3.6811976766205285,
-    "ma200": 4787.9628,
-    "vol": 0.5657,
-    "move": 0.018,
+    "pos5": 0.48,
+    "from_high": -0.4704,
+    "hi1": 6742.6131,
+    "lo1": 2592.41,
+    "r1": -0.024703093308268254,
+    "r3": 1.7045733203437257,
+    "r5": 4.041385957417782,
+    "ma200": 4715.0409,
+    "vol": 0.5636,
+    "move": 0.0183,
     "month": 12,
     "season": {
-     "avg": 0.0926,
+     "avg": 0.1013,
      "up": 4,
      "n": 5
     },
@@ -18679,8 +18679,8 @@
      "n": 5
     }
    },
-   "text": "5-year range 1009.21 (Sep 2022) to 10563.7 (Dec 2024), now at 44% of it and -51% from the high; 1-year range 2675.98-6979.12; returns 1y -7%, 3y +150%, 5y +368%; above its 200-day average (4787.96); volatility 57% a year, typical daily move 1.8%; Dec has averaged +9.3% (up 4 of 5 years); Jan has averaged -4.5% (up 2 of 5 years)",
-   "data": "holding Mar 2027 (CCH27.NYB), priced from that contract's own prices; 2 rolls measured from both contracts' prices, 20 estimated from the jump on Yahoo's switch date"
+   "text": "5-year range 977.692 (Sep 2022) to 10233.8 (Dec 2024), now at 48% of it and -47% from the high; 1-year range 2592.41-6742.61; returns 1y -2%, 3y +170%, 5y +404%; above its 200-day average (4715.04); volatility 56% a year, typical daily move 1.8%; Dec has averaged +10.1% (up 4 of 5 years); Jan has averaged -4.5% (up 2 of 5 years)",
+   "data": "holding Mar 2027 (CCH27.NYB), priced from that contract's own prices; 1 roll measured from both contracts' prices, 21 estimated from the jump on Yahoo's switch date"
   }
  }
 }

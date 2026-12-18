@@ -1,8 +1,8 @@
 {
- "updated": 1797547465,
+ "updated": 1797559521,
  "model": "claude-haiku-4-5-20251001",
  "prompt_version": 3,
- "fx": 1.2791812419891357,
+ "fx": 1.2802129983901978,
  "health": {
   "prices": true,
   "missing": [],
