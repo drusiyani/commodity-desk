@@ -1,9 +1,9 @@
 {
- "t": 1797892200,
+ "t": 1797911330,
  "applied": {
   "CL=F": 1797292800,
   "BZ=F": 1795392000,
-  "NG=F": 1795046400,
+  "NG=F": 1797897600,
   "GC=F": 1795392000,
   "SI=F": 1795392000,
   "HG=F": 1795392000,
@@ -69,13 +69,13 @@
    ]
   },
   "NG=F": {
-   "contract": "Jan 2027",
-   "ticker": "NGF27.NYM",
+   "contract": "Feb 2027",
+   "ticker": "NGG27.NYM",
    "priced_from": "contract",
    "method": "mixed",
-   "next_roll": 1797897600,
-   "next_contract": "Feb 2027",
-   "note": "holding Jan 2027 (NGF27.NYM), priced from that contract's own prices; 1 roll measured from both contracts' prices, 1 estimated from the jump on Yahoo's switch date",
+   "next_roll": 1800403200,
+   "next_contract": "Mar 2027",
+   "note": "holding Feb 2027 (NGG27.NYM), priced from that contract's own prices; 2 rolls measured from both contracts' prices, 1 estimated from the jump on Yahoo's switch date",
    "rolls": [
     {
      "t": 1793138400,
@@ -90,6 +90,13 @@
      "how": "contracts",
      "from": "Dec 2026",
      "to": "Jan 2027"
+    },
+    {
+     "t": 1797897600,
+     "ratio": 0.899285,
+     "how": "contracts",
+     "from": "Jan 2027",
+     "to": "Feb 2027"
     }
    ]
   },
