@@ -1,8 +1,8 @@
 {
- "t": 1798058052,
+ "t": 1798075223,
  "applied": {
   "CL=F": 1797292800,
-  "BZ=F": 1795392000,
+  "BZ=F": 1798070400,
   "NG=F": 1797897600,
   "GC=F": 1795392000,
   "SI=F": 1795392000,
@@ -51,13 +51,13 @@
    ]
   },
   "BZ=F": {
-   "contract": "Feb 2027",
-   "ticker": "BZG27.NYM",
+   "contract": "Mar 2027",
+   "ticker": "BZH27.NYM",
    "priced_from": "contract",
-   "method": "detected",
-   "next_roll": 1798070400,
-   "next_contract": "Mar 2027",
-   "note": "holding Feb 2027 (BZG27.NYM), priced from that contract's own prices; 0 rolls measured from both contracts' prices, 1 estimated from the jump on Yahoo's switch date",
+   "method": "mixed",
+   "next_roll": 1800576000,
+   "next_contract": "Apr 2027",
+   "note": "holding Mar 2027 (BZH27.NYM), priced from that contract's own prices; 1 roll measured from both contracts' prices, 1 estimated from the jump on Yahoo's switch date",
    "rolls": [
     {
      "t": 1793574000,
@@ -65,6 +65,13 @@
      "how": "detected",
      "from": "Dec 2026",
      "to": "Jan 2027"
+    },
+    {
+     "t": 1798070400,
+     "ratio": 0.976682,
+     "how": "contracts",
+     "from": "Feb 2027",
+     "to": "Mar 2027"
     }
    ]
   },
