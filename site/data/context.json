@@ -11,8 +11,8 @@
  },
  "GBPUSD=X": {
   "name": "GBP/USD",
-  "last": 1.2796,
-  "chg": 0.00362
+  "last": 1.275,
+  "chg": -0.00371
  },
  "^GSPC": {
   "name": "S&P 500",
