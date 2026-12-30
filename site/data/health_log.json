@@ -1,12 +1,5 @@
 [
  {
-  "t": 1791534200,
-  "problems": [],
-  "missing": [],
-  "kronos_skipped": [],
-  "kronos_seconds": 142.4
- },
- {
   "t": 1791537783,
   "problems": [],
   "missing": [],
@@ -2858,5 +2851,12 @@
   "missing": [],
   "kronos_skipped": [],
   "kronos_seconds": 88.3
+ },
+ {
+  "t": 1798658674,
+  "problems": [],
+  "missing": [],
+  "kronos_skipped": [],
+  "kronos_seconds": 62.2
  }
 ]
