@@ -9653,5 +9653,23 @@
    "kronos",
    "quant"
   ]
+ },
+ {
+  "time": 1798836504,
+  "equity": 96300.18,
+  "benchmark": 90772.1,
+  "core": 38414.47,
+  "active": 57885.71,
+  "lab": 94627.8,
+  "kronos": 97211.95,
+  "lit": 101097.95,
+  "kronos_idx": 107154.87,
+  "quant": 98749.4,
+  "active_net": 60032.48,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
  }
 ]

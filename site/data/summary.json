@@ -1,5 +1,5 @@
 {
- "t": 1798806866,
+ "t": 1798836504,
  "perf": {
   "equity": {
    "ann_return": -0.139,
@@ -12,7 +12,7 @@
    "win_rate": 0.583,
    "profit_factor": 1.13,
    "expectancy": 13.93,
-   "exposure": 0.524,
+   "exposure": 0.522,
    "corr_hold": 0.915,
    "ret": -0.037,
    "buys": 11,
@@ -112,7 +112,7 @@
    "win_rate": 0.467,
    "profit_factor": 1.4,
    "expectancy": 73.2,
-   "exposure": 0.024,
+   "exposure": 0.023,
    "corr_hold": 0.02,
    "ret": 0.01098,
    "buys": 15,
@@ -132,7 +132,7 @@
    "win_rate": 0.481,
    "profit_factor": 1.1,
    "expectancy": 46.46,
-   "exposure": 0.748,
+   "exposure": 0.746,
    "corr_hold": 0.038,
    "ret": 0.07155,
    "buys": 154,
@@ -213,10 +213,10 @@
     247
    ]
   },
-  "pending": 64
+  "pending": 74
  },
  "inputs": {
-  "t": 1798807093,
+  "t": 1798836636,
   "calls": 2116,
   "lean": 20,
   "rows": [
@@ -383,7 +383,7 @@
   }
  },
  "claude": {
-  "t": 1798806866,
+  "t": 1798836504,
   "paused": false,
   "positions": 0
  },
