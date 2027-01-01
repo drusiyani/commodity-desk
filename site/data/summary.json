@@ -1,12 +1,438 @@
 {
- "t": 1798756619,
+ "t": 1798775027,
+ "perf": {
+  "equity": {
+   "ann_return": -0.1389,
+   "volatility": 0.0569,
+   "sharpe": -2.26,
+   "sortino": -2.94,
+   "max_dd": -0.0623,
+   "ret_dd": -2.23,
+   "trades": 11,
+   "win_rate": 0.545,
+   "profit_factor": 0.96,
+   "expectancy": -4.93,
+   "exposure": 0.525,
+   "corr_hold": 0.915,
+   "ret": -0.03696,
+   "buys": 11,
+   "closed": 11,
+   "win": 0.545,
+   "realised": -54.24,
+   "dd": -0.06513
+  },
+  "lab": {
+   "ann_return": -0.1988,
+   "volatility": 0.0774,
+   "sharpe": -2.46,
+   "sortino": -3.25,
+   "max_dd": -0.0753,
+   "ret_dd": -2.64,
+   "trades": 12,
+   "win_rate": 0.333,
+   "profit_factor": 0.19,
+   "expectancy": -479.28,
+   "exposure": 0.957,
+   "corr_hold": 0.441,
+   "ret": -0.05372,
+   "buys": 13,
+   "closed": 12,
+   "win": 0.333,
+   "realised": -5751.41,
+   "dd": -0.08017
+  },
+  "ict": {
+   "ann_return": 0.0,
+   "volatility": 0.0,
+   "sharpe": null,
+   "sortino": null,
+   "max_dd": 0.0,
+   "ret_dd": null,
+   "trades": 0,
+   "win_rate": null,
+   "profit_factor": null,
+   "expectancy": null,
+   "exposure": 0.0,
+   "corr_hold": null,
+   "ret": 0.0,
+   "buys": 0,
+   "closed": 0,
+   "win": null,
+   "realised": 0,
+   "dd": 0.0
+  },
+  "kronos": {
+   "ann_return": -0.1096,
+   "volatility": 0.1078,
+   "sharpe": -0.89,
+   "sortino": -1.23,
+   "max_dd": -0.0629,
+   "ret_dd": -1.74,
+   "trades": 261,
+   "win_rate": 0.448,
+   "profit_factor": 0.92,
+   "expectancy": -11.34,
+   "exposure": 0.904,
+   "corr_hold": 0.154,
+   "ret": -0.02788,
+   "buys": 263,
+   "closed": 261,
+   "win": 0.448,
+   "realised": -2960.5,
+   "dd": -0.0664
+  },
+  "rules": {
+   "ann_return": -0.3578,
+   "volatility": 0.0777,
+   "sharpe": -3.9,
+   "sortino": -4.41,
+   "max_dd": -0.0101,
+   "ret_dd": -35.39,
+   "trades": 17,
+   "win_rate": 0.294,
+   "profit_factor": 0.65,
+   "expectancy": -35.56,
+   "exposure": 0.0,
+   "corr_hold": 0.603,
+   "ret": -0.00604,
+   "buys": 17,
+   "closed": 17,
+   "win": 0.294,
+   "realised": -604.44,
+   "dd": -0.01234
+  },
+  "lit": {
+   "ann_return": 0.0469,
+   "volatility": 0.04,
+   "sharpe": 1.03,
+   "sortino": 2.0,
+   "max_dd": -0.0142,
+   "ret_dd": 3.3,
+   "trades": 15,
+   "win_rate": 0.467,
+   "profit_factor": 1.4,
+   "expectancy": 73.2,
+   "exposure": 0.024,
+   "corr_hold": 0.02,
+   "ret": 0.01098,
+   "buys": 15,
+   "closed": 15,
+   "win": 0.467,
+   "realised": 1097.96,
+   "dd": -0.01501
+  },
+  "kronos_idx": {
+   "ann_return": 0.3366,
+   "volatility": 0.328,
+   "sharpe": 0.87,
+   "sortino": 1.38,
+   "max_dd": -0.1087,
+   "ret_dd": 3.1,
+   "trades": 154,
+   "win_rate": 0.481,
+   "profit_factor": 1.1,
+   "expectancy": 46.46,
+   "exposure": 0.749,
+   "corr_hold": 0.038,
+   "ret": 0.07155,
+   "buys": 154,
+   "closed": 154,
+   "win": 0.481,
+   "realised": 7154.88,
+   "dd": -0.10869
+  },
+  "quant": {
+   "ann_return": -0.0515,
+   "volatility": 0.0413,
+   "sharpe": -1.09,
+   "sortino": -1.35,
+   "max_dd": -0.023,
+   "ret_dd": -2.24,
+   "trades": 28,
+   "win_rate": 0.286,
+   "profit_factor": 0.49,
+   "expectancy": -43.09,
+   "exposure": 1.0,
+   "corr_hold": 0.097,
+   "ret": -0.01251,
+   "buys": 66,
+   "closed": 28,
+   "win": 0.286,
+   "realised": -1206.63,
+   "dd": -0.0245
+  },
+  "benchmark": {
+   "ann_return": -0.3191,
+   "volatility": 0.1315,
+   "sharpe": -2.47,
+   "sortino": -3.12,
+   "max_dd": -0.1267,
+   "ret_dd": -2.52,
+   "trades": 0,
+   "win_rate": null,
+   "profit_factor": null,
+   "expectancy": null,
+   "exposure": 1.0,
+   "corr_hold": null,
+   "ret": -0.09228,
+   "buys": 0,
+   "closed": 0,
+   "win": null,
+   "realised": 0,
+   "dd": -0.13496
+  }
+ },
+ "report": {
+  "all": [
+   298,
+   691
+  ],
+  "bullish": [
+   133,
+   322
+  ],
+  "bearish": [
+   165,
+   369
+  ],
+  "high": [
+   68,
+   166
+  ],
+  "groups": {
+   "Energy": [
+    94,
+    283
+   ],
+   "Metals": [
+    74,
+    161
+   ],
+   "Agriculture": [
+    130,
+    247
+   ]
+  },
+  "pending": 54
+ },
+ "inputs": {
+  "t": 1798775166,
+  "calls": 2116,
+  "lean": 20,
+  "rows": [
+   {
+    "input": "kronos",
+    "name": "Kronos",
+    "pointed": 1973,
+    "right": 0.531,
+    "leaned": 65,
+    "right_leaned": 0.554,
+    "claude_right_leaned": 0.407
+   },
+   {
+    "input": "news",
+    "name": "News",
+    "pointed": 1907,
+    "right": 0.5,
+    "leaned": 38,
+    "right_leaned": 0.263,
+    "claude_right_leaned": 0.474
+   },
+   {
+    "input": "long_term",
+    "name": "Long term and seasonality",
+    "pointed": 2092,
+    "right": 0.52,
+    "leaned": 1675,
+    "right_leaned": 0.522,
+    "claude_right_leaned": 0.434
+   },
+   {
+    "input": "consensus",
+    "name": "Bots' consensus",
+    "pointed": 1841,
+    "right": 0.462,
+    "leaned": 503,
+    "right_leaned": 0.487,
+    "claude_right_leaned": 0.31
+   },
+   {
+    "input": "lab",
+    "name": "Lab strategies",
+    "pointed": 219,
+    "right": 0.374,
+    "leaned": 200,
+    "right_leaned": 0.38,
+    "claude_right_leaned": 0.369
+   },
+   {
+    "input": "core",
+    "name": "Core holding (always long)",
+    "pointed": 2116,
+    "right": 0.458,
+    "leaned": null,
+    "right_leaned": null,
+    "claude_right_leaned": null
+   }
+  ]
+ },
+ "quant": {
+  "strategies": {
+   "tsmom": {
+    "name": "Time-series momentum",
+    "pnl": -910.45,
+    "costs": 81.91,
+    "positions": 5,
+    "rebalanced": 1798434000
+   },
+   "xsmom": {
+    "name": "Cross-sectional momentum",
+    "pnl": 84.85,
+    "costs": 51.71,
+    "positions": 6,
+    "rebalanced": 1796101200
+   },
+   "spreads": {
+    "name": "Spread trades",
+    "pnl": -681.9,
+    "costs": 99.89,
+    "positions": 4,
+    "rebalanced": 1798606800
+   },
+   "carry": {
+    "name": "Carry",
+    "pnl": 256.9,
+    "costs": 54.05,
+    "positions": 0,
+    "rebalanced": 1796101200
+   }
+  },
+  "info": {
+   "t": 1798606800,
+   "active": [
+    "tsmom",
+    "xsmom",
+    "spreads"
+   ],
+   "spreads": {
+    "Brent vs WTI": {
+     "z": 1.63,
+     "vol": null,
+     "side": -1
+    },
+    "Gold vs silver": {
+     "z": 2.11,
+     "vol": null,
+     "side": -1
+    },
+    "Corn vs wheat": {
+     "z": 0.65,
+     "vol": null,
+     "side": 0
+    }
+   },
+   "carry": {
+    "covered": [
+     "CC=F",
+     "KC=F"
+    ],
+    "values": {
+     "KC=F": 0.1771,
+     "CC=F": -0.0614
+    },
+    "running": false,
+    "needs": 6
+   }
+  },
+  "last_bar": 1798606800
+ },
+ "lab_live": {
+  "s8": {
+   "joined": 1791024039,
+   "name": "Seasonal Trend Expansion",
+   "timeframe": "daily",
+   "check": {
+    "trades": 0,
+    "expected_r": 0.12,
+    "avg_r": null,
+    "dd": 0.0,
+    "dd_limit": null,
+    "z": null,
+    "retire": null
+   },
+   "equity": null,
+   "weight": null,
+   "trades": 0
+  },
+  "s12": {
+   "joined": 1791160224,
+   "name": "Dual Regime Growth",
+   "timeframe": "daily",
+   "check": {
+    "trades": 12,
+    "expected_r": 0.23,
+    "avg_r": -0.482,
+    "dd": -6.58,
+    "dd_limit": -15.31,
+    "z": -1.81,
+    "retire": null
+   },
+   "equity": 94627.8,
+   "weight": 1.0,
+   "trades": 12
+  }
+ },
  "claude": {
-  "t": 1798756619,
+  "t": 1798775027,
   "paused": false,
   "positions": 1
  },
+ "criteria": {
+  "since": 1791244800,
+  "until": 1798761599,
+  "final": true,
+  "criteria": [
+   {
+    "id": "equity_return",
+    "label": "Claude (whole account) beats buy and hold after costs",
+    "value": -0.0383,
+    "target": -0.0988,
+    "met": true
+   },
+   {
+    "id": "equity_sharpe",
+    "label": "Claude (whole account) has a higher Sharpe ratio than buy and hold",
+    "value": -2.58,
+    "target": -2.99,
+    "met": true
+   },
+   {
+    "id": "active_net_return",
+    "label": "Claude's active 60% beats buy and hold after costs",
+    "value": -0.0005,
+    "target": -0.0988,
+    "met": true
+   },
+   {
+    "id": "active_net_sharpe",
+    "label": "Claude's active 60% has a higher Sharpe ratio than buy and hold",
+    "value": -0.02,
+    "target": -2.99,
+    "met": true
+   },
+   {
+    "id": "report",
+    "label": "Report card above 55% on at least 200 checked calls",
+    "value": 0.425,
+    "calls": 590,
+    "target": 0.55,
+    "met": false
+   }
+  ],
+  "met": false
+ },
  "lock": {
   "until": 1798761600,
-  "locked": true
+  "locked": false
  }
 }

@@ -1,13 +1,13 @@
 {
- "date": "2026-12-31",
- "fetched": 1798678767,
+ "date": "2027-01-01",
+ "fetched": 1798775039,
  "markets": {
   "CL=F": {
    "weekly": [
     {
      "time": 1641081600,
-     "open": 62.6996,
-     "high": 63.4037,
+     "open": 62.7651,
+     "high": 63.109,
      "low": 61.3651,
      "close": 61.5779
     },
@@ -1836,28 +1836,28 @@
      "open": 80.93,
      "high": 82.18,
      "low": 0.0,
-     "close": 77.24
+     "close": 80.64
     }
    ],
    "stats": {
-    "last": 77.24,
+    "last": 80.64,
     "hi5": 114.2753,
     "lo5": 0.0,
     "hi5_date": "Mar 2026",
     "lo5_date": "Dec 2026",
-    "pos5": 0.676,
-    "from_high": -0.3241,
+    "pos5": 0.706,
+    "from_high": -0.2943,
     "hi1": 114.2753,
     "lo1": 0.0,
-    "r1": 0.4032220291390709,
-    "r3": 0.13589097852472265,
-    "r5": 0.22534520792852342,
-    "ma200": 84.4138,
-    "vol": 0.5709,
-    "move": 0.0205,
+    "r1": 0.46827644672446356,
+    "r3": 0.22455643245197288,
+    "r5": 0.3095601276641802,
+    "ma200": 84.3525,
+    "vol": 0.574,
+    "move": 0.0216,
     "month": 12,
     "season": {
-     "avg": -0.0143,
+     "avg": -0.0059,
      "up": 1,
      "n": 5
     },
@@ -1867,14 +1867,14 @@
      "n": 5
     }
    },
-   "text": "5-year range 0 (Dec 2026) to 114.275 (Mar 2026), now at 68% of it and -32% from the high; 1-year range 0-114.275; returns 1y +40%, 3y +14%, 5y +23%; below its 200-day average (84.4138); volatility 57% a year, typical daily move 2.1%; Dec has averaged -1.4% (up 1 of 5 years); Jan has averaged +8.0% (up 4 of 5 years)",
+   "text": "5-year range 0 (Dec 2026) to 114.275 (Mar 2026), now at 71% of it and -29% from the high; 1-year range 0-114.275; returns 1y +47%, 3y +22%, 5y +31%; below its 200-day average (84.3525); volatility 57% a year, typical daily move 2.2%; Dec has averaged -0.6% (up 1 of 5 years); Jan has averaged +8.0% (up 4 of 5 years)",
    "data": "holding Feb 2027 (CLG27.NYM), priced from that contract's own prices; 1 roll measured from both contracts' prices, 30 estimated from the jump on Yahoo's switch date"
   },
   "BZ=F": {
    "weekly": [
     {
      "time": 1641081600,
-     "open": 36.5331,
+     "open": 36.487,
      "high": 36.7313,
      "low": 35.5604,
      "close": 35.8554
@@ -3704,29 +3704,29 @@
      "open": 88.4,
      "high": 89.4,
      "low": 0.0,
-     "close": 85.3
+     "close": 90.26
     }
    ],
    "stats": {
-    "last": 85.3,
+    "last": 90.26,
     "hi5": 106.8239,
     "lo5": 0.0,
     "hi5_date": "Oct 2026",
     "lo5_date": "Dec 2026",
-    "pos5": 0.799,
-    "from_high": -0.2015,
+    "pos5": 0.845,
+    "from_high": -0.1551,
     "hi1": 106.8239,
     "lo1": 0.0,
-    "r1": 0.9261364305290489,
-    "r3": 0.7411213704059993,
-    "r5": 1.3328108096719538,
-    "ma200": 81.5541,
-    "vol": 0.5391,
-    "move": 0.0192,
+    "r1": 1.0387951640598971,
+    "r3": 0.8719768177327232,
+    "r5": 1.517332505092937,
+    "ma200": 81.6398,
+    "vol": 0.5439,
+    "move": 0.0205,
     "month": 12,
     "season": {
-     "avg": -0.0158,
-     "up": 1,
+     "avg": -0.0046,
+     "up": 2,
      "n": 5
     },
     "next_season": {
@@ -3735,16 +3735,16 @@
      "n": 5
     }
    },
-   "text": "5-year range 0 (Dec 2026) to 106.824 (Oct 2026), now at 80% of it and -20% from the high; 1-year range 0-106.824; returns 1y +93%, 3y +74%, 5y +133%; above its 200-day average (81.5541); volatility 54% a year, typical daily move 1.9%; Dec has averaged -1.6% (up 1 of 5 years); Jan has averaged +8.1% (up 4 of 5 years)",
+   "text": "5-year range 0 (Dec 2026) to 106.824 (Oct 2026), now at 84% of it and -16% from the high; 1-year range 0-106.824; returns 1y +104%, 3y +87%, 5y +152%; above its 200-day average (81.6398); volatility 54% a year, typical daily move 2.1%; Dec has averaged -0.5% (up 2 of 5 years); Jan has averaged +8.1% (up 4 of 5 years)",
    "data": "holding Mar 2027 (BZH27.NYM), priced from that contract's own prices; 2 rolls measured from both contracts' prices, 43 estimated from the jump on Yahoo's switch date"
   },
   "NG=F": {
    "weekly": [
     {
      "time": 1641081600,
-     "open": 8.1125,
-     "high": 8.3504,
-     "low": 7.4451,
+     "open": 7.5566,
+     "high": 7.9883,
+     "low": 7.5209,
      "close": 7.8535
     },
     {
@@ -5572,28 +5572,28 @@
      "open": 3.017,
      "high": 3.017,
      "low": 0.0,
-     "close": 2.765
+     "close": 2.697
     }
    ],
    "stats": {
-    "last": 2.765,
+    "last": 2.697,
     "hi5": 29.0365,
     "lo5": 0.0,
     "hi5_date": "Jun 2022",
     "lo5_date": "Dec 2026",
-    "pos5": 0.095,
-    "from_high": -0.9048,
+    "pos5": 0.093,
+    "from_high": -0.9071,
     "hi1": 5.1189,
     "lo1": 0.0,
-    "r1": 0.16734061343764717,
-    "r3": -0.2619582737658991,
-    "r5": -0.6312199309646643,
-    "ma200": 3.2779,
-    "vol": 0.7361,
-    "move": 0.0286,
+    "r1": 0.1436627637127934,
+    "r3": -0.30313015454128356,
+    "r5": -0.6565872677921154,
+    "ma200": 3.2734,
+    "vol": 0.7364,
+    "move": 0.0287,
     "month": 12,
     "season": {
-     "avg": -0.1151,
+     "avg": -0.1196,
      "up": 1,
      "n": 5
     },
@@ -5603,16 +5603,16 @@
      "n": 5
     }
    },
-   "text": "5-year range 0 (Dec 2026) to 29.0365 (Jun 2022), now at 10% of it and -90% from the high; 1-year range 0-5.1189; returns 1y +17%, 3y -26%, 5y -63%; below its 200-day average (3.2779); volatility 74% a year, typical daily move 2.9%; Dec has averaged -11.5% (up 1 of 5 years); Jan has averaged +35.3% (up 2 of 5 years)",
+   "text": "5-year range 0 (Dec 2026) to 29.0365 (Jun 2022), now at 9% of it and -91% from the high; 1-year range 0-5.1189; returns 1y +14%, 3y -30%, 5y -66%; below its 200-day average (3.2734); volatility 74% a year, typical daily move 2.9%; Dec has averaged -12.0% (up 1 of 5 years); Jan has averaged +35.3% (up 2 of 5 years)",
    "data": "holding Feb 2027 (NGG27.NYM), priced from that contract's own prices; 1 roll measured from both contracts' prices, 45 estimated from the jump on Yahoo's switch date"
   },
   "GC=F": {
    "weekly": [
     {
      "time": 1641081600,
-     "open": 2302.5466,
+     "open": 2317.0842,
      "high": 2335.4475,
-     "low": 2290.5595,
+     "low": 2315.0439,
      "close": 2331.8768
     },
     {
@@ -7440,28 +7440,28 @@
      "open": 3659.7,
      "high": 3659.8999,
      "low": 0.0,
-     "close": 3530.1001
+     "close": 3588.8999
     }
    ],
    "stats": {
-    "last": 3530.1001,
+    "last": 3588.8999,
     "hi5": 5784.1659,
     "lo5": 0.0,
     "hi5_date": "Jan 2026",
     "lo5_date": "Dec 2026",
-    "pos5": 0.61,
-    "from_high": -0.3897,
+    "pos5": 0.62,
+    "from_high": -0.3795,
     "hi1": 5784.1659,
     "lo1": 0.0,
-    "r1": -0.2265051761107334,
-    "r3": 0.43692584410725965,
-    "r5": 0.5259451198671738,
-    "ma200": 4337.851,
-    "vol": 0.2892,
-    "move": 0.0128,
+    "r1": -0.22127653920839485,
+    "r3": 0.46759145543521896,
+    "r5": 0.5390606976820682,
+    "ma200": 4329.8846,
+    "vol": 0.2895,
+    "move": 0.0129,
     "month": 12,
     "season": {
-     "avg": 0.0012,
+     "avg": 0.0044,
      "up": 3,
      "n": 5
     },
@@ -7471,43 +7471,43 @@
      "n": 5
     }
    },
-   "text": "5-year range 0 (Dec 2026) to 5784.17 (Jan 2026), now at 61% of it and -39% from the high; 1-year range 0-5784.17; returns 1y -23%, 3y +44%, 5y +53%; below its 200-day average (4337.85); volatility 29% a year, typical daily move 1.3%; Dec has averaged +0.1% (up 3 of 5 years); Jan has averaged +3.4% (up 3 of 5 years)",
+   "text": "5-year range 0 (Dec 2026) to 5784.17 (Jan 2026), now at 62% of it and -38% from the high; 1-year range 0-5784.17; returns 1y -22%, 3y +47%, 5y +54%; below its 200-day average (4329.88); volatility 29% a year, typical daily move 1.3%; Dec has averaged +0.4% (up 3 of 5 years); Jan has averaged +3.4% (up 3 of 5 years)",
    "data": "holding Feb 2027 (GCG27.CMX), priced from that contract's own prices; 1 roll measured from both contracts' prices, 22 estimated from the jump on Yahoo's switch date"
   },
   "SI=F": {
    "weekly": [
     {
      "time": 1641081600,
-     "open": 21.4919,
-     "high": 22.0137,
-     "low": 21.3456,
-     "close": 22.0137
+     "open": 21.9364,
+     "high": 22.0337,
+     "low": 21.9128,
+     "close": 22.0337
     },
     {
      "time": 1641686400,
-     "open": 21.9967,
-     "high": 21.9967,
-     "low": 20.8077,
-     "close": 21.1323
+     "open": 22.0167,
+     "high": 22.0167,
+     "low": 20.8266,
+     "close": 21.1515
     },
     {
      "time": 1642291200,
-     "open": 21.0955,
-     "high": 21.8929,
-     "low": 21.0955,
-     "close": 21.6202
+     "open": 21.1147,
+     "high": 21.9128,
+     "low": 21.1147,
+     "close": 21.6398
     },
     {
      "time": 1642896000,
-     "open": 22.0817,
-     "high": 23.3188,
-     "low": 22.0817,
-     "close": 22.9442
+     "open": 22.1017,
+     "high": 23.34,
+     "low": 22.1017,
+     "close": 22.965
     },
     {
      "time": 1643500800,
-     "open": 22.4544,
-     "high": 22.596,
+     "open": 22.4748,
+     "high": 22.6165,
      "low": 21.571,
      "close": 21.571
     },
@@ -9308,73 +9308,73 @@
      "open": 43.225,
      "high": 43.24,
      "low": 0.0,
-     "close": 40.565
+     "close": 42.54
     }
    ],
    "stats": {
-    "last": 40.565,
+    "last": 42.54,
     "hi5": 118.5327,
     "lo5": 0.0,
     "hi5_date": "Jan 2026",
     "lo5_date": "Dec 2026",
-    "pos5": 0.342,
-    "from_high": -0.6578,
+    "pos5": 0.359,
+    "from_high": -0.6411,
     "hi1": 118.5327,
     "lo1": 0.0,
-    "r1": -0.35439152832705745,
-    "r3": 0.8209482305390117,
-    "r5": 0.8667210781482313,
-    "ma200": 61.4456,
-    "vol": 0.6481,
-    "move": 0.0244,
+    "r1": -0.3887428824653739,
+    "r3": 0.9286744635208355,
+    "r5": 0.9306786948935859,
+    "ma200": 61.2697,
+    "vol": 0.6408,
+    "move": 0.0251,
     "month": 12,
     "season": {
-     "avg": 0.0256,
+     "avg": 0.0347,
      "up": 2,
      "n": 5
     },
     "next_season": {
-     "avg": 0.0543,
+     "avg": 0.0541,
      "up": 3,
      "n": 5
     }
    },
-   "text": "5-year range 0 (Dec 2026) to 118.533 (Jan 2026), now at 34% of it and -66% from the high; 1-year range 0-118.533; returns 1y -35%, 3y +82%, 5y +87%; below its 200-day average (61.4456); volatility 65% a year, typical daily move 2.4%; Dec has averaged +2.6% (up 2 of 5 years); Jan has averaged +5.4% (up 3 of 5 years)",
+   "text": "5-year range 0 (Dec 2026) to 118.533 (Jan 2026), now at 36% of it and -64% from the high; 1-year range 0-118.533; returns 1y -39%, 3y +93%, 5y +93%; below its 200-day average (61.2697); volatility 64% a year, typical daily move 2.5%; Dec has averaged +3.5% (up 2 of 5 years); Jan has averaged +5.4% (up 3 of 5 years)",
    "data": "holding Mar 2027 (SIH27.CMX), priced from that contract's own prices; 1 roll measured from both contracts' prices, 20 estimated from the jump on Yahoo's switch date"
   },
   "HG=F": {
    "weekly": [
     {
      "time": 1641081600,
-     "open": 4.0128,
-     "high": 4.0574,
-     "low": 3.9864,
-     "close": 4.0574
+     "open": 3.9993,
+     "high": 4.059,
+     "low": 3.9884,
+     "close": 4.059
     },
     {
      "time": 1641686400,
-     "open": 4.0438,
-     "high": 4.0675,
-     "low": 3.9349,
-     "close": 4.0101
+     "open": 4.0454,
+     "high": 4.069,
+     "low": 3.9365,
+     "close": 4.0116
     },
     {
      "time": 1642291200,
-     "open": 3.9973,
-     "high": 4.1722,
-     "low": 3.939,
-     "close": 4.0178
+     "open": 3.9989,
+     "high": 4.1738,
+     "low": 3.9406,
+     "close": 4.0194
     },
     {
      "time": 1642896000,
-     "open": 4.0251,
-     "high": 4.1681,
-     "low": 3.9855,
-     "close": 4.1098
+     "open": 4.0267,
+     "high": 4.1697,
+     "low": 3.987,
+     "close": 4.1114
     },
     {
      "time": 1643500800,
-     "open": 4.0848,
+     "open": 4.0864,
      "high": 4.1252,
      "low": 3.969,
      "close": 3.9768
@@ -11176,46 +11176,46 @@
      "open": 5.58,
      "high": 5.5925,
      "low": 0.0,
-     "close": 5.506
+     "close": 6.026
     }
    ],
    "stats": {
-    "last": 5.506,
+    "last": 6.026,
     "hi5": 6.8558,
     "lo5": 0.0,
     "hi5_date": "Sep 2026",
     "lo5_date": "Dec 2026",
-    "pos5": 0.803,
-    "from_high": -0.1969,
+    "pos5": 0.879,
+    "from_high": -0.121,
     "hi1": 6.8558,
     "lo1": 0.0,
-    "r1": -0.04917091683602037,
-    "r3": 0.5591111181722468,
-    "r5": 0.3788307319010136,
-    "ma200": 6.2441,
-    "vol": 0.2719,
-    "move": 0.013,
+    "r1": -0.002432769202555418,
+    "r3": 0.7196575754403232,
+    "r5": 0.48459222659092216,
+    "ma200": 6.245,
+    "vol": 0.2862,
+    "move": 0.0146,
     "month": 12,
     "season": {
-     "avg": 0.0179,
-     "up": 3,
+     "avg": 0.0366,
+     "up": 4,
      "n": 5
     },
     "next_season": {
-     "avg": 0.0356,
+     "avg": 0.0355,
      "up": 4,
      "n": 5
     }
    },
-   "text": "5-year range 0 (Dec 2026) to 6.8558 (Sep 2026), now at 80% of it and -20% from the high; 1-year range 0-6.8558; returns 1y -5%, 3y +56%, 5y +38%; below its 200-day average (6.2441); volatility 27% a year, typical daily move 1.3%; Dec has averaged +1.8% (up 3 of 5 years); Jan has averaged +3.6% (up 4 of 5 years)",
+   "text": "5-year range 0 (Dec 2026) to 6.8558 (Sep 2026), now at 88% of it and -12% from the high; 1-year range 0-6.8558; returns 1y -0%, 3y +72%, 5y +48%; below its 200-day average (6.245); volatility 29% a year, typical daily move 1.5%; Dec has averaged +3.7% (up 4 of 5 years); Jan has averaged +3.5% (up 4 of 5 years)",
    "data": "holding Mar 2027 (HGH27.CMX), priced from that contract's own prices; 1 roll measured from both contracts' prices, 17 estimated from the jump on Yahoo's switch date"
   },
   "KC=F": {
    "weekly": [
     {
      "time": 1641081600,
-     "open": 167.9484,
-     "high": 168.3516,
+     "open": 167.5085,
+     "high": 167.7285,
      "low": 164.283,
      "close": 165.7491
     },
@@ -13044,28 +13044,28 @@
      "open": 292.0,
      "high": 292.0,
      "low": 279.0,
-     "close": 283.6
+     "close": 281.45
     }
    ],
    "stats": {
-    "last": 283.6,
+    "last": 281.45,
     "hi5": 387.5082,
     "lo5": 99.9379,
     "hi5_date": "Oct 2025",
     "lo5_date": "Jan 2023",
-    "pos5": 0.639,
-    "from_high": -0.2681,
+    "pos5": 0.631,
+    "from_high": -0.2737,
     "hi1": 353.3181,
     "lo1": 221.1288,
-    "r1": -0.10316428433850244,
-    "r3": 0.753399737121129,
-    "r5": 0.6904588201126476,
-    "ma200": 279.5168,
+    "r1": -0.10500736885064443,
+    "r3": 0.7379099712545905,
+    "r5": 0.6980480914089222,
+    "ma200": 279.5686,
     "vol": 0.3968,
-    "move": 0.0164,
+    "move": 0.0159,
     "month": 12,
     "season": {
-     "avg": -0.0137,
+     "avg": -0.0153,
      "up": 2,
      "n": 5
     },
@@ -13075,15 +13075,15 @@
      "n": 5
     }
    },
-   "text": "5-year range 99.9379 (Jan 2023) to 387.508 (Oct 2025), now at 64% of it and -27% from the high; 1-year range 221.129-353.318; returns 1y -10%, 3y +75%, 5y +69%; above its 200-day average (279.517); volatility 40% a year, typical daily move 1.6%; Dec has averaged -1.4% (up 2 of 5 years); Jan has averaged +5.8% (up 4 of 5 years)",
+   "text": "5-year range 99.9379 (Jan 2023) to 387.508 (Oct 2025), now at 63% of it and -27% from the high; 1-year range 221.129-353.318; returns 1y -11%, 3y +74%, 5y +70%; above its 200-day average (279.569); volatility 40% a year, typical daily move 1.6%; Dec has averaged -1.5% (up 2 of 5 years); Jan has averaged +5.8% (up 4 of 5 years)",
    "data": "holding Mar 2027 (KCH27.NYB), priced from that contract's own prices; 1 roll measured from both contracts' prices, 19 estimated from the jump on Yahoo's switch date"
   },
   "ZW=F": {
    "weekly": [
     {
      "time": 1641081600,
-     "open": 1148.427,
-     "high": 1151.6999,
+     "open": 1138.2447,
+     "high": 1145.8814,
      "low": 1119.3345,
      "close": 1121.1528
     },
@@ -14912,28 +14912,28 @@
      "open": 549.0,
      "high": 553.0,
      "low": 0.0,
-     "close": 552.25
+     "close": 547.75
     }
    ],
    "stats": {
-    "last": 552.25,
+    "last": 547.75,
     "hi5": 2073.2054,
     "lo5": 0.0,
     "hi5_date": "Mar 2022",
     "lo5_date": "Dec 2026",
-    "pos5": 0.266,
-    "from_high": -0.7336,
+    "pos5": 0.264,
+    "from_high": -0.7358,
     "hi1": 815.8312,
     "lo1": 0.0,
-    "r1": -0.009746380785304876,
-    "r3": -0.3126525437316825,
-    "r5": -0.5131120018323516,
-    "ma200": 655.9756,
+    "r1": -0.013488641836733928,
+    "r3": -0.3037539566793942,
+    "r5": -0.5114403667199036,
+    "ma200": 655.6296,
     "vol": 0.2756,
-    "move": 0.0107,
+    "move": 0.0105,
     "month": 12,
     "season": {
-     "avg": 0.0058,
+     "avg": 0.0042,
      "up": 1,
      "n": 5
     },
@@ -14943,15 +14943,15 @@
      "n": 5
     }
    },
-   "text": "5-year range 0 (Dec 2026) to 2073.21 (Mar 2022), now at 27% of it and -73% from the high; 1-year range 0-815.831; returns 1y -1%, 3y -31%, 5y -51%; below its 200-day average (655.976); volatility 28% a year, typical daily move 1.1%; Dec has averaged +0.6% (up 1 of 5 years); Jan has averaged -0.5% (up 2 of 5 years)",
+   "text": "5-year range 0 (Dec 2026) to 2073.21 (Mar 2022), now at 26% of it and -74% from the high; 1-year range 0-815.831; returns 1y -1%, 3y -30%, 5y -51%; below its 200-day average (655.63); volatility 28% a year, typical daily move 1.1%; Dec has averaged +0.4% (up 1 of 5 years); Jan has averaged -0.5% (up 2 of 5 years)",
    "data": "holding Mar 2027 (ZWH27.CBT), priced from that contract's own prices; 1 roll measured from both contracts' prices, 24 estimated from the jump on Yahoo's switch date"
   },
   "ZC=F": {
    "weekly": [
     {
      "time": 1641081600,
-     "open": 589.3819,
-     "high": 589.8685,
+     "open": 579.8914,
+     "high": 583.2982,
      "low": 576.7279,
      "close": 577.4579
     },
@@ -16780,28 +16780,28 @@
      "open": 445.75,
      "high": 447.0,
      "low": 0.0,
-     "close": 443.75
+     "close": 441.75
     }
    ],
    "stats": {
-    "last": 443.75,
+    "last": 441.75,
     "hi5": 858.8901,
     "lo5": 0.0,
     "hi5_date": "Jun 2023",
     "lo5_date": "Dec 2026",
-    "pos5": 0.517,
-    "from_high": -0.4833,
+    "pos5": 0.514,
+    "from_high": -0.4857,
     "hi1": 566.0195,
     "lo1": 0.0,
-    "r1": -0.12850664906204734,
-    "r3": -0.3267234694974168,
-    "r5": -0.23509149100726,
-    "ma200": 490.3404,
+    "r1": -0.12898787846431747,
+    "r3": -0.32448322773933114,
+    "r5": -0.23500922667089985,
+    "ma200": 490.0029,
     "vol": 0.2105,
-    "move": 0.0091,
+    "move": 0.0088,
     "month": 12,
     "season": {
-     "avg": 0.0004,
+     "avg": -0.0005,
      "up": 2,
      "n": 5
     },
@@ -16811,40 +16811,40 @@
      "n": 5
     }
    },
-   "text": "5-year range 0 (Dec 2026) to 858.89 (Jun 2023), now at 52% of it and -48% from the high; 1-year range 0-566.019; returns 1y -13%, 3y -33%, 5y -24%; below its 200-day average (490.34); volatility 21% a year, typical daily move 0.9%; Dec has averaged +0.0% (up 2 of 5 years); Jan has averaged +0.6% (up 3 of 5 years)",
+   "text": "5-year range 0 (Dec 2026) to 858.89 (Jun 2023), now at 51% of it and -49% from the high; 1-year range 0-566.019; returns 1y -13%, 3y -32%, 5y -24%; below its 200-day average (490.003); volatility 21% a year, typical daily move 0.9%; Dec has averaged -0.1% (up 2 of 5 years); Jan has averaged +0.6% (up 3 of 5 years)",
    "data": "holding Mar 2027 (ZCH27.CBT), priced from that contract's own prices; 1 roll measured from both contracts' prices, 24 estimated from the jump on Yahoo's switch date"
   },
   "CC=F": {
    "weekly": [
     {
      "time": 1798934400,
-     "open": 5560.0,
-     "high": 5520.0,
-     "low": 5228.0,
-     "close": 5251.0
+     "open": 5295.0,
+     "high": 5287.0,
+     "low": 5151.0,
+     "close": 5167.0
     }
    ],
    "stats": {
-    "last": 5251.0,
-    "hi5": 5520.0,
-    "lo5": 5228.0,
+    "last": 5167.0,
+    "hi5": 5287.0,
+    "lo5": 5151.0,
     "hi5_date": "Dec 2026",
     "lo5_date": "Dec 2026",
-    "pos5": 0.079,
-    "from_high": -0.0487,
-    "hi1": 5520.0,
-    "lo1": 5228.0,
+    "pos5": 0.118,
+    "from_high": -0.0227,
+    "hi1": 5287.0,
+    "lo1": 5151.0,
     "r1": null,
     "r3": null,
     "r5": 0.0,
-    "ma200": 5251.0,
+    "ma200": 5167.0,
     "vol": NaN,
     "move": NaN,
     "month": 12,
     "season": null,
     "next_season": null
    },
-   "text": "5-year range 5228 (Dec 2026) to 5520 (Dec 2026), now at 8% of it and -5% from the high; 1-year range 5228-5520; returns 1y n/a, 3y n/a, 5y +0%; below its 200-day average (5251); volatility nan% a year, typical daily move nan%",
+   "text": "5-year range 5151 (Dec 2026) to 5287 (Dec 2026), now at 12% of it and -2% from the high; 1-year range 5151-5287; returns 1y n/a, 3y n/a, 5y +0%; below its 200-day average (5167); volatility nan% a year, typical daily move nan%",
    "data": "holding Mar 2027 (CCH27.NYB), priced from Yahoo's continuous front-month series; no rolls in this stretch"
   }
  }

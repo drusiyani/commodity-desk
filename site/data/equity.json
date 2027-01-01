@@ -1,0 +1,9639 @@
+[
+ {
+  "time": 1790892415,
+  "equity": 100000,
+  "benchmark": 100000.0,
+  "rules": 100000.0
+ },
+ {
+  "time": 1790901039,
+  "equity": 100000,
+  "benchmark": 100017.77,
+  "rules": 100049.56
+ },
+ {
+  "time": 1790915012,
+  "equity": 100000,
+  "benchmark": 99711.06,
+  "rules": 99879.51
+ },
+ {
+  "time": 1790929551,
+  "equity": 100000,
+  "benchmark": 99423.76,
+  "rules": 99404.39
+ },
+ {
+  "time": 1790934861,
+  "equity": 100000.0,
+  "benchmark": 99512.05,
+  "rules": 99507.07,
+  "ict": 100000
+ },
+ {
+  "time": 1790936411,
+  "equity": 99978.02,
+  "benchmark": 99548.65,
+  "rules": 99558.09,
+  "ict": 100000
+ },
+ {
+  "time": 1790939209,
+  "equity": 99999.22,
+  "benchmark": 99606.39,
+  "rules": 99587.51,
+  "ict": 100000
+ },
+ {
+  "time": 1790939738,
+  "equity": 100007.29,
+  "benchmark": 99550.72,
+  "rules": 99577.76,
+  "ict": 100000
+ },
+ {
+  "time": 1790939968,
+  "equity": 100013.67,
+  "benchmark": 99539.7,
+  "rules": 99571.65,
+  "ict": 100000
+ },
+ {
+  "time": 1790943926,
+  "equity": 99969.0,
+  "benchmark": 99748.58,
+  "rules": 99581.45,
+  "ict": 100000
+ },
+ {
+  "time": 1790945394,
+  "equity": 100154.57,
+  "benchmark": 99934.96,
+  "rules": 99581.08,
+  "ict": 100000
+ },
+ {
+  "time": 1790947324,
+  "equity": 100154.57,
+  "benchmark": 99956.22,
+  "rules": 99495.94,
+  "ict": 100000
+ },
+ {
+  "time": 1790950959,
+  "equity": 100154.57,
+  "benchmark": 99599.97,
+  "rules": 99157.16,
+  "ict": 100000
+ },
+ {
+  "time": 1790954536,
+  "equity": 100154.57,
+  "benchmark": 99649.76,
+  "rules": 98854.56,
+  "ict": 100000
+ },
+ {
+  "time": 1790958047,
+  "equity": 100154.57,
+  "benchmark": 99463.79,
+  "rules": 98816.7,
+  "ict": 100000
+ },
+ {
+  "time": 1790961624,
+  "equity": 100154.57,
+  "benchmark": 99676.93,
+  "rules": 98965.92,
+  "ict": 100000
+ },
+ {
+  "time": 1790965450,
+  "equity": 100154.57,
+  "benchmark": 99948.05,
+  "rules": 99027.96,
+  "ict": 100000
+ },
+ {
+  "time": 1790968804,
+  "equity": 100154.57,
+  "benchmark": 99834.84,
+  "rules": 98987.68,
+  "ict": 100000
+ },
+ {
+  "time": 1790970887,
+  "equity": 100154.57,
+  "benchmark": 99976.43,
+  "rules": 99039.18,
+  "ict": 100000,
+  "lab": 100000
+ },
+ {
+  "time": 1790975966,
+  "equity": 100154.57,
+  "benchmark": 99925.69,
+  "rules": 99033.18,
+  "ict": 100000,
+  "lab": 100000
+ },
+ {
+  "time": 1790979545,
+  "equity": 100154.57,
+  "benchmark": 99925.69,
+  "rules": 99033.18,
+  "ict": 100000,
+  "lab": 100000
+ },
+ {
+  "time": 1790982985,
+  "equity": 100154.57,
+  "benchmark": 99925.69,
+  "rules": 99033.18,
+  "ict": 100000,
+  "lab": 100000
+ },
+ {
+  "time": 1790986918,
+  "equity": 100154.57,
+  "benchmark": 99925.69,
+  "rules": 99033.18,
+  "ict": 100000,
+  "lab": 100000
+ },
+ {
+  "time": 1791023330,
+  "equity": 100154.57,
+  "benchmark": 99745.52,
+  "rules": 98989.07,
+  "ict": 100000,
+  "lab": 100000
+ },
+ {
+  "time": 1791024039,
+  "equity": 100154.57,
+  "benchmark": 99745.52,
+  "rules": 98989.07,
+  "ict": 100000,
+  "lab": 100000.0
+ },
+ {
+  "time": 1791129629,
+  "equity": 100154.57,
+  "benchmark": 99745.52,
+  "rules": 98989.07,
+  "ict": 100000,
+  "lab": 100000.0,
+  "kronos": 99987.5
+ },
+ {
+  "time": 1791160224,
+  "equity": 100154.57,
+  "benchmark": 99866.2,
+  "rules": 98979.87,
+  "ict": 100000,
+  "lab": 99970.81,
+  "kronos": 99889.03
+ },
+ {
+  "time": 1791163230,
+  "equity": 100154.57,
+  "benchmark": 100202.94,
+  "rules": 98984.84,
+  "ict": 100000,
+  "lab": 100152.25,
+  "kronos": 99961.73
+ },
+ {
+  "time": 1791166850,
+  "equity": 100154.57,
+  "benchmark": 100124.06,
+  "rules": 98938.99,
+  "ict": 100000,
+  "lab": 100097.34,
+  "kronos": 99962.36
+ },
+ {
+  "time": 1791170553,
+  "equity": 100154.57,
+  "benchmark": 100023.07,
+  "rules": 98905.72,
+  "ict": 100000,
+  "lab": 99962.07,
+  "kronos": 99954.63
+ },
+ {
+  "time": 1791174149,
+  "equity": 100154.57,
+  "benchmark": 100106.57,
+  "rules": 98905.59,
+  "ict": 100000,
+  "lab": 100061.69,
+  "kronos": 99999.29
+ },
+ {
+  "time": 1791177984,
+  "equity": 100154.57,
+  "benchmark": 99957.46,
+  "rules": 98901.12,
+  "ict": 100000,
+  "lab": 99932.15,
+  "kronos": 99942.76
+ },
+ {
+  "time": 1791181815,
+  "equity": 100154.57,
+  "benchmark": 100075.91,
+  "rules": 98874.52,
+  "ict": 100000,
+  "lab": 100035.32,
+  "kronos": 100004.36
+ },
+ {
+  "time": 1791185043,
+  "equity": 100154.57,
+  "benchmark": 100158.99,
+  "rules": 98890.54,
+  "ict": 100000,
+  "lab": 100118.19,
+  "kronos": 100085.49
+ },
+ {
+  "time": 1791188618,
+  "equity": 100154.57,
+  "benchmark": 100070.66,
+  "rules": 98815.39,
+  "ict": 100000,
+  "lab": 100088.87,
+  "kronos": 100104.24
+ },
+ {
+  "time": 1791192274,
+  "equity": 100154.57,
+  "benchmark": 100602.21,
+  "rules": 99125.69,
+  "ict": 100000,
+  "lab": 100291.01,
+  "kronos": 100128.08
+ },
+ {
+  "time": 1791195790,
+  "equity": 100154.57,
+  "benchmark": 100557.91,
+  "rules": 99155.49,
+  "ict": 100000,
+  "lab": 100274.38,
+  "kronos": 100158.84
+ },
+ {
+  "time": 1791199299,
+  "equity": 100154.57,
+  "benchmark": 100820.92,
+  "rules": 99370.88,
+  "ict": 100000,
+  "lab": 100289.42,
+  "kronos": 100407.42
+ },
+ {
+  "time": 1791201144,
+  "equity": 100154.57,
+  "benchmark": 100805.95,
+  "rules": 99399.79,
+  "ict": 100000,
+  "lab": 100247.19,
+  "kronos": 100322.08
+ },
+ {
+  "time": 1791203245,
+  "equity": 100154.57,
+  "benchmark": 100632.23,
+  "rules": 99206.09,
+  "ict": 100000,
+  "lab": 100311.57,
+  "kronos": 100144.99
+ },
+ {
+  "time": 1791206789,
+  "equity": 100154.57,
+  "benchmark": 100807.54,
+  "rules": 99408.76,
+  "ict": 100000,
+  "lab": 100328.77,
+  "kronos": 100312.99
+ },
+ {
+  "time": 1791207892,
+  "equity": 100127.03,
+  "benchmark": 100823.5,
+  "core": 40061.83,
+  "active": 60065.2,
+  "rules": 99372.54,
+  "ict": 100000,
+  "lab": 100410.44,
+  "kronos": 100320.2
+ },
+ {
+  "time": 1791210356,
+  "equity": 100142.16,
+  "benchmark": 100726.88,
+  "core": 40021.92,
+  "active": 60120.24,
+  "rules": 99332.02,
+  "ict": 100000,
+  "lab": 100331.44,
+  "kronos": 100065.34
+ },
+ {
+  "time": 1791213869,
+  "equity": 100271.23,
+  "benchmark": 101131.92,
+  "core": 40183.09,
+  "active": 60088.14,
+  "rules": 99650.85,
+  "ict": 100000,
+  "lab": 100363.97,
+  "kronos": 100209.15
+ },
+ {
+  "time": 1791217380,
+  "equity": 100139.78,
+  "benchmark": 100727.62,
+  "core": 40021.24,
+  "active": 60118.54,
+  "rules": 99343.2,
+  "ict": 100000,
+  "lab": 100280.31,
+  "kronos": 99851.39
+ },
+ {
+  "time": 1791220788,
+  "equity": 100079.96,
+  "benchmark": 100670.96,
+  "core": 39998.23,
+  "active": 60081.73,
+  "rules": 99277.58,
+  "ict": 100000,
+  "lab": 100261.24,
+  "kronos": 100014.36
+ },
+ {
+  "time": 1791224738,
+  "equity": 100110.05,
+  "benchmark": 100725.74,
+  "core": 40020.02,
+  "active": 60090.03,
+  "rules": 99299.54,
+  "ict": 100000,
+  "lab": 100257.97,
+  "kronos": 100038.76
+ },
+ {
+  "time": 1791235950,
+  "equity": 100043.48,
+  "benchmark": 100616.76,
+  "core": 39974.51,
+  "active": 60068.97,
+  "rules": 99274.76,
+  "ict": 100000,
+  "lab": 100118.93,
+  "kronos": 100006.38
+ },
+ {
+  "time": 1791238803,
+  "equity": 100046.75,
+  "benchmark": 100595.66,
+  "core": 39966.1,
+  "active": 60080.64,
+  "rules": 99262.93,
+  "ict": 100000,
+  "lab": 100122.49,
+  "kronos": 99992.5
+ },
+ {
+  "time": 1791242292,
+  "equity": 100041.96,
+  "benchmark": 100597.73,
+  "core": 39966.86,
+  "active": 60075.1,
+  "rules": 99263.71,
+  "ict": 100000,
+  "lab": 100122.99,
+  "kronos": 100000.43
+ },
+ {
+  "time": 1791246643,
+  "equity": 100098.02,
+  "benchmark": 100639.83,
+  "core": 39983.57,
+  "active": 60114.45,
+  "rules": 99295.12,
+  "ict": 100000,
+  "lab": 100209.19,
+  "kronos": 100030.87
+ },
+ {
+  "time": 1791249622,
+  "equity": 100171.23,
+  "benchmark": 100690.36,
+  "core": 40004.21,
+  "active": 60167.02,
+  "rules": 99338.68,
+  "ict": 100000,
+  "lab": 100239.98,
+  "kronos": 99939.52
+ },
+ {
+  "time": 1791253213,
+  "equity": 100120.38,
+  "benchmark": 100627.1,
+  "core": 39979.21,
+  "active": 60141.16,
+  "rules": 99284.94,
+  "ict": 100000,
+  "lab": 100236.43,
+  "kronos": 99961.35
+ },
+ {
+  "time": 1791256833,
+  "equity": 100110.54,
+  "benchmark": 100617.92,
+  "core": 39975.71,
+  "active": 60134.84,
+  "rules": 99259.7,
+  "ict": 100000,
+  "lab": 100241.46,
+  "kronos": 99942.69
+ },
+ {
+  "time": 1791260517,
+  "equity": 100101.85,
+  "benchmark": 100598.6,
+  "core": 39967.94,
+  "active": 60133.9,
+  "rules": 99258.76,
+  "ict": 100000,
+  "lab": 100239.21,
+  "kronos": 99941.2
+ },
+ {
+  "time": 1791264051,
+  "equity": 100105.96,
+  "benchmark": 100649.6,
+  "core": 39988.72,
+  "active": 60117.24,
+  "rules": 99303.2,
+  "ict": 100000,
+  "lab": 100283.68,
+  "kronos": 100058.88
+ },
+ {
+  "time": 1791267970,
+  "equity": 100026.37,
+  "benchmark": 100475.7,
+  "core": 39917.29,
+  "active": 60109.08,
+  "rules": 99212.53,
+  "ict": 100000,
+  "lab": 100147.47,
+  "kronos": 99845.36
+ },
+ {
+  "time": 1791271317,
+  "equity": 99930.39,
+  "benchmark": 100361.35,
+  "core": 39870.38,
+  "active": 60060.01,
+  "rules": 99203.66,
+  "ict": 100000,
+  "lab": 100018.79,
+  "kronos": 99722.41
+ },
+ {
+  "time": 1791274970,
+  "equity": 100096.76,
+  "benchmark": 100597.52,
+  "core": 39965.63,
+  "active": 60131.13,
+  "rules": 99247.85,
+  "ict": 100000,
+  "lab": 100236.95,
+  "kronos": 99888.82
+ },
+ {
+  "time": 1791278539,
+  "equity": 99930.81,
+  "benchmark": 100285.77,
+  "core": 39840.26,
+  "active": 60090.55,
+  "rules": 99007.97,
+  "ict": 100000,
+  "lab": 100020.87,
+  "kronos": 99604.11
+ },
+ {
+  "time": 1791282096,
+  "equity": 99855.7,
+  "benchmark": 100177.98,
+  "core": 39797.71,
+  "active": 60057.99,
+  "rules": 98941.36,
+  "ict": 100000,
+  "lab": 99996.52,
+  "kronos": 99523.92
+ },
+ {
+  "time": 1791285638,
+  "equity": 99776.57,
+  "benchmark": 100044.34,
+  "core": 39745.19,
+  "active": 60031.39,
+  "rules": 98823.75,
+  "ict": 100000,
+  "lab": 99962.03,
+  "kronos": 99505.71
+ },
+ {
+  "time": 1791289213,
+  "equity": 99784.27,
+  "benchmark": 100050.06,
+  "core": 39744.96,
+  "active": 60039.31,
+  "rules": 98982.02,
+  "ict": 100000,
+  "lab": 99897.99,
+  "kronos": 99404.93
+ },
+ {
+  "time": 1791289556,
+  "equity": 99784.28,
+  "benchmark": 100085.54,
+  "core": 39759.43,
+  "active": 60024.85,
+  "rules": 98987.69,
+  "ict": 100000,
+  "lab": 99893.81,
+  "kronos": 99507.03
+ },
+ {
+  "time": 1791292956,
+  "equity": 99749.96,
+  "benchmark": 100047.55,
+  "core": 39747.41,
+  "active": 60002.55,
+  "rules": 98884.92,
+  "ict": 100000,
+  "lab": 99922.71,
+  "kronos": 99293.23
+ },
+ {
+  "time": 1791296121,
+  "equity": 99795.24,
+  "benchmark": 100200.94,
+  "core": 39807.43,
+  "active": 59987.8,
+  "rules": 99020.39,
+  "ict": 100000,
+  "lab": 99956.97,
+  "kronos": 99837.56,
+  "lit": 100000
+ },
+ {
+  "time": 1791296574,
+  "equity": 99845.26,
+  "benchmark": 100317.5,
+  "core": 39853.49,
+  "active": 59991.77,
+  "rules": 99105.42,
+  "ict": 100000,
+  "lab": 100003.77,
+  "kronos": 99866.81,
+  "lit": 100000
+ },
+ {
+  "time": 1791297938,
+  "equity": 99844.44,
+  "benchmark": 100274.47,
+  "core": 39837.2,
+  "active": 60007.24,
+  "rules": 99041.54,
+  "ict": 100000,
+  "lab": 100091.81,
+  "kronos": 99865.34,
+  "lit": 100000,
+  "kronos_idx": 99994.09
+ },
+ {
+  "time": 1791300093,
+  "equity": 99885.05,
+  "benchmark": 100309.76,
+  "core": 39851.05,
+  "active": 60034.0,
+  "rules": 99123.23,
+  "ict": 100000,
+  "lab": 100053.66,
+  "kronos": 99807.47,
+  "lit": 100000,
+  "kronos_idx": 98984.31
+ },
+ {
+  "time": 1791303809,
+  "equity": 100062.2,
+  "benchmark": 100708.14,
+  "core": 40012.34,
+  "active": 60049.86,
+  "rules": 99166.7,
+  "ict": 100000,
+  "lab": 100557.41,
+  "kronos": 100116.78,
+  "lit": 100000,
+  "kronos_idx": 99104.85
+ },
+ {
+  "time": 1791307155,
+  "equity": 100175.12,
+  "benchmark": 100973.43,
+  "core": 40117.49,
+  "active": 60057.62,
+  "rules": 99314.94,
+  "ict": 100000,
+  "lab": 100713.76,
+  "kronos": 100116.78,
+  "lit": 100000,
+  "kronos_idx": 99647.36
+ },
+ {
+  "time": 1791310984,
+  "equity": 100168.61,
+  "benchmark": 100962.86,
+  "core": 40113.05,
+  "active": 60055.56,
+  "rules": 99302.25,
+  "ict": 100000,
+  "lab": 100730.04,
+  "kronos": 100116.78,
+  "lit": 100000,
+  "kronos_idx": 100191.15
+ },
+ {
+  "time": 1791314378,
+  "equity": 100317.53,
+  "benchmark": 101263.26,
+  "core": 40233.32,
+  "active": 60084.22,
+  "rules": 99451.87,
+  "ict": 100000,
+  "lab": 100942.72,
+  "kronos": 100116.78,
+  "lit": 100000,
+  "kronos_idx": 100550.44
+ },
+ {
+  "time": 1791315488,
+  "equity": 100292.21,
+  "benchmark": 101225.67,
+  "core": 40218.27,
+  "active": 60073.94,
+  "lab": 100922.81,
+  "kronos": 100116.78,
+  "lit": 100000,
+  "kronos_idx": 100367.42,
+  "quant": 99966.48,
+  "active_net": 60073.94,
+  "rules": 99395.55,
+  "ict": 100000,
+  "open": [
+   "equity",
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791318069,
+  "equity": 100294.22,
+  "benchmark": 101223.53,
+  "core": 40218.04,
+  "active": 60076.18,
+  "lab": 100973.93,
+  "kronos": 100116.78,
+  "lit": 100000,
+  "kronos_idx": 100681.42,
+  "quant": 99987.76,
+  "active_net": 60076.18,
+  "open": [
+   "equity",
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791321570,
+  "equity": 100276.51,
+  "benchmark": 101200.88,
+  "core": 40209.01,
+  "active": 60067.5,
+  "lab": 100971.81,
+  "kronos": 100116.78,
+  "lit": 100000,
+  "kronos_idx": 100609.2,
+  "quant": 99980.36,
+  "active_net": 60067.5,
+  "open": [
+   "equity",
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791325197,
+  "equity": 100275.74,
+  "benchmark": 101205.5,
+  "core": 40210.43,
+  "active": 60065.31,
+  "lab": 100943.61,
+  "kronos": 100116.78,
+  "lit": 100000,
+  "kronos_idx": 100473.64,
+  "quant": 99964.0,
+  "active_net": 60065.31,
+  "open": [
+   "equity",
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791328760,
+  "equity": 100284.89,
+  "benchmark": 101232.11,
+  "core": 40221.36,
+  "active": 60063.53,
+  "lab": 100982.67,
+  "kronos": 100116.78,
+  "lit": 100000,
+  "kronos_idx": 100638.76,
+  "quant": 99977.56,
+  "active_net": 60063.53,
+  "open": [
+   "equity",
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791333144,
+  "equity": 100349.96,
+  "benchmark": 101344.4,
+  "core": 40266.84,
+  "active": 60083.12,
+  "lab": 101114.14,
+  "kronos": 100116.78,
+  "lit": 100000,
+  "kronos_idx": 100591.47,
+  "quant": 100001.73,
+  "active_net": 60083.12,
+  "open": [
+   "equity",
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791336075,
+  "equity": 100408.64,
+  "benchmark": 101465.54,
+  "core": 40314.95,
+  "active": 60093.68,
+  "lab": 101220.15,
+  "kronos": 100116.78,
+  "lit": 100000,
+  "kronos_idx": 100745.41,
+  "quant": 100014.38,
+  "active_net": 60093.68,
+  "open": [
+   "equity",
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791339624,
+  "equity": 100280.63,
+  "benchmark": 101299.84,
+  "core": 40248.48,
+  "active": 60032.15,
+  "lab": 101049.51,
+  "kronos": 100116.78,
+  "lit": 100000,
+  "kronos_idx": 101153.31,
+  "quant": 99988.0,
+  "active_net": 60032.15,
+  "open": [
+   "equity",
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791343297,
+  "equity": 100269.77,
+  "benchmark": 101307.19,
+  "core": 40251.36,
+  "active": 60018.41,
+  "lab": 101081.89,
+  "kronos": 100104.26,
+  "lit": 100000,
+  "kronos_idx": 101220.31,
+  "quant": 99969.59,
+  "active_net": 60018.41,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791346923,
+  "equity": 100316.44,
+  "benchmark": 101370.95,
+  "core": 40276.85,
+  "active": 60039.59,
+  "lab": 101133.39,
+  "kronos": 100089.26,
+  "lit": 100000,
+  "kronos_idx": 101146.34,
+  "quant": 99975.48,
+  "active_net": 60039.59,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791350502,
+  "equity": 100288.87,
+  "benchmark": 101309.02,
+  "core": 40251.62,
+  "active": 60037.25,
+  "lab": 101088.14,
+  "kronos": 100136.3,
+  "lit": 100000,
+  "kronos_idx": 101159.92,
+  "quant": 99960.19,
+  "active_net": 60037.25,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791354324,
+  "equity": 100308.25,
+  "benchmark": 101356.93,
+  "core": 40271.15,
+  "active": 60037.1,
+  "lab": 101100.67,
+  "kronos": 100165.08,
+  "lit": 100000,
+  "kronos_idx": 101261.08,
+  "quant": 99989.76,
+  "active_net": 60037.1,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791357786,
+  "equity": 100184.69,
+  "benchmark": 101219.21,
+  "core": 40214.94,
+  "active": 59969.75,
+  "lab": 100911.53,
+  "kronos": 100222.72,
+  "lit": 100000,
+  "kronos_idx": 101291.27,
+  "quant": 99938.15,
+  "active_net": 59969.75,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791361410,
+  "equity": 100204.2,
+  "benchmark": 101270.92,
+  "core": 40234.46,
+  "active": 59969.75,
+  "lab": 100940.97,
+  "kronos": 100225.72,
+  "lit": 100000,
+  "kronos_idx": 101454.43,
+  "quant": 99920.91,
+  "active_net": 59969.75,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791364949,
+  "equity": 100300.16,
+  "benchmark": 101515.69,
+  "core": 40330.42,
+  "active": 59969.75,
+  "lab": 101006.52,
+  "kronos": 100234.65,
+  "lit": 100000,
+  "kronos_idx": 101636.69,
+  "quant": 99900.38,
+  "active_net": 59969.75,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791368536,
+  "equity": 100250.16,
+  "benchmark": 101384.51,
+  "core": 40280.41,
+  "active": 59969.75,
+  "lab": 101171.02,
+  "kronos": 100180.6,
+  "lit": 100000,
+  "kronos_idx": 102075.21,
+  "quant": 99953.62,
+  "active_net": 59969.75,
+  "open": [
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791372050,
+  "equity": 100158.72,
+  "benchmark": 101147.68,
+  "core": 40188.97,
+  "active": 59969.75,
+  "lab": 101067.32,
+  "kronos": 100180.6,
+  "lit": 100000,
+  "kronos_idx": 102313.78,
+  "quant": 99980.99,
+  "active_net": 59969.75,
+  "open": [
+   "lab",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791376103,
+  "equity": 100169.78,
+  "benchmark": 101172.19,
+  "core": 40200.03,
+  "active": 59969.75,
+  "lab": 101147.34,
+  "kronos": 100180.6,
+  "lit": 100000,
+  "kronos_idx": 102313.78,
+  "quant": 99997.28,
+  "active_net": 59969.75,
+  "open": [
+   "lab",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791379444,
+  "equity": 100022.81,
+  "benchmark": 100797.13,
+  "core": 40053.07,
+  "active": 59969.75,
+  "lab": 101192.53,
+  "kronos": 100180.6,
+  "lit": 100000,
+  "kronos_idx": 102313.78,
+  "quant": 100019.79,
+  "active_net": 59969.75,
+  "open": [
+   "lab",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791382974,
+  "equity": 99950.81,
+  "benchmark": 100612.24,
+  "core": 39981.06,
+  "active": 59969.75,
+  "lab": 101152.11,
+  "kronos": 100180.6,
+  "lit": 100000,
+  "kronos_idx": 102313.78,
+  "quant": 99992.67,
+  "active_net": 59969.75,
+  "open": [
+   "lab",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791387140,
+  "equity": 100008.28,
+  "benchmark": 100760.88,
+  "core": 40038.54,
+  "active": 59969.75,
+  "lab": 101020.71,
+  "kronos": 100180.6,
+  "lit": 100000,
+  "kronos_idx": 102313.78,
+  "quant": 99978.83,
+  "active_net": 59969.75,
+  "open": [
+   "lab",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791390208,
+  "equity": 99853.17,
+  "benchmark": 100368.87,
+  "core": 39883.42,
+  "active": 59969.75,
+  "lab": 100807.37,
+  "kronos": 100180.6,
+  "lit": 100000,
+  "kronos_idx": 102313.78,
+  "quant": 99946.26,
+  "active_net": 59969.75,
+  "open": [
+   "lab",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791393872,
+  "equity": 99814.4,
+  "benchmark": 100284.18,
+  "core": 39849.66,
+  "active": 59964.75,
+  "lab": 100754.49,
+  "kronos": 100168.08,
+  "lit": 100000,
+  "kronos_idx": 102313.78,
+  "quant": 99935.66,
+  "active_net": 59964.75,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791397528,
+  "equity": 99698.45,
+  "benchmark": 100085.46,
+  "core": 39770.26,
+  "active": 59928.18,
+  "lab": 100634.35,
+  "kronos": 100076.51,
+  "lit": 100000,
+  "kronos_idx": 102313.78,
+  "quant": 99897.07,
+  "active_net": 59928.18,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791400898,
+  "equity": 99824.25,
+  "benchmark": 100200.24,
+  "core": 39817.28,
+  "active": 60006.97,
+  "lab": 100756.77,
+  "kronos": 100273.81,
+  "lit": 100000,
+  "kronos_idx": 102313.78,
+  "quant": 99933.26,
+  "active_net": 60006.97,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791404492,
+  "equity": 99857.8,
+  "benchmark": 100260.44,
+  "core": 39841.47,
+  "active": 60016.33,
+  "lab": 100767.83,
+  "kronos": 100297.26,
+  "lit": 100000,
+  "kronos_idx": 102309.55,
+  "quant": 99945.93,
+  "active_net": 60016.33,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791408077,
+  "equity": 99876.37,
+  "benchmark": 100305.24,
+  "core": 39859.18,
+  "active": 60017.19,
+  "lab": 100799.8,
+  "kronos": 100299.42,
+  "lit": 100000,
+  "kronos_idx": 102239.54,
+  "quant": 99945.55,
+  "active_net": 60017.19,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791411519,
+  "equity": 99950.7,
+  "benchmark": 100488.86,
+  "core": 39931.45,
+  "active": 60019.25,
+  "lab": 100796.24,
+  "kronos": 100304.57,
+  "lit": 100000,
+  "kronos_idx": 102044.69,
+  "quant": 99952.05,
+  "active_net": 60019.25,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791415029,
+  "equity": 99916.12,
+  "benchmark": 100422.13,
+  "core": 39904.57,
+  "active": 60011.55,
+  "lab": 100758.23,
+  "kronos": 100285.28,
+  "lit": 100000,
+  "kronos_idx": 101942.6,
+  "quant": 99931.58,
+  "active_net": 60011.55,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791419406,
+  "equity": 99992.51,
+  "benchmark": 100540.66,
+  "core": 39952.42,
+  "active": 60040.1,
+  "lab": 100946.15,
+  "kronos": 100356.79,
+  "lit": 100000,
+  "kronos_idx": 102180.86,
+  "quant": 99949.97,
+  "active_net": 60040.1,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791422469,
+  "equity": 100117.5,
+  "benchmark": 100767.6,
+  "core": 40043.88,
+  "active": 60073.62,
+  "lab": 101200.55,
+  "kronos": 100434.3,
+  "lit": 100000,
+  "kronos_idx": 102345.5,
+  "quant": 100009.06,
+  "active_net": 60073.62,
+  "open": [
+   "equity",
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791426012,
+  "equity": 100240.97,
+  "benchmark": 101001.41,
+  "core": 40137.2,
+  "active": 60103.76,
+  "lab": 101420.13,
+  "kronos": 100421.74,
+  "lit": 100000,
+  "kronos_idx": 102016.46,
+  "quant": 100033.87,
+  "active_net": 60103.76,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791429722,
+  "equity": 100317.37,
+  "benchmark": 101025.91,
+  "core": 40147.85,
+  "active": 60169.52,
+  "lab": 101512.94,
+  "kronos": 100431.5,
+  "lit": 100000,
+  "kronos_idx": 102231.95,
+  "quant": 100042.48,
+  "active_net": 60169.52,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791433327,
+  "equity": 100291.65,
+  "benchmark": 100980.3,
+  "core": 40129.83,
+  "active": 60161.82,
+  "lab": 101403.39,
+  "kronos": 100369.74,
+  "lit": 100000,
+  "kronos_idx": 102549.91,
+  "quant": 100044.42,
+  "active_net": 60161.82,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791436905,
+  "equity": 100290.85,
+  "benchmark": 100949.9,
+  "core": 40118.02,
+  "active": 60172.83,
+  "lab": 101397.18,
+  "kronos": 100342.46,
+  "lit": 100000,
+  "kronos_idx": 102196.0,
+  "quant": 100059.52,
+  "active_net": 60172.83,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791440895,
+  "equity": 100265.77,
+  "benchmark": 100797.87,
+  "core": 40058.29,
+  "active": 60207.48,
+  "lab": 101376.51,
+  "kronos": 100334.01,
+  "lit": 100000,
+  "kronos_idx": 102916.19,
+  "quant": 100059.26,
+  "active_net": 60207.48,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791444179,
+  "equity": 100506.46,
+  "benchmark": 101098.83,
+  "core": 40180.03,
+  "active": 60326.44,
+  "lab": 101547.94,
+  "kronos": 100367.4,
+  "lit": 100000,
+  "kronos_idx": 102302.94,
+  "quant": 100119.62,
+  "active_net": 60326.44,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791447808,
+  "equity": 100498.7,
+  "benchmark": 101060.68,
+  "core": 40165.45,
+  "active": 60333.25,
+  "lab": 101616.38,
+  "kronos": 100410.35,
+  "lit": 100000,
+  "kronos_idx": 102917.72,
+  "quant": 100137.89,
+  "active_net": 60333.25,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791451347,
+  "equity": 100508.47,
+  "benchmark": 101052.79,
+  "core": 40164.73,
+  "active": 60343.75,
+  "lab": 101786.76,
+  "kronos": 100407.01,
+  "lit": 100000,
+  "kronos_idx": 102453.01,
+  "quant": 100177.29,
+  "active_net": 60343.75,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791454992,
+  "equity": 100517.15,
+  "benchmark": 101045.47,
+  "core": 40160.75,
+  "active": 60356.4,
+  "lab": 101722.66,
+  "kronos": 100224.19,
+  "lit": 100000,
+  "kronos_idx": 101957.21,
+  "quant": 100173.69,
+  "active_net": 60356.4,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791458522,
+  "equity": 100681.03,
+  "benchmark": 101130.8,
+  "core": 40197.47,
+  "active": 60483.56,
+  "lab": 101873.24,
+  "kronos": 100035.67,
+  "lit": 100000,
+  "kronos_idx": 101133.41,
+  "quant": 100228.47,
+  "active_net": 60483.56,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791462496,
+  "equity": 100520.27,
+  "benchmark": 100967.32,
+  "core": 40132.0,
+  "active": 60388.27,
+  "lab": 101661.89,
+  "kronos": 100106.33,
+  "lit": 100000,
+  "kronos_idx": 101937.71,
+  "quant": 100223.63,
+  "active_net": 60388.27,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791465910,
+  "equity": 100392.21,
+  "benchmark": 100766.6,
+  "core": 40052.06,
+  "active": 60340.16,
+  "lab": 101459.6,
+  "kronos": 100011.38,
+  "lit": 100000,
+  "kronos_idx": 102353.27,
+  "quant": 100192.58,
+  "active_net": 60340.16,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791469456,
+  "equity": 100331.03,
+  "benchmark": 100694.24,
+  "core": 40022.13,
+  "active": 60308.9,
+  "lab": 101343.11,
+  "kronos": 100411.11,
+  "lit": 100000,
+  "kronos_idx": 102324.94,
+  "quant": 100219.04,
+  "active_net": 60308.9,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791472969,
+  "equity": 100356.21,
+  "benchmark": 100601.06,
+  "core": 39986.99,
+  "active": 60369.21,
+  "lab": 101385.38,
+  "kronos": 100665.11,
+  "lit": 100000,
+  "kronos_idx": 101334.36,
+  "quant": 100261.84,
+  "active_net": 60369.21,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791476642,
+  "equity": 100313.93,
+  "benchmark": 100455.04,
+  "core": 39926.91,
+  "active": 60387.02,
+  "lab": 101326.5,
+  "kronos": 100585.73,
+  "lit": 100000,
+  "kronos_idx": 101168.66,
+  "quant": 100164.94,
+  "active_net": 60387.02,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791480034,
+  "equity": 99938.29,
+  "benchmark": 100036.13,
+  "core": 39757.08,
+  "active": 60181.21,
+  "lab": 100871.13,
+  "kronos": 100449.93,
+  "lit": 100000,
+  "kronos_idx": 100664.53,
+  "quant": 100048.41,
+  "active_net": 60181.21,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791483866,
+  "equity": 100185.75,
+  "benchmark": 100390.22,
+  "core": 39899.65,
+  "active": 60286.1,
+  "lab": 101132.89,
+  "kronos": 100431.94,
+  "lit": 100000,
+  "kronos_idx": 101066.17,
+  "quant": 100132.77,
+  "active_net": 60286.1,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791487283,
+  "equity": 100119.65,
+  "benchmark": 100286.13,
+  "core": 39857.38,
+  "active": 60262.26,
+  "lab": 100984.78,
+  "kronos": 100402.22,
+  "lit": 100000,
+  "kronos_idx": 101170.05,
+  "quant": 100089.57,
+  "active_net": 60262.26,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791490982,
+  "equity": 99912.24,
+  "benchmark": 100024.02,
+  "core": 39751.71,
+  "active": 60160.53,
+  "lab": 100766.08,
+  "kronos": 100369.86,
+  "lit": 100000,
+  "kronos_idx": 101731.12,
+  "quant": 100038.89,
+  "active_net": 60160.53,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791494480,
+  "equity": 99998.41,
+  "benchmark": 100097.72,
+  "core": 39782.24,
+  "active": 60216.16,
+  "lab": 100839.46,
+  "kronos": 100347.89,
+  "lit": 100000,
+  "kronos_idx": 101772.62,
+  "quant": 100069.51,
+  "active_net": 60216.16,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791498077,
+  "equity": 100004.17,
+  "benchmark": 100130.81,
+  "core": 39795.1,
+  "active": 60209.08,
+  "lab": 100838.1,
+  "kronos": 100384.88,
+  "lit": 100000,
+  "kronos_idx": 101762.29,
+  "quant": 100068.57,
+  "active_net": 60209.08,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791501607,
+  "equity": 100012.57,
+  "benchmark": 100151.85,
+  "core": 39803.6,
+  "active": 60208.97,
+  "lab": 100874.01,
+  "kronos": 100344.77,
+  "lit": 100000,
+  "kronos_idx": 101918.27,
+  "quant": 100071.56,
+  "active_net": 60208.97,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791506012,
+  "equity": 100016.47,
+  "benchmark": 100164.93,
+  "core": 39809.11,
+  "active": 60207.36,
+  "lab": 100853.11,
+  "kronos": 100354.37,
+  "lit": 100000,
+  "kronos_idx": 101918.03,
+  "quant": 100078.28,
+  "active_net": 60207.36,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791508926,
+  "equity": 100069.65,
+  "benchmark": 100281.93,
+  "core": 39855.51,
+  "active": 60214.14,
+  "lab": 100961.7,
+  "kronos": 100379.56,
+  "lit": 100000,
+  "kronos_idx": 102138.17,
+  "quant": 100087.48,
+  "active_net": 60214.14,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791512409,
+  "equity": 100174.0,
+  "benchmark": 100435.78,
+  "core": 39916.6,
+  "active": 60257.4,
+  "lab": 101269.34,
+  "kronos": 100429.3,
+  "lit": 100000,
+  "kronos_idx": 102138.17,
+  "quant": 100082.76,
+  "active_net": 60257.4,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791516095,
+  "equity": 100126.06,
+  "benchmark": 100382.99,
+  "core": 39895.13,
+  "active": 60230.93,
+  "lab": 101207.28,
+  "kronos": 100445.22,
+  "lit": 100000,
+  "kronos_idx": 102138.17,
+  "quant": 100077.32,
+  "active_net": 60230.93,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791519750,
+  "equity": 100119.41,
+  "benchmark": 100349.58,
+  "core": 39881.18,
+  "active": 60238.23,
+  "lab": 101229.45,
+  "kronos": 100409.25,
+  "lit": 100000,
+  "kronos_idx": 102138.17,
+  "quant": 100058.85,
+  "active_net": 60238.23,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791523282,
+  "equity": 100120.43,
+  "benchmark": 100359.0,
+  "core": 39884.94,
+  "active": 60235.49,
+  "lab": 101216.14,
+  "kronos": 100387.55,
+  "lit": 100000,
+  "kronos_idx": 102138.17,
+  "quant": 100058.66,
+  "active_net": 60235.49,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791527231,
+  "equity": 100172.92,
+  "benchmark": 100487.68,
+  "core": 39936.55,
+  "active": 60236.37,
+  "lab": 101315.98,
+  "kronos": 100508.73,
+  "lit": 100000,
+  "kronos_idx": 102138.17,
+  "quant": 100070.9,
+  "active_net": 60236.37,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791530566,
+  "equity": 100199.87,
+  "benchmark": 100534.15,
+  "core": 39956.46,
+  "active": 60243.41,
+  "lab": 101310.12,
+  "kronos": 100407.99,
+  "lit": 100000,
+  "kronos_idx": 102138.17,
+  "quant": 100107.18,
+  "active_net": 60243.41,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791534200,
+  "equity": 100154.7,
+  "benchmark": 100423.37,
+  "core": 39910.97,
+  "active": 60243.72,
+  "lab": 101293.55,
+  "kronos": 100378.07,
+  "lit": 100000,
+  "kronos_idx": 102138.17,
+  "quant": 100060.05,
+  "active_net": 60243.72,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791537783,
+  "equity": 100084.49,
+  "benchmark": 100293.72,
+  "core": 39860.53,
+  "active": 60223.96,
+  "lab": 101227.09,
+  "kronos": 100297.05,
+  "lit": 100000,
+  "kronos_idx": 102138.17,
+  "quant": 100086.32,
+  "active_net": 60223.96,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791541399,
+  "equity": 100069.2,
+  "benchmark": 100281.84,
+  "core": 39856.71,
+  "active": 60212.49,
+  "lab": 101200.18,
+  "kronos": 100259.82,
+  "lit": 100000,
+  "kronos_idx": 102138.17,
+  "quant": 100116.62,
+  "active_net": 60212.49,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791544861,
+  "equity": 100169.9,
+  "benchmark": 100527.94,
+  "core": 39951.32,
+  "active": 60218.58,
+  "lab": 101347.77,
+  "kronos": 100509.79,
+  "lit": 100000,
+  "kronos_idx": 102138.17,
+  "quant": 100094.61,
+  "active_net": 60218.58,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791548721,
+  "equity": 100182.36,
+  "benchmark": 100542.04,
+  "core": 39959.26,
+  "active": 60223.09,
+  "lab": 101431.12,
+  "kronos": 100605.32,
+  "lit": 100000,
+  "kronos_idx": 102138.17,
+  "quant": 100128.19,
+  "active_net": 60223.09,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791552275,
+  "equity": 100342.9,
+  "benchmark": 100960.7,
+  "core": 40122.1,
+  "active": 60220.81,
+  "lab": 101646.97,
+  "kronos": 100919.99,
+  "lit": 100000,
+  "kronos_idx": 102138.17,
+  "quant": 100115.57,
+  "active_net": 60220.81,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791555836,
+  "equity": 100457.34,
+  "benchmark": 101191.16,
+  "core": 40215.6,
+  "active": 60241.74,
+  "lab": 101799.07,
+  "kronos": 101091.09,
+  "lit": 100000,
+  "kronos_idx": 102133.94,
+  "quant": 100143.46,
+  "active_net": 60241.74,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791559271,
+  "equity": 100543.56,
+  "benchmark": 101438.96,
+  "core": 40315.09,
+  "active": 60228.48,
+  "lab": 101789.98,
+  "kronos": 101156.6,
+  "lit": 100000,
+  "kronos_idx": 102294.55,
+  "quant": 100187.47,
+  "active_net": 60228.48,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791562894,
+  "equity": 99899.85,
+  "benchmark": 100630.04,
+  "core": 39993.11,
+  "active": 59906.74,
+  "lab": 100766.51,
+  "kronos": 100967.64,
+  "lit": 100000,
+  "kronos_idx": 102566.82,
+  "quant": 100326.88,
+  "active_net": 59906.74,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791566367,
+  "equity": 99746.55,
+  "benchmark": 100247.71,
+  "core": 39839.81,
+  "active": 59906.74,
+  "lab": 100500.69,
+  "kronos": 100023.25,
+  "lit": 100000,
+  "kronos_idx": 102555.29,
+  "quant": 100317.12,
+  "active_net": 59906.74,
+  "open": [
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791570212,
+  "equity": 99891.14,
+  "benchmark": 100606.37,
+  "core": 39984.4,
+  "active": 59906.74,
+  "lab": 100812.79,
+  "kronos": 100023.25,
+  "lit": 100000,
+  "kronos_idx": 102774.13,
+  "quant": 100352.56,
+  "active_net": 59906.74,
+  "open": [
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791573569,
+  "equity": 99809.59,
+  "benchmark": 100404.74,
+  "core": 39902.85,
+  "active": 59906.74,
+  "lab": 100764.44,
+  "kronos": 100023.25,
+  "lit": 100000,
+  "kronos_idx": 102811.73,
+  "quant": 100287.53,
+  "active_net": 59906.74,
+  "open": [
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791577192,
+  "equity": 99823.89,
+  "benchmark": 100437.81,
+  "core": 39917.15,
+  "active": 59906.74,
+  "lab": 100720.95,
+  "kronos": 100023.25,
+  "lit": 100000,
+  "kronos_idx": 102809.92,
+  "quant": 100317.69,
+  "active_net": 59906.74,
+  "open": [
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791580827,
+  "equity": 99864.44,
+  "benchmark": 100539.73,
+  "core": 39957.7,
+  "active": 59906.74,
+  "lab": 100793.78,
+  "kronos": 100023.25,
+  "lit": 100000,
+  "kronos_idx": 102912.29,
+  "quant": 100326.37,
+  "active_net": 59906.74,
+  "open": [
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791584441,
+  "equity": 99863.99,
+  "benchmark": 100538.66,
+  "core": 39957.25,
+  "active": 59906.74,
+  "lab": 100793.78,
+  "kronos": 100023.25,
+  "lit": 100000,
+  "kronos_idx": 102912.29,
+  "quant": 100325.31,
+  "active_net": 59906.74,
+  "open": [
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791587945,
+  "equity": 99863.99,
+  "benchmark": 100538.66,
+  "core": 39957.25,
+  "active": 59906.74,
+  "lab": 100793.78,
+  "kronos": 100023.25,
+  "lit": 100000,
+  "kronos_idx": 102912.29,
+  "quant": 100325.31,
+  "active_net": 59906.74,
+  "open": [
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791765152,
+  "equity": 99680.32,
+  "benchmark": 100079.36,
+  "core": 39773.58,
+  "active": 59906.74,
+  "lab": 100448.4,
+  "kronos": 99998.24,
+  "lit": 100000,
+  "kronos_idx": 103512.08,
+  "quant": 100265.54,
+  "active_net": 59906.74,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791768213,
+  "equity": 99639.7,
+  "benchmark": 99981.02,
+  "core": 39732.96,
+  "active": 59906.74,
+  "lab": 100559.35,
+  "kronos": 100226.59,
+  "lit": 100000,
+  "kronos_idx": 103512.08,
+  "quant": 100194.84,
+  "active_net": 59906.74,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791771715,
+  "equity": 99671.09,
+  "benchmark": 100059.14,
+  "core": 39764.35,
+  "active": 59906.74,
+  "lab": 100562.26,
+  "kronos": 100312.02,
+  "lit": 100000,
+  "kronos_idx": 103512.08,
+  "quant": 100210.47,
+  "active_net": 59906.74,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791775387,
+  "equity": 99627.24,
+  "benchmark": 99950.47,
+  "core": 39720.51,
+  "active": 59906.74,
+  "lab": 100531.71,
+  "kronos": 100244.23,
+  "lit": 100000,
+  "kronos_idx": 103489.49,
+  "quant": 100187.2,
+  "active_net": 59906.74,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791778996,
+  "equity": 99669.69,
+  "benchmark": 100055.79,
+  "core": 39762.95,
+  "active": 59906.74,
+  "lab": 100573.37,
+  "kronos": 100316.37,
+  "lit": 100000,
+  "kronos_idx": 103444.19,
+  "quant": 100211.53,
+  "active_net": 59906.74,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791782550,
+  "equity": 99720.48,
+  "benchmark": 100182.9,
+  "core": 39813.75,
+  "active": 59906.74,
+  "lab": 100634.46,
+  "kronos": 100402.78,
+  "lit": 100000,
+  "kronos_idx": 103353.49,
+  "quant": 100229.44,
+  "active_net": 59906.74,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791786650,
+  "equity": 99703.55,
+  "benchmark": 100136.13,
+  "core": 39796.81,
+  "active": 59906.74,
+  "lab": 100618.78,
+  "kronos": 100455.08,
+  "lit": 100000,
+  "kronos_idx": 103833.05,
+  "quant": 100259.13,
+  "active_net": 59906.74,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791789996,
+  "equity": 99763.35,
+  "benchmark": 100286.52,
+  "core": 39856.61,
+  "active": 59906.74,
+  "lab": 100654.47,
+  "kronos": 100503.43,
+  "lit": 100000,
+  "kronos_idx": 103856.1,
+  "quant": 100284.19,
+  "active_net": 59906.74,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791793539,
+  "equity": 99776.15,
+  "benchmark": 100314.53,
+  "core": 39869.41,
+  "active": 59906.74,
+  "lab": 100542.46,
+  "kronos": 100457.55,
+  "lit": 100000,
+  "kronos_idx": 103815.37,
+  "quant": 100325.36,
+  "active_net": 59906.74,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791797094,
+  "equity": 99993.32,
+  "benchmark": 100866.98,
+  "core": 40086.59,
+  "active": 59906.74,
+  "lab": 100568.58,
+  "kronos": 100536.4,
+  "lit": 100000,
+  "kronos_idx": 104333.89,
+  "quant": 100352.51,
+  "active_net": 59906.74,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791800645,
+  "equity": 99939.04,
+  "benchmark": 100725.84,
+  "core": 40032.3,
+  "active": 59906.74,
+  "lab": 100523.2,
+  "kronos": 100495.43,
+  "lit": 100000,
+  "kronos_idx": 104654.38,
+  "quant": 100392.91,
+  "active_net": 59906.74,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791804187,
+  "equity": 99876.4,
+  "benchmark": 100558.37,
+  "core": 39969.66,
+  "active": 59906.74,
+  "lab": 100553.18,
+  "kronos": 100575.63,
+  "lit": 100000,
+  "kronos_idx": 104859.11,
+  "quant": 100434.59,
+  "active_net": 59906.74,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791808615,
+  "equity": 99868.08,
+  "benchmark": 100545.53,
+  "core": 39966.34,
+  "active": 59901.74,
+  "lab": 100485.52,
+  "kronos": 100431.99,
+  "lit": 100000,
+  "kronos_idx": 104617.28,
+  "quant": 100461.49,
+  "active_net": 59901.74,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791812184,
+  "equity": 99967.15,
+  "benchmark": 100712.86,
+  "core": 40032.55,
+  "active": 59934.61,
+  "lab": 100524.11,
+  "kronos": 100171.04,
+  "lit": 100000,
+  "kronos_idx": 104692.87,
+  "quant": 100460.57,
+  "active_net": 59934.61,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791815202,
+  "equity": 99998.85,
+  "benchmark": 100710.87,
+  "core": 40032.76,
+  "active": 59966.1,
+  "lab": 100603.16,
+  "kronos": 100322.13,
+  "lit": 100000,
+  "kronos_idx": 105309.51,
+  "quant": 100477.1,
+  "active_net": 59966.1,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791818613,
+  "equity": 100210.25,
+  "benchmark": 100975.83,
+  "core": 40137.09,
+  "active": 60073.17,
+  "lab": 100711.76,
+  "kronos": 100583.75,
+  "lit": 100000,
+  "kronos_idx": 105169.4,
+  "quant": 100476.95,
+  "active_net": 60073.17,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791822146,
+  "equity": 100215.65,
+  "benchmark": 101091.37,
+  "core": 40181.93,
+  "active": 60033.72,
+  "lab": 100718.63,
+  "kronos": 100671.32,
+  "lit": 100000,
+  "kronos_idx": 104686.48,
+  "quant": 100462.23,
+  "active_net": 60033.72,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791825693,
+  "equity": 100238.37,
+  "benchmark": 101132.44,
+  "core": 40197.83,
+  "active": 60040.54,
+  "lab": 100721.44,
+  "kronos": 100712.09,
+  "lit": 100000,
+  "kronos_idx": 105517.59,
+  "quant": 100466.76,
+  "active_net": 60040.54,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791829469,
+  "equity": 100183.92,
+  "benchmark": 101160.82,
+  "core": 40210.13,
+  "active": 59973.78,
+  "lab": 100704.6,
+  "kronos": 100759.84,
+  "lit": 100000,
+  "kronos_idx": 105520.62,
+  "quant": 100476.27,
+  "active_net": 59973.78,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791832818,
+  "equity": 100265.41,
+  "benchmark": 101143.12,
+  "core": 40201.59,
+  "active": 60063.82,
+  "lab": 100837.29,
+  "kronos": 100911.04,
+  "lit": 100000,
+  "kronos_idx": 105561.51,
+  "quant": 100432.72,
+  "active_net": 60063.82,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791836538,
+  "equity": 100253.43,
+  "benchmark": 101097.87,
+  "core": 40182.65,
+  "active": 60070.78,
+  "lab": 100847.81,
+  "kronos": 100989.5,
+  "lit": 100000,
+  "kronos_idx": 105566.05,
+  "quant": 100410.94,
+  "active_net": 60070.78,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791840003,
+  "equity": 100298.46,
+  "benchmark": 101133.1,
+  "core": 40196.38,
+  "active": 60102.08,
+  "lab": 100887.91,
+  "kronos": 100989.84,
+  "lit": 100000,
+  "kronos_idx": 105561.51,
+  "quant": 100410.66,
+  "active_net": 60102.08,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791843639,
+  "equity": 100315.78,
+  "benchmark": 101149.84,
+  "core": 40203.29,
+  "active": 60112.49,
+  "lab": 100896.41,
+  "kronos": 100954.92,
+  "lit": 100000,
+  "kronos_idx": 105534.24,
+  "quant": 100417.45,
+  "active_net": 60112.49,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791847264,
+  "equity": 100333.38,
+  "benchmark": 101157.62,
+  "core": 40206.56,
+  "active": 60126.82,
+  "lab": 100918.91,
+  "kronos": 100953.15,
+  "lit": 100000,
+  "kronos_idx": 105578.16,
+  "quant": 100424.14,
+  "active_net": 60126.82,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791851631,
+  "equity": 100194.29,
+  "benchmark": 100873.91,
+  "core": 40092.61,
+  "active": 60101.67,
+  "lab": 100744.41,
+  "kronos": 100958.33,
+  "lit": 100000,
+  "kronos_idx": 105572.17,
+  "quant": 100375.96,
+  "active_net": 60101.67,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791854607,
+  "equity": 100112.13,
+  "benchmark": 100732.42,
+  "core": 40035.9,
+  "active": 60076.23,
+  "lab": 100672.85,
+  "kronos": 101014.78,
+  "lit": 100000,
+  "kronos_idx": 105714.39,
+  "quant": 100365.45,
+  "active_net": 60076.23,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791858111,
+  "equity": 100040.05,
+  "benchmark": 100611.73,
+  "core": 39987.89,
+  "active": 60052.16,
+  "lab": 100566.05,
+  "kronos": 100936.02,
+  "lit": 100000,
+  "kronos_idx": 106633.78,
+  "quant": 100358.25,
+  "active_net": 60052.16,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791861720,
+  "equity": 99980.29,
+  "benchmark": 100508.68,
+  "core": 39946.32,
+  "active": 60033.97,
+  "lab": 100525.09,
+  "kronos": 101020.03,
+  "lit": 100000,
+  "kronos_idx": 106518.82,
+  "quant": 100333.37,
+  "active_net": 60033.97,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791865388,
+  "equity": 100067.79,
+  "benchmark": 100700.23,
+  "core": 40022.98,
+  "active": 60044.8,
+  "lab": 100554.11,
+  "kronos": 100981.04,
+  "lit": 100000,
+  "kronos_idx": 106278.98,
+  "quant": 100360.88,
+  "active_net": 60044.8,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791868976,
+  "equity": 100122.19,
+  "benchmark": 100806.11,
+  "core": 40065.63,
+  "active": 60056.56,
+  "lab": 100579.28,
+  "kronos": 100921.57,
+  "lit": 100000,
+  "kronos_idx": 106275.25,
+  "quant": 100377.17,
+  "active_net": 60056.56,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791872946,
+  "equity": 100151.51,
+  "benchmark": 100806.79,
+  "core": 40065.42,
+  "active": 60086.1,
+  "lab": 100667.64,
+  "kronos": 100989.31,
+  "lit": 100000,
+  "kronos_idx": 106181.0,
+  "quant": 100355.84,
+  "active_net": 60086.1,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791876387,
+  "equity": 100060.17,
+  "benchmark": 100689.35,
+  "core": 40018.34,
+  "active": 60041.83,
+  "lab": 100588.26,
+  "kronos": 101047.16,
+  "lit": 100000,
+  "kronos_idx": 106090.99,
+  "quant": 100345.2,
+  "active_net": 60041.83,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791879912,
+  "equity": 99918.63,
+  "benchmark": 100473.71,
+  "core": 39932.22,
+  "active": 59986.41,
+  "lab": 100469.33,
+  "kronos": 100976.81,
+  "lit": 100000,
+  "kronos_idx": 105390.27,
+  "quant": 100312.31,
+  "active_net": 59986.41,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791883453,
+  "equity": 99958.02,
+  "benchmark": 100678.08,
+  "core": 40010.45,
+  "active": 59947.57,
+  "lab": 100487.29,
+  "kronos": 100963.75,
+  "lit": 100000,
+  "kronos_idx": 106276.83,
+  "quant": 100268.56,
+  "active_net": 59947.57,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791887041,
+  "equity": 99961.7,
+  "benchmark": 100835.29,
+  "core": 40067.77,
+  "active": 59893.93,
+  "lab": 100433.69,
+  "kronos": 100815.82,
+  "lit": 100000,
+  "kronos_idx": 105229.56,
+  "quant": 100209.69,
+  "active_net": 59893.93,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791890590,
+  "equity": 99905.1,
+  "benchmark": 100730.98,
+  "core": 40027.01,
+  "active": 59878.08,
+  "lab": 100393.74,
+  "kronos": 100803.76,
+  "lit": 100000,
+  "kronos_idx": 108006.61,
+  "quant": 100202.56,
+  "active_net": 59878.08,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791894548,
+  "equity": 100079.21,
+  "benchmark": 101019.76,
+  "core": 40139.22,
+  "active": 59940.0,
+  "lab": 100629.79,
+  "kronos": 101088.66,
+  "lit": 100000,
+  "kronos_idx": 106950.07,
+  "quant": 100180.59,
+  "active_net": 59940.0,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791898120,
+  "equity": 100298.12,
+  "benchmark": 101175.74,
+  "core": 40205.29,
+  "active": 60092.83,
+  "lab": 100792.66,
+  "kronos": 101008.39,
+  "lit": 100000,
+  "kronos_idx": 106899.66,
+  "quant": 100276.05,
+  "active_net": 60092.83,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791901512,
+  "equity": 100631.4,
+  "benchmark": 101601.19,
+  "core": 40375.11,
+  "active": 60256.29,
+  "lab": 101219.76,
+  "kronos": 100852.0,
+  "lit": 100000,
+  "kronos_idx": 108500.58,
+  "quant": 100330.03,
+  "active_net": 60256.29,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791905029,
+  "equity": 100570.95,
+  "benchmark": 101382.58,
+  "core": 40289.84,
+  "active": 60281.12,
+  "lab": 101196.96,
+  "kronos": 101007.84,
+  "lit": 100000,
+  "kronos_idx": 109132.34,
+  "quant": 100356.39,
+  "active_net": 60281.12,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791908643,
+  "equity": 100529.57,
+  "benchmark": 101231.87,
+  "core": 40230.52,
+  "active": 60299.05,
+  "lab": 101178.02,
+  "kronos": 101119.89,
+  "lit": 100000,
+  "kronos_idx": 109726.82,
+  "quant": 100362.77,
+  "active_net": 60299.05,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791912089,
+  "equity": 100567.77,
+  "benchmark": 101263.75,
+  "core": 40243.25,
+  "active": 60324.52,
+  "lab": 101093.79,
+  "kronos": 100911.42,
+  "lit": 100000,
+  "kronos_idx": 109796.65,
+  "quant": 100387.09,
+  "active_net": 60324.52,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791916082,
+  "equity": 100638.79,
+  "benchmark": 101265.21,
+  "core": 40243.84,
+  "active": 60394.95,
+  "lab": 101150.6,
+  "kronos": 100938.21,
+  "lit": 100000,
+  "kronos_idx": 109600.45,
+  "quant": 100412.07,
+  "active_net": 60394.95,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791919954,
+  "equity": 100777.64,
+  "benchmark": 101360.92,
+  "core": 40281.72,
+  "active": 60495.92,
+  "lab": 101294.56,
+  "kronos": 100684.36,
+  "lit": 100000,
+  "kronos_idx": 109511.83,
+  "quant": 100425.67,
+  "active_net": 60495.92,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791923569,
+  "equity": 100857.45,
+  "benchmark": 101498.59,
+  "core": 40337.88,
+  "active": 60519.57,
+  "lab": 101328.96,
+  "kronos": 100443.61,
+  "lit": 100000,
+  "kronos_idx": 109513.69,
+  "quant": 100466.21,
+  "active_net": 60519.57,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791926970,
+  "equity": 100832.32,
+  "benchmark": 101440.78,
+  "core": 40314.29,
+  "active": 60518.03,
+  "lab": 101323.56,
+  "kronos": 100596.7,
+  "lit": 100000,
+  "kronos_idx": 109406.22,
+  "quant": 100452.11,
+  "active_net": 60518.03,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791930541,
+  "equity": 100820.87,
+  "benchmark": 101425.21,
+  "core": 40307.98,
+  "active": 60512.89,
+  "lab": 101319.41,
+  "kronos": 100634.75,
+  "lit": 100000,
+  "kronos_idx": 109474.08,
+  "quant": 100447.1,
+  "active_net": 60512.89,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791933979,
+  "equity": 100821.4,
+  "benchmark": 101402.02,
+  "core": 40298.48,
+  "active": 60522.91,
+  "lab": 101333.73,
+  "kronos": 100649.26,
+  "lit": 100000,
+  "kronos_idx": 109398.63,
+  "quant": 100436.06,
+  "active_net": 60522.91,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791938440,
+  "equity": 100829.33,
+  "benchmark": 101398.15,
+  "core": 40297.61,
+  "active": 60531.72,
+  "lab": 101294.76,
+  "kronos": 100488.54,
+  "lit": 100000,
+  "kronos_idx": 109134.97,
+  "quant": 100461.69,
+  "active_net": 60531.72,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791941567,
+  "equity": 100858.55,
+  "benchmark": 101448.81,
+  "core": 40318.6,
+  "active": 60539.95,
+  "lab": 101286.11,
+  "kronos": 100293.41,
+  "lit": 100000,
+  "kronos_idx": 109266.83,
+  "quant": 100481.82,
+  "active_net": 60539.95,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791945000,
+  "equity": 100850.99,
+  "benchmark": 101428.63,
+  "core": 40309.87,
+  "active": 60541.12,
+  "lab": 101276.54,
+  "kronos": 100522.02,
+  "lit": 100000,
+  "kronos_idx": 108806.44,
+  "quant": 100483.39,
+  "active_net": 60541.12,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791948671,
+  "equity": 100827.95,
+  "benchmark": 101432.63,
+  "core": 40311.36,
+  "active": 60516.59,
+  "lab": 101291.15,
+  "kronos": 100655.65,
+  "lit": 100000,
+  "kronos_idx": 108806.44,
+  "quant": 100483.41,
+  "active_net": 60516.59,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791952429,
+  "equity": 100784.53,
+  "benchmark": 101330.26,
+  "core": 40270.01,
+  "active": 60514.52,
+  "lab": 101267.24,
+  "kronos": 100814.94,
+  "lit": 100000,
+  "kronos_idx": 108806.44,
+  "quant": 100454.16,
+  "active_net": 60514.52,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791955862,
+  "equity": 100798.97,
+  "benchmark": 101350.92,
+  "core": 40278.48,
+  "active": 60520.49,
+  "lab": 101274.32,
+  "kronos": 100726.53,
+  "lit": 100000,
+  "kronos_idx": 108806.44,
+  "quant": 100459.33,
+  "active_net": 60520.49,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791959918,
+  "equity": 100690.31,
+  "benchmark": 101174.0,
+  "core": 40207.7,
+  "active": 60482.61,
+  "lab": 101207.88,
+  "kronos": 100954.68,
+  "lit": 100000,
+  "kronos_idx": 108806.44,
+  "quant": 100413.6,
+  "active_net": 60482.61,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791963644,
+  "equity": 100665.81,
+  "benchmark": 101059.0,
+  "core": 40161.64,
+  "active": 60504.17,
+  "lab": 101171.16,
+  "kronos": 100917.75,
+  "lit": 100000,
+  "kronos_idx": 108770.13,
+  "quant": 100390.03,
+  "active_net": 60504.17,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791966919,
+  "equity": 100674.52,
+  "benchmark": 101097.5,
+  "core": 40176.15,
+  "active": 60498.38,
+  "lab": 101171.51,
+  "kronos": 101213.96,
+  "lit": 100000,
+  "kronos_idx": 108283.75,
+  "quant": 100403.72,
+  "active_net": 60498.38,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791970446,
+  "equity": 100604.57,
+  "benchmark": 101023.58,
+  "core": 40145.7,
+  "active": 60458.86,
+  "lab": 101109.29,
+  "kronos": 101178.94,
+  "lit": 100000,
+  "kronos_idx": 108701.95,
+  "quant": 100384.24,
+  "active_net": 60458.86,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791974041,
+  "equity": 100765.31,
+  "benchmark": 101477.52,
+  "core": 40324.93,
+  "active": 60440.39,
+  "lab": 101156.77,
+  "kronos": 100803.73,
+  "lit": 100000,
+  "kronos_idx": 108353.68,
+  "quant": 100401.03,
+  "active_net": 60440.39,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791977606,
+  "equity": 100713.68,
+  "benchmark": 101571.48,
+  "core": 40361.83,
+  "active": 60351.85,
+  "lab": 101070.84,
+  "kronos": 100895.15,
+  "lit": 100000,
+  "kronos_idx": 108746.77,
+  "quant": 100424.69,
+  "active_net": 60351.85,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791981547,
+  "equity": 100793.12,
+  "benchmark": 101930.52,
+  "core": 40502.61,
+  "active": 60290.52,
+  "lab": 101076.56,
+  "kronos": 101315.72,
+  "lit": 100000,
+  "kronos_idx": 107636.92,
+  "quant": 100386.8,
+  "active_net": 60290.52,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791985076,
+  "equity": 100591.56,
+  "benchmark": 101273.61,
+  "core": 40245.24,
+  "active": 60346.33,
+  "lab": 101115.91,
+  "kronos": 100745.24,
+  "lit": 100000,
+  "kronos_idx": 107802.89,
+  "quant": 100280.11,
+  "active_net": 60346.33,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791988434,
+  "equity": 100329.91,
+  "benchmark": 101148.95,
+  "core": 40196.6,
+  "active": 60133.32,
+  "lab": 100814.57,
+  "kronos": 100859.73,
+  "lit": 100000,
+  "kronos_idx": 107331.36,
+  "quant": 100227.79,
+  "active_net": 60133.32,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791992228,
+  "equity": 100393.35,
+  "benchmark": 101140.16,
+  "core": 40194.14,
+  "active": 60199.21,
+  "lab": 100882.34,
+  "kronos": 100973.19,
+  "lit": 100000,
+  "kronos_idx": 107160.96,
+  "quant": 100205.69,
+  "active_net": 60199.21,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791995721,
+  "equity": 100253.1,
+  "benchmark": 100993.76,
+  "core": 40137.47,
+  "active": 60115.63,
+  "lab": 100818.6,
+  "kronos": 100289.97,
+  "lit": 100000,
+  "kronos_idx": 105815.34,
+  "quant": 100204.42,
+  "active_net": 60115.63,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1791999192,
+  "equity": 100136.45,
+  "benchmark": 100775.97,
+  "core": 40052.23,
+  "active": 60084.22,
+  "lab": 100747.03,
+  "kronos": 100138.47,
+  "lit": 100000,
+  "kronos_idx": 105815.34,
+  "quant": 100230.46,
+  "active_net": 60084.22,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792003112,
+  "equity": 100210.98,
+  "benchmark": 100698.93,
+  "core": 40020.9,
+  "active": 60190.08,
+  "lab": 100925.85,
+  "kronos": 100651.15,
+  "lit": 100000,
+  "kronos_idx": 105815.34,
+  "quant": 100213.04,
+  "active_net": 60190.08,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792006498,
+  "equity": 100155.02,
+  "benchmark": 100673.71,
+  "core": 40011.32,
+  "active": 60143.7,
+  "lab": 100860.75,
+  "kronos": 100590.69,
+  "lit": 100000,
+  "kronos_idx": 105815.34,
+  "quant": 100218.56,
+  "active_net": 60143.7,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792009832,
+  "equity": 100466.19,
+  "benchmark": 100845.29,
+  "core": 40078.2,
+  "active": 60387.99,
+  "lab": 101180.61,
+  "kronos": 100806.65,
+  "lit": 100000,
+  "kronos_idx": 105815.34,
+  "quant": 100234.33,
+  "active_net": 60387.99,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792013475,
+  "equity": 100608.76,
+  "benchmark": 100995.38,
+  "core": 40137.76,
+  "active": 60471.0,
+  "lab": 101297.47,
+  "kronos": 100805.43,
+  "lit": 100000,
+  "kronos_idx": 105815.34,
+  "quant": 100257.97,
+  "active_net": 60471.0,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792017003,
+  "equity": 100564.12,
+  "benchmark": 100895.03,
+  "core": 40097.43,
+  "active": 60466.69,
+  "lab": 101275.45,
+  "kronos": 100875.16,
+  "lit": 100000,
+  "kronos_idx": 105815.34,
+  "quant": 100244.32,
+  "active_net": 60466.69,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792020494,
+  "equity": 100435.02,
+  "benchmark": 100670.62,
+  "core": 40007.8,
+  "active": 60427.22,
+  "lab": 101192.82,
+  "kronos": 101003.36,
+  "lit": 100000,
+  "kronos_idx": 105815.34,
+  "quant": 100223.01,
+  "active_net": 60427.22,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792024761,
+  "equity": 100409.99,
+  "benchmark": 100618.88,
+  "core": 39987.48,
+  "active": 60422.5,
+  "lab": 101120.08,
+  "kronos": 101315.24,
+  "lit": 100000,
+  "kronos_idx": 105815.34,
+  "quant": 100253.72,
+  "active_net": 60422.5,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792027966,
+  "equity": 100250.34,
+  "benchmark": 100375.95,
+  "core": 39889.53,
+  "active": 60360.81,
+  "lab": 100993.33,
+  "kronos": 101640.33,
+  "lit": 100000,
+  "kronos_idx": 105815.34,
+  "quant": 100227.68,
+  "active_net": 60360.81,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792031474,
+  "equity": 100169.41,
+  "benchmark": 100238.91,
+  "core": 39835.03,
+  "active": 60334.38,
+  "lab": 100925.63,
+  "kronos": 101586.04,
+  "lit": 100000,
+  "kronos_idx": 105805.19,
+  "quant": 100207.43,
+  "active_net": 60334.38,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792035077,
+  "equity": 100111.47,
+  "benchmark": 100126.29,
+  "core": 39790.27,
+  "active": 60321.21,
+  "lab": 100893.32,
+  "kronos": 101529.6,
+  "lit": 100000,
+  "kronos_idx": 105601.43,
+  "quant": 100198.48,
+  "active_net": 60321.21,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792038657,
+  "equity": 100192.26,
+  "benchmark": 100191.1,
+  "core": 39816.11,
+  "active": 60376.15,
+  "lab": 100974.98,
+  "kronos": 101505.12,
+  "lit": 100000,
+  "kronos_idx": 105734.71,
+  "quant": 100207.36,
+  "active_net": 60376.15,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792042245,
+  "equity": 100187.15,
+  "benchmark": 100240.74,
+  "core": 39835.93,
+  "active": 60351.22,
+  "lab": 100985.4,
+  "kronos": 101512.18,
+  "lit": 100000,
+  "kronos_idx": 106166.3,
+  "quant": 100207.04,
+  "active_net": 60351.22,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792046355,
+  "equity": 100151.46,
+  "benchmark": 100197.98,
+  "core": 39818.93,
+  "active": 60332.53,
+  "lab": 100921.23,
+  "kronos": 101585.86,
+  "lit": 100000,
+  "kronos_idx": 105914.85,
+  "quant": 100204.05,
+  "active_net": 60332.53,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792050093,
+  "equity": 100025.43,
+  "benchmark": 99985.95,
+  "core": 39733.71,
+  "active": 60291.72,
+  "lab": 100828.75,
+  "kronos": 101667.49,
+  "lit": 100000,
+  "kronos_idx": 105893.22,
+  "quant": 100195.37,
+  "active_net": 60291.72,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792053334,
+  "equity": 100134.08,
+  "benchmark": 100191.44,
+  "core": 39815.75,
+  "active": 60318.33,
+  "lab": 100888.08,
+  "kronos": 101479.72,
+  "lit": 100000,
+  "kronos_idx": 105819.64,
+  "quant": 100269.56,
+  "active_net": 60318.33,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792056853,
+  "equity": 100357.04,
+  "benchmark": 100702.06,
+  "core": 40013.38,
+  "active": 60343.66,
+  "lab": 100954.75,
+  "kronos": 101562.59,
+  "lit": 100000,
+  "kronos_idx": 105954.17,
+  "quant": 100287.52,
+  "active_net": 60343.66,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792060732,
+  "equity": 100294.73,
+  "benchmark": 100657.82,
+  "core": 39996.2,
+  "active": 60298.53,
+  "lab": 100933.15,
+  "kronos": 101634.24,
+  "lit": 100000,
+  "kronos_idx": 105896.62,
+  "quant": 100269.09,
+  "active_net": 60298.53,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792063914,
+  "equity": 100267.42,
+  "benchmark": 100595.44,
+  "core": 39974.4,
+  "active": 60293.02,
+  "lab": 100949.13,
+  "kronos": 101658.7,
+  "lit": 100000,
+  "kronos_idx": 105657.85,
+  "quant": 100297.99,
+  "active_net": 60293.02,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792067977,
+  "equity": 100207.21,
+  "benchmark": 100623.85,
+  "core": 39985.2,
+  "active": 60222.0,
+  "lab": 100831.29,
+  "kronos": 101710.03,
+  "lit": 100000,
+  "kronos_idx": 105967.93,
+  "quant": 100285.15,
+  "active_net": 60222.0,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792071789,
+  "equity": 100166.02,
+  "benchmark": 100522.53,
+  "core": 39949.81,
+  "active": 60216.21,
+  "lab": 100758.84,
+  "kronos": 101401.57,
+  "lit": 100000,
+  "kronos_idx": 105267.35,
+  "quant": 100386.46,
+  "active_net": 60216.21,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792074927,
+  "equity": 100311.56,
+  "benchmark": 100600.62,
+  "core": 39982.06,
+  "active": 60329.49,
+  "lab": 100944.56,
+  "kronos": 101397.34,
+  "lit": 100000,
+  "kronos_idx": 105690.04,
+  "quant": 100457.13,
+  "active_net": 60329.49,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792078596,
+  "equity": 100460.82,
+  "benchmark": 100991.75,
+  "core": 40139.32,
+  "active": 60321.51,
+  "lab": 100981.8,
+  "kronos": 101277.87,
+  "lit": 100000,
+  "kronos_idx": 106402.37,
+  "quant": 100535.65,
+  "active_net": 60321.51,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792082044,
+  "equity": 100192.01,
+  "benchmark": 100683.13,
+  "core": 40020.12,
+  "active": 60171.89,
+  "lab": 100752.48,
+  "kronos": 101079.09,
+  "lit": 100000,
+  "kronos_idx": 106388.85,
+  "quant": 100593.28,
+  "active_net": 60171.89,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792085477,
+  "equity": 100140.54,
+  "benchmark": 100595.91,
+  "core": 39984.03,
+  "active": 60156.51,
+  "lab": 100606.02,
+  "kronos": 101419.25,
+  "lit": 100000,
+  "kronos_idx": 106301.81,
+  "quant": 100573.21,
+  "active_net": 60156.51,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792089322,
+  "equity": 100187.57,
+  "benchmark": 100618.7,
+  "core": 39992.74,
+  "active": 60194.83,
+  "lab": 100643.26,
+  "kronos": 101424.87,
+  "lit": 100000,
+  "kronos_idx": 106278.14,
+  "quant": 100561.18,
+  "active_net": 60194.83,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792092711,
+  "equity": 100241.64,
+  "benchmark": 100704.02,
+  "core": 40026.23,
+  "active": 60215.4,
+  "lab": 100687.85,
+  "kronos": 101544.57,
+  "lit": 100000,
+  "kronos_idx": 106308.83,
+  "quant": 100548.43,
+  "active_net": 60215.4,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792096150,
+  "equity": 100278.1,
+  "benchmark": 100746.52,
+  "core": 40043.03,
+  "active": 60235.07,
+  "lab": 100701.33,
+  "kronos": 101659.95,
+  "lit": 100000,
+  "kronos_idx": 106629.32,
+  "quant": 100560.1,
+  "active_net": 60235.07,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792099992,
+  "equity": 100177.36,
+  "benchmark": 100681.02,
+  "core": 40017.31,
+  "active": 60160.05,
+  "lab": 100604.46,
+  "kronos": 101680.48,
+  "lit": 100000,
+  "kronos_idx": 106697.56,
+  "quant": 100554.41,
+  "active_net": 60160.05,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792103409,
+  "equity": 100166.26,
+  "benchmark": 100660.57,
+  "core": 40009.0,
+  "active": 60157.26,
+  "lab": 100601.63,
+  "kronos": 101680.7,
+  "lit": 100000,
+  "kronos_idx": 106394.31,
+  "quant": 100548.22,
+  "active_net": 60157.26,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792106782,
+  "equity": 100174.8,
+  "benchmark": 100634.07,
+  "core": 39998.37,
+  "active": 60176.43,
+  "lab": 100627.3,
+  "kronos": 101582.4,
+  "lit": 100000,
+  "kronos_idx": 106732.23,
+  "quant": 100543.51,
+  "active_net": 60176.43,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792111148,
+  "equity": 100101.14,
+  "benchmark": 100531.72,
+  "core": 39957.34,
+  "active": 60143.8,
+  "lab": 100652.79,
+  "kronos": 101592.34,
+  "lit": 100000,
+  "kronos_idx": 106541.59,
+  "quant": 100497.15,
+  "active_net": 60143.8,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792114337,
+  "equity": 100121.44,
+  "benchmark": 100572.91,
+  "core": 39973.76,
+  "active": 60147.68,
+  "lab": 100612.36,
+  "kronos": 101618.96,
+  "lit": 100000,
+  "kronos_idx": 106613.18,
+  "quant": 100521.25,
+  "active_net": 60147.68,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792117888,
+  "equity": 100092.88,
+  "benchmark": 100506.61,
+  "core": 39947.05,
+  "active": 60145.84,
+  "lab": 100587.05,
+  "kronos": 101651.73,
+  "lit": 100000,
+  "kronos_idx": 106364.9,
+  "quant": 100513.09,
+  "active_net": 60145.84,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792121487,
+  "equity": 100191.9,
+  "benchmark": 100697.06,
+  "core": 40023.11,
+  "active": 60168.79,
+  "lab": 100623.87,
+  "kronos": 101758.68,
+  "lit": 100000,
+  "kronos_idx": 106246.41,
+  "quant": 100563.77,
+  "active_net": 60168.79,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792125080,
+  "equity": 100154.58,
+  "benchmark": 100595.56,
+  "core": 39982.48,
+  "active": 60172.1,
+  "lab": 100593.56,
+  "kronos": 101821.66,
+  "lit": 100000,
+  "kronos_idx": 105911.23,
+  "quant": 100574.1,
+  "active_net": 60172.1,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792128672,
+  "equity": 100177.37,
+  "benchmark": 100609.81,
+  "core": 39988.42,
+  "active": 60188.95,
+  "lab": 100589.84,
+  "kronos": 101776.61,
+  "lit": 100000,
+  "kronos_idx": 105845.65,
+  "quant": 100579.55,
+  "active_net": 60188.95,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792132672,
+  "equity": 99912.48,
+  "benchmark": 100272.04,
+  "core": 39854.57,
+  "active": 60057.91,
+  "lab": 100380.81,
+  "kronos": 102046.07,
+  "lit": 100000,
+  "kronos_idx": 106251.42,
+  "quant": 100534.07,
+  "active_net": 60057.91,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792136308,
+  "equity": 99944.7,
+  "benchmark": 100328.55,
+  "core": 39877.23,
+  "active": 60067.47,
+  "lab": 100403.06,
+  "kronos": 102020.66,
+  "lit": 100000,
+  "kronos_idx": 105788.95,
+  "quant": 100553.49,
+  "active_net": 60067.47,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792139624,
+  "equity": 99872.93,
+  "benchmark": 100234.31,
+  "core": 39839.18,
+  "active": 60033.75,
+  "lab": 100365.45,
+  "kronos": 102019.24,
+  "lit": 100000,
+  "kronos_idx": 105250.05,
+  "quant": 100523.12,
+  "active_net": 60033.75,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792143185,
+  "equity": 99983.22,
+  "benchmark": 100512.58,
+  "core": 39946.6,
+  "active": 60036.62,
+  "lab": 100312.27,
+  "kronos": 102039.9,
+  "lit": 100000,
+  "kronos_idx": 105109.71,
+  "quant": 100477.88,
+  "active_net": 60036.62,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792146800,
+  "equity": 99943.43,
+  "benchmark": 100395.52,
+  "core": 39901.61,
+  "active": 60041.82,
+  "lab": 100248.79,
+  "kronos": 102031.08,
+  "lit": 100000,
+  "kronos_idx": 105180.65,
+  "quant": 100491.2,
+  "active_net": 60041.82,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792150298,
+  "equity": 99950.7,
+  "benchmark": 100497.34,
+  "core": 39943.16,
+  "active": 60007.53,
+  "lab": 100206.66,
+  "kronos": 101915.19,
+  "lit": 100000,
+  "kronos_idx": 105120.28,
+  "quant": 100513.99,
+  "active_net": 60007.53,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792154332,
+  "equity": 99524.26,
+  "benchmark": 100210.91,
+  "core": 39828.13,
+  "active": 59696.13,
+  "lab": 99790.02,
+  "kronos": 101682.46,
+  "lit": 100000,
+  "kronos_idx": 105338.44,
+  "quant": 100444.88,
+  "active_net": 59696.13,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792158045,
+  "equity": 99377.28,
+  "benchmark": 99902.35,
+  "core": 39707.14,
+  "active": 59670.15,
+  "lab": 99716.01,
+  "kronos": 101973.7,
+  "lit": 100000,
+  "kronos_idx": 104654.38,
+  "quant": 100471.39,
+  "active_net": 59670.15,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792161265,
+  "equity": 99191.49,
+  "benchmark": 99393.15,
+  "core": 39507.39,
+  "active": 59684.09,
+  "lab": 99596.09,
+  "kronos": 102683.59,
+  "lit": 100000,
+  "kronos_idx": 103920.47,
+  "quant": 100498.92,
+  "active_net": 59684.09,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792164694,
+  "equity": 99398.68,
+  "benchmark": 99537.82,
+  "core": 39567.57,
+  "active": 59831.1,
+  "lab": 99837.96,
+  "kronos": 102545.43,
+  "lit": 100000,
+  "kronos_idx": 103571.25,
+  "quant": 100521.22,
+  "active_net": 59831.1,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792168279,
+  "equity": 99686.71,
+  "benchmark": 100231.8,
+  "core": 39845.81,
+  "active": 59840.9,
+  "lab": 99915.31,
+  "kronos": 102153.5,
+  "lit": 100000,
+  "kronos_idx": 103589.26,
+  "quant": 100617.76,
+  "active_net": 59840.9,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792171736,
+  "equity": 99863.58,
+  "benchmark": 100517.02,
+  "core": 39961.12,
+  "active": 59902.46,
+  "lab": 100014.35,
+  "kronos": 101884.65,
+  "lit": 100000,
+  "kronos_idx": 102588.81,
+  "quant": 100658.06,
+  "active_net": 59902.46,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792175603,
+  "equity": 99736.73,
+  "benchmark": 100426.29,
+  "core": 39926.08,
+  "active": 59810.65,
+  "lab": 99873.74,
+  "kronos": 101829.38,
+  "lit": 100000,
+  "kronos_idx": 102588.81,
+  "quant": 100668.73,
+  "active_net": 59810.65,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792179002,
+  "equity": 99726.94,
+  "benchmark": 100405.19,
+  "core": 39918.37,
+  "active": 59808.56,
+  "lab": 99851.98,
+  "kronos": 101766.09,
+  "lit": 100000,
+  "kronos_idx": 102588.81,
+  "quant": 100693.48,
+  "active_net": 59808.56,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792182528,
+  "equity": 99745.05,
+  "benchmark": 100411.19,
+  "core": 39920.45,
+  "active": 59824.6,
+  "lab": 99873.75,
+  "kronos": 101810.59,
+  "lit": 100000,
+  "kronos_idx": 102588.81,
+  "quant": 100684.53,
+  "active_net": 59824.6,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792186103,
+  "equity": 99737.06,
+  "benchmark": 100408.35,
+  "core": 39919.62,
+  "active": 59817.45,
+  "lab": 99862.38,
+  "kronos": 101769.23,
+  "lit": 100000,
+  "kronos_idx": 102588.81,
+  "quant": 100695.72,
+  "active_net": 59817.45,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792189767,
+  "equity": 99737.06,
+  "benchmark": 100408.35,
+  "core": 39919.62,
+  "active": 59817.45,
+  "lab": 99862.38,
+  "kronos": 101769.23,
+  "lit": 100000,
+  "kronos_idx": 102588.81,
+  "quant": 100695.72,
+  "active_net": 59817.45,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792193146,
+  "equity": 99735.07,
+  "benchmark": 100404.33,
+  "core": 39918.02,
+  "active": 59817.05,
+  "lab": 99860.96,
+  "kronos": 101771.27,
+  "lit": 100000,
+  "kronos_idx": 102588.81,
+  "quant": 100695.72,
+  "active_net": 59817.05,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792370419,
+  "equity": 99386.25,
+  "benchmark": 100000.72,
+  "core": 39754.74,
+  "active": 59631.51,
+  "lab": 99539.81,
+  "kronos": 102528.89,
+  "lit": 100000,
+  "kronos_idx": 102586.29,
+  "quant": 100608.35,
+  "active_net": 59631.51,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792373727,
+  "equity": 99490.09,
+  "benchmark": 100148.65,
+  "core": 39813.53,
+  "active": 59676.56,
+  "lab": 99624.77,
+  "kronos": 102483.64,
+  "lit": 100000,
+  "kronos_idx": 102848.47,
+  "quant": 100630.84,
+  "active_net": 59676.56,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792377092,
+  "equity": 99481.86,
+  "benchmark": 100156.13,
+  "core": 39816.07,
+  "active": 59665.79,
+  "lab": 99603.05,
+  "kronos": 102540.59,
+  "lit": 100000,
+  "kronos_idx": 102926.17,
+  "quant": 100633.64,
+  "active_net": 59665.79,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792380766,
+  "equity": 99560.79,
+  "benchmark": 100273.79,
+  "core": 39862.93,
+  "active": 59697.87,
+  "lab": 99681.79,
+  "kronos": 102527.0,
+  "lit": 100000,
+  "kronos_idx": 103234.56,
+  "quant": 100650.99,
+  "active_net": 59697.87,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792384446,
+  "equity": 99535.25,
+  "benchmark": 100219.13,
+  "core": 39840.83,
+  "active": 59694.42,
+  "lab": 99653.12,
+  "kronos": 102561.25,
+  "lit": 100000,
+  "kronos_idx": 103285.19,
+  "quant": 100641.65,
+  "active_net": 59694.42,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792387992,
+  "equity": 100104.66,
+  "benchmark": 100600.44,
+  "core": 39990.64,
+  "active": 60114.03,
+  "lab": 100207.23,
+  "kronos": 102559.65,
+  "lit": 100000,
+  "kronos_idx": 103255.7,
+  "quant": 100683.61,
+  "active_net": 60114.03,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792392274,
+  "equity": 99569.81,
+  "benchmark": 100150.62,
+  "core": 39812.41,
+  "active": 59757.4,
+  "lab": 99724.23,
+  "kronos": 102662.54,
+  "lit": 100000,
+  "kronos_idx": 103335.79,
+  "quant": 100611.91,
+  "active_net": 59757.4,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792396175,
+  "equity": 99593.48,
+  "benchmark": 100150.64,
+  "core": 39811.86,
+  "active": 59781.62,
+  "lab": 99756.46,
+  "kronos": 102586.63,
+  "lit": 100000,
+  "kronos_idx": 103194.31,
+  "quant": 100606.25,
+  "active_net": 59781.62,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792399218,
+  "equity": 99646.95,
+  "benchmark": 100207.51,
+  "core": 39834.29,
+  "active": 59812.66,
+  "lab": 99784.5,
+  "kronos": 102462.85,
+  "lit": 100000,
+  "kronos_idx": 103033.26,
+  "quant": 100602.78,
+  "active_net": 59812.66,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792402637,
+  "equity": 99808.24,
+  "benchmark": 100469.67,
+  "core": 39940.95,
+  "active": 59867.28,
+  "lab": 99891.55,
+  "kronos": 102168.94,
+  "lit": 100000,
+  "kronos_idx": 102967.73,
+  "quant": 100680.88,
+  "active_net": 59867.28,
+  "open": [
+   "equity",
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792406045,
+  "equity": 99939.51,
+  "benchmark": 100701.63,
+  "core": 40032.7,
+  "active": 59906.8,
+  "lab": 99954.54,
+  "kronos": 102156.17,
+  "lit": 100000,
+  "kronos_idx": 102912.75,
+  "quant": 100691.31,
+  "active_net": 59906.8,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792409630,
+  "equity": 99865.39,
+  "benchmark": 100555.01,
+  "core": 39974.81,
+  "active": 59890.58,
+  "lab": 99875.74,
+  "kronos": 102221.77,
+  "lit": 100000,
+  "kronos_idx": 102920.3,
+  "quant": 100689.36,
+  "active_net": 59890.58,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792413677,
+  "equity": 99862.69,
+  "benchmark": 100442.25,
+  "core": 39928.93,
+  "active": 59933.76,
+  "lab": 99907.08,
+  "kronos": 102205.45,
+  "lit": 100000,
+  "kronos_idx": 103205.72,
+  "quant": 100648.69,
+  "active_net": 59933.76,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792417634,
+  "equity": 99667.68,
+  "benchmark": 100249.07,
+  "core": 39850.91,
+  "active": 59816.76,
+  "lab": 99698.18,
+  "kronos": 102048.99,
+  "lit": 100000,
+  "kronos_idx": 103276.51,
+  "quant": 100573.91,
+  "active_net": 59816.76,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792420668,
+  "equity": 99447.39,
+  "benchmark": 100040.45,
+  "core": 39769.57,
+  "active": 59677.82,
+  "lab": 99416.2,
+  "kronos": 101875.21,
+  "lit": 100000,
+  "kronos_idx": 103540.41,
+  "quant": 100567.72,
+  "active_net": 59677.82,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792425496,
+  "equity": 99622.4,
+  "benchmark": 100376.2,
+  "core": 39902.49,
+  "active": 59719.91,
+  "lab": 99441.36,
+  "kronos": 101334.02,
+  "lit": 100000,
+  "kronos_idx": 104002.1,
+  "quant": 100598.29,
+  "active_net": 59719.91,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792428287,
+  "equity": 99667.67,
+  "benchmark": 100587.6,
+  "core": 39986.98,
+  "active": 59680.69,
+  "lab": 99417.33,
+  "kronos": 101065.8,
+  "lit": 100000,
+  "kronos_idx": 104002.1,
+  "quant": 100623.7,
+  "active_net": 59680.69,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792431079,
+  "equity": 99632.49,
+  "benchmark": 100577.59,
+  "core": 39985.35,
+  "active": 59647.13,
+  "lab": 99321.59,
+  "kronos": 100923.55,
+  "lit": 100000,
+  "kronos_idx": 104002.1,
+  "quant": 100681.04,
+  "active_net": 59647.13,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792434932,
+  "equity": 99647.58,
+  "benchmark": 100534.36,
+  "core": 39967.02,
+  "active": 59680.56,
+  "lab": 99369.86,
+  "kronos": 101007.81,
+  "lit": 100000,
+  "kronos_idx": 104002.1,
+  "quant": 100656.75,
+  "active_net": 59680.56,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792438458,
+  "equity": 99494.15,
+  "benchmark": 100358.36,
+  "core": 39896.85,
+  "active": 59597.3,
+  "lab": 99257.5,
+  "kronos": 101053.39,
+  "lit": 100000,
+  "kronos_idx": 104002.1,
+  "quant": 100625.69,
+  "active_net": 59597.3,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792441973,
+  "equity": 99465.49,
+  "benchmark": 100305.47,
+  "core": 39875.85,
+  "active": 59589.64,
+  "lab": 99244.32,
+  "kronos": 101048.32,
+  "lit": 100000,
+  "kronos_idx": 104002.1,
+  "quant": 100614.36,
+  "active_net": 59589.64,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792445456,
+  "equity": 99457.28,
+  "benchmark": 100289.86,
+  "core": 39869.15,
+  "active": 59588.13,
+  "lab": 99246.1,
+  "kronos": 101106.58,
+  "lit": 100000,
+  "kronos_idx": 104002.1,
+  "quant": 100597.68,
+  "active_net": 59588.13,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792449012,
+  "equity": 99400.11,
+  "benchmark": 100224.89,
+  "core": 39843.49,
+  "active": 59556.62,
+  "lab": 99197.48,
+  "kronos": 101104.02,
+  "lit": 100000,
+  "kronos_idx": 104002.1,
+  "quant": 100590.81,
+  "active_net": 59556.62,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792452638,
+  "equity": 99393.32,
+  "benchmark": 100176.49,
+  "core": 39824.09,
+  "active": 59569.23,
+  "lab": 99214.08,
+  "kronos": 101101.48,
+  "lit": 100000,
+  "kronos_idx": 104002.1,
+  "quant": 100576.09,
+  "active_net": 59569.23,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792456905,
+  "equity": 99363.37,
+  "benchmark": 100094.87,
+  "core": 39792.17,
+  "active": 59571.19,
+  "lab": 99152.53,
+  "kronos": 100850.96,
+  "lit": 100000,
+  "kronos_idx": 104002.1,
+  "quant": 100598.37,
+  "active_net": 59571.19,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792460180,
+  "equity": 99296.06,
+  "benchmark": 100017.42,
+  "core": 39762.4,
+  "active": 59533.65,
+  "lab": 99075.77,
+  "kronos": 100554.52,
+  "lit": 100000,
+  "kronos_idx": 103998.74,
+  "quant": 100590.86,
+  "active_net": 59533.65,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792463446,
+  "equity": 99334.18,
+  "benchmark": 100093.65,
+  "core": 39791.79,
+  "active": 59542.38,
+  "lab": 99118.12,
+  "kronos": 100884.52,
+  "lit": 100000,
+  "kronos_idx": 104668.27,
+  "quant": 100599.38,
+  "active_net": 59542.38,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792467125,
+  "equity": 99404.38,
+  "benchmark": 100244.19,
+  "core": 39852.99,
+  "active": 59551.39,
+  "lab": 99098.26,
+  "kronos": 100630.26,
+  "lit": 100000,
+  "kronos_idx": 104610.99,
+  "quant": 100663.62,
+  "active_net": 59551.39,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792470684,
+  "equity": 99326.58,
+  "benchmark": 100109.73,
+  "core": 39798.77,
+  "active": 59527.8,
+  "lab": 99044.77,
+  "kronos": 100825.73,
+  "lit": 100000,
+  "kronos_idx": 104363.22,
+  "quant": 100655.12,
+  "active_net": 59527.8,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792474314,
+  "equity": 99245.47,
+  "benchmark": 100002.7,
+  "core": 39756.73,
+  "active": 59488.75,
+  "lab": 98978.72,
+  "kronos": 100711.24,
+  "lit": 100000,
+  "kronos_idx": 103854.76,
+  "quant": 100638.6,
+  "active_net": 59488.75,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792478264,
+  "equity": 99172.83,
+  "benchmark": 99907.46,
+  "core": 39718.84,
+  "active": 59453.99,
+  "lab": 98915.39,
+  "kronos": 100673.06,
+  "lit": 100000,
+  "kronos_idx": 104061.65,
+  "quant": 100630.66,
+  "active_net": 59453.99,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792482089,
+  "equity": 99265.91,
+  "benchmark": 100140.52,
+  "core": 39813.05,
+  "active": 59452.85,
+  "lab": 98953.66,
+  "kronos": 100616.49,
+  "lit": 100000,
+  "kronos_idx": 103998.74,
+  "quant": 100670.79,
+  "active_net": 59452.85,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792485279,
+  "equity": 99244.08,
+  "benchmark": 100086.03,
+  "core": 39791.23,
+  "active": 59452.85,
+  "lab": 98977.08,
+  "kronos": 100654.93,
+  "lit": 100000,
+  "kronos_idx": 104000.24,
+  "quant": 100663.1,
+  "active_net": 59452.85,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792488808,
+  "equity": 99244.63,
+  "benchmark": 100173.2,
+  "core": 39829.39,
+  "active": 59415.25,
+  "lab": 98963.03,
+  "kronos": 100687.1,
+  "lit": 100000,
+  "kronos_idx": 103730.56,
+  "quant": 100742.5,
+  "active_net": 59415.25,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792492296,
+  "equity": 99290.19,
+  "benchmark": 100240.69,
+  "core": 39855.88,
+  "active": 59434.31,
+  "lab": 98979.73,
+  "kronos": 100636.22,
+  "lit": 100000,
+  "kronos_idx": 103889.3,
+  "quant": 100768.84,
+  "active_net": 59434.31,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792495919,
+  "equity": 99459.67,
+  "benchmark": 100569.55,
+  "core": 39984.17,
+  "active": 59475.51,
+  "lab": 99081.47,
+  "kronos": 100569.4,
+  "lit": 100000,
+  "kronos_idx": 103539.98,
+  "quant": 100725.54,
+  "active_net": 59475.51,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792499959,
+  "equity": 99113.31,
+  "benchmark": 99961.53,
+  "core": 39740.83,
+  "active": 59372.48,
+  "lab": 98849.65,
+  "kronos": 100702.38,
+  "lit": 100000,
+  "kronos_idx": 103125.81,
+  "quant": 100654.35,
+  "active_net": 59372.48,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792503729,
+  "equity": 99146.65,
+  "benchmark": 100021.35,
+  "core": 39759.09,
+  "active": 59387.56,
+  "lab": 98838.91,
+  "kronos": 100499.45,
+  "lit": 100000,
+  "kronos_idx": 104025.59,
+  "quant": 100566.35,
+  "active_net": 59387.56,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792506836,
+  "equity": 98863.98,
+  "benchmark": 99475.65,
+  "core": 39535.93,
+  "active": 59328.04,
+  "lab": 98552.12,
+  "kronos": 100243.75,
+  "lit": 100000,
+  "kronos_idx": 103968.31,
+  "quant": 100441.48,
+  "active_net": 59328.04,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792510464,
+  "equity": 98885.97,
+  "benchmark": 99473.74,
+  "core": 39539.23,
+  "active": 59346.74,
+  "lab": 98573.22,
+  "kronos": 100408.68,
+  "lit": 100000,
+  "kronos_idx": 102894.8,
+  "quant": 100536.42,
+  "active_net": 59346.74,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792514021,
+  "equity": 98842.18,
+  "benchmark": 99418.28,
+  "core": 39520.05,
+  "active": 59322.13,
+  "lab": 98542.0,
+  "kronos": 100305.93,
+  "lit": 100000,
+  "kronos_idx": 103528.9,
+  "quant": 100595.76,
+  "active_net": 59322.13,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792517863,
+  "equity": 98784.89,
+  "benchmark": 99306.65,
+  "core": 39476.18,
+  "active": 59308.72,
+  "lab": 98550.15,
+  "kronos": 100387.15,
+  "lit": 100000,
+  "kronos_idx": 103157.9,
+  "quant": 100571.9,
+  "active_net": 59308.72,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792521350,
+  "equity": 98787.35,
+  "benchmark": 99302.49,
+  "core": 39474.56,
+  "active": 59312.79,
+  "lab": 98503.66,
+  "kronos": 100340.09,
+  "lit": 100000,
+  "kronos_idx": 103110.01,
+  "quant": 100594.79,
+  "active_net": 59312.79,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792524891,
+  "equity": 99013.54,
+  "benchmark": 99499.95,
+  "core": 39553.08,
+  "active": 59460.47,
+  "lab": 98705.72,
+  "kronos": 100304.56,
+  "lit": 100000,
+  "kronos_idx": 103074.18,
+  "quant": 100627.04,
+  "active_net": 59460.47,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792528309,
+  "equity": 98922.98,
+  "benchmark": 99418.21,
+  "core": 39520.33,
+  "active": 59402.66,
+  "lab": 98626.58,
+  "kronos": 100270.5,
+  "lit": 100000,
+  "kronos_idx": 102948.6,
+  "quant": 100611.44,
+  "active_net": 59402.66,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792531907,
+  "equity": 98927.91,
+  "benchmark": 99468.78,
+  "core": 39540.97,
+  "active": 59386.94,
+  "lab": 98605.83,
+  "kronos": 100266.7,
+  "lit": 100000,
+  "kronos_idx": 102787.17,
+  "quant": 100624.66,
+  "active_net": 59386.94,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792535450,
+  "equity": 98972.37,
+  "benchmark": 99523.26,
+  "core": 39562.22,
+  "active": 59410.15,
+  "lab": 98646.43,
+  "kronos": 100253.02,
+  "lit": 100000,
+  "kronos_idx": 102787.12,
+  "quant": 100618.4,
+  "active_net": 59410.15,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792538843,
+  "equity": 98950.2,
+  "benchmark": 99504.6,
+  "core": 39555.39,
+  "active": 59394.8,
+  "lab": 98627.04,
+  "kronos": 100289.01,
+  "lit": 100000,
+  "kronos_idx": 102912.73,
+  "quant": 100630.64,
+  "active_net": 59394.8,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792543204,
+  "equity": 98900.59,
+  "benchmark": 99515.0,
+  "core": 39560.51,
+  "active": 59340.08,
+  "lab": 98550.3,
+  "kronos": 100195.58,
+  "lit": 100000,
+  "kronos_idx": 102936.66,
+  "quant": 100639.51,
+  "active_net": 59340.08,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792546631,
+  "equity": 98868.67,
+  "benchmark": 99501.09,
+  "core": 39555.99,
+  "active": 59312.68,
+  "lab": 98516.22,
+  "kronos": 100219.8,
+  "lit": 100000,
+  "kronos_idx": 103104.16,
+  "quant": 100656.23,
+  "active_net": 59312.68,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792549904,
+  "equity": 98878.07,
+  "benchmark": 99519.09,
+  "core": 39563.8,
+  "active": 59314.27,
+  "lab": 98503.77,
+  "kronos": 100195.07,
+  "lit": 100000,
+  "kronos_idx": 103128.05,
+  "quant": 100676.05,
+  "active_net": 59314.27,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792553552,
+  "equity": 98893.5,
+  "benchmark": 99527.14,
+  "core": 39567.06,
+  "active": 59326.45,
+  "lab": 98510.11,
+  "kronos": 100196.7,
+  "lit": 100000,
+  "kronos_idx": 103032.36,
+  "quant": 100682.97,
+  "active_net": 59326.45,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792557203,
+  "equity": 98866.66,
+  "benchmark": 99504.89,
+  "core": 39558.21,
+  "active": 59308.44,
+  "lab": 98495.68,
+  "kronos": 100225.43,
+  "lit": 100000,
+  "kronos_idx": 103163.94,
+  "quant": 100670.0,
+  "active_net": 59308.44,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792560759,
+  "equity": 98855.23,
+  "benchmark": 99461.35,
+  "core": 39540.45,
+  "active": 59314.78,
+  "lab": 98493.91,
+  "kronos": 100188.97,
+  "lit": 100000,
+  "kronos_idx": 103146.0,
+  "quant": 100660.14,
+  "active_net": 59314.78,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792564769,
+  "equity": 98801.78,
+  "benchmark": 99369.39,
+  "core": 39504.5,
+  "active": 59297.28,
+  "lab": 98422.87,
+  "kronos": 100108.44,
+  "lit": 100000,
+  "kronos_idx": 103365.02,
+  "quant": 100696.86,
+  "active_net": 59297.28,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792568648,
+  "equity": 98665.33,
+  "benchmark": 99130.63,
+  "core": 39408.15,
+  "active": 59257.18,
+  "lab": 98327.21,
+  "kronos": 100290.95,
+  "lit": 100000,
+  "kronos_idx": 103465.01,
+  "quant": 100651.11,
+  "active_net": 59257.18,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792571816,
+  "equity": 98578.29,
+  "benchmark": 99016.45,
+  "core": 39362.48,
+  "active": 59215.81,
+  "lab": 98237.18,
+  "kronos": 100207.34,
+  "lit": 100000,
+  "kronos_idx": 103271.04,
+  "quant": 100645.06,
+  "active_net": 59215.81,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792575210,
+  "equity": 98530.5,
+  "benchmark": 98973.73,
+  "core": 39350.0,
+  "active": 59180.51,
+  "lab": 98217.28,
+  "kronos": 99542.44,
+  "lit": 100000,
+  "kronos_idx": 103739.68,
+  "quant": 100740.52,
+  "active_net": 59180.51,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792578864,
+  "equity": 98545.55,
+  "benchmark": 99089.2,
+  "core": 39398.13,
+  "active": 59147.42,
+  "lab": 98157.29,
+  "kronos": 99016.74,
+  "lit": 100000,
+  "kronos_idx": 104030.32,
+  "quant": 100814.96,
+  "active_net": 59147.42,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792582423,
+  "equity": 98489.78,
+  "benchmark": 99022.14,
+  "core": 39368.11,
+  "active": 59121.67,
+  "lab": 98060.6,
+  "kronos": 99197.78,
+  "lit": 100000,
+  "kronos_idx": 102836.53,
+  "quant": 100709.8,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792586364,
+  "equity": 98288.85,
+  "benchmark": 98524.16,
+  "core": 39167.18,
+  "active": 59121.67,
+  "lab": 97956.41,
+  "kronos": 99507.49,
+  "lit": 100000,
+  "kronos_idx": 101893.99,
+  "quant": 100642.97,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792590075,
+  "equity": 98212.03,
+  "benchmark": 98333.06,
+  "core": 39090.36,
+  "active": 59121.67,
+  "lab": 97896.35,
+  "kronos": 99069.62,
+  "lit": 100000,
+  "kronos_idx": 101540.28,
+  "quant": 100602.63,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792593345,
+  "equity": 98260.74,
+  "benchmark": 98451.7,
+  "core": 39139.07,
+  "active": 59121.67,
+  "lab": 97943.35,
+  "kronos": 99054.94,
+  "lit": 100000,
+  "kronos_idx": 101761.37,
+  "quant": 100641.01,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792596935,
+  "equity": 98402.36,
+  "benchmark": 98815.14,
+  "core": 39280.69,
+  "active": 59121.67,
+  "lab": 98207.6,
+  "kronos": 99297.05,
+  "lit": 100000,
+  "kronos_idx": 101623.43,
+  "quant": 100471.9,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792600406,
+  "equity": 98396.95,
+  "benchmark": 98806.69,
+  "core": 39275.28,
+  "active": 59121.67,
+  "lab": 98109.3,
+  "kronos": 98963.33,
+  "lit": 100000,
+  "kronos_idx": 101373.85,
+  "quant": 100471.67,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792603897,
+  "equity": 98359.07,
+  "benchmark": 98713.01,
+  "core": 39237.4,
+  "active": 59121.67,
+  "lab": 98135.66,
+  "kronos": 98960.03,
+  "lit": 100000,
+  "kronos_idx": 100987.8,
+  "quant": 100421.73,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792607721,
+  "equity": 98415.94,
+  "benchmark": 98852.68,
+  "core": 39294.27,
+  "active": 59121.67,
+  "lab": 98277.42,
+  "kronos": 98811.55,
+  "lit": 100000,
+  "kronos_idx": 100771.61,
+  "quant": 100394.16,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792611239,
+  "equity": 98419.79,
+  "benchmark": 98858.03,
+  "core": 39298.12,
+  "active": 59121.67,
+  "lab": 98282.07,
+  "kronos": 98759.94,
+  "lit": 100000,
+  "kronos_idx": 101376.0,
+  "quant": 100434.31,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792614696,
+  "equity": 98459.99,
+  "benchmark": 98959.31,
+  "core": 39338.32,
+  "active": 59121.67,
+  "lab": 98281.49,
+  "kronos": 98711.95,
+  "lit": 100000,
+  "kronos_idx": 100114.0,
+  "quant": 100430.49,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792618345,
+  "equity": 98483.88,
+  "benchmark": 99019.4,
+  "core": 39362.21,
+  "active": 59121.67,
+  "lab": 98287.29,
+  "kronos": 98725.19,
+  "lit": 100000,
+  "kronos_idx": 100145.18,
+  "quant": 100427.51,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792621884,
+  "equity": 98481.41,
+  "benchmark": 99012.78,
+  "core": 39359.74,
+  "active": 59121.67,
+  "lab": 98287.58,
+  "kronos": 98772.53,
+  "lit": 100000,
+  "kronos_idx": 101354.87,
+  "quant": 100435.63,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792625352,
+  "equity": 98446.88,
+  "benchmark": 98925.8,
+  "core": 39325.21,
+  "active": 59121.67,
+  "lab": 98286.42,
+  "kronos": 98754.32,
+  "lit": 100000,
+  "kronos_idx": 101962.26,
+  "quant": 100442.03,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792629685,
+  "equity": 98465.63,
+  "benchmark": 98972.86,
+  "core": 39343.96,
+  "active": 59121.67,
+  "lab": 98316.79,
+  "kronos": 98880.11,
+  "lit": 100000,
+  "kronos_idx": 101859.34,
+  "quant": 100436.46,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792632972,
+  "equity": 98453.87,
+  "benchmark": 98942.86,
+  "core": 39332.2,
+  "active": 59121.67,
+  "lab": 98338.06,
+  "kronos": 98884.94,
+  "lit": 100000,
+  "kronos_idx": 101989.79,
+  "quant": 100434.94,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792636377,
+  "equity": 98393.41,
+  "benchmark": 98790.83,
+  "core": 39271.74,
+  "active": 59121.67,
+  "lab": 98285.84,
+  "kronos": 98810.66,
+  "lit": 100000,
+  "kronos_idx": 102037.26,
+  "quant": 100438.8,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792639958,
+  "equity": 98364.58,
+  "benchmark": 98716.85,
+  "core": 39242.91,
+  "active": 59121.67,
+  "lab": 98266.97,
+  "kronos": 98698.4,
+  "lit": 100000,
+  "kronos_idx": 101752.02,
+  "quant": 100451.45,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792643560,
+  "equity": 98354.36,
+  "benchmark": 98690.43,
+  "core": 39232.69,
+  "active": 59121.67,
+  "lab": 98257.56,
+  "kronos": 98619.54,
+  "lit": 100000,
+  "kronos_idx": 102234.14,
+  "quant": 100470.62,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792647155,
+  "equity": 98390.75,
+  "benchmark": 98781.21,
+  "core": 39269.08,
+  "active": 59121.67,
+  "lab": 98291.71,
+  "kronos": 98710.16,
+  "lit": 100000,
+  "kronos_idx": 102518.68,
+  "quant": 100484.6,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792651191,
+  "equity": 98384.91,
+  "benchmark": 98762.8,
+  "core": 39263.24,
+  "active": 59121.67,
+  "lab": 98280.96,
+  "kronos": 98316.98,
+  "lit": 100000,
+  "kronos_idx": 103082.38,
+  "quant": 100510.98,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792655105,
+  "equity": 98373.01,
+  "benchmark": 98732.07,
+  "core": 39251.34,
+  "active": 59121.67,
+  "lab": 98312.17,
+  "kronos": 98310.53,
+  "lit": 100000,
+  "kronos_idx": 103159.75,
+  "quant": 100509.86,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792658286,
+  "equity": 98337.41,
+  "benchmark": 98639.35,
+  "core": 39215.74,
+  "active": 59121.67,
+  "lab": 98260.58,
+  "kronos": 98120.87,
+  "lit": 100000,
+  "kronos_idx": 103229.57,
+  "quant": 100544.78,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792661707,
+  "equity": 98239.13,
+  "benchmark": 98386.76,
+  "core": 39117.46,
+  "active": 59121.67,
+  "lab": 98294.4,
+  "kronos": 98039.58,
+  "lit": 100000,
+  "kronos_idx": 103555.83,
+  "quant": 100522.46,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792665245,
+  "equity": 98225.83,
+  "benchmark": 98348.24,
+  "core": 39104.16,
+  "active": 59121.67,
+  "lab": 98347.08,
+  "kronos": 98212.79,
+  "lit": 100000,
+  "kronos_idx": 103097.26,
+  "quant": 100535.96,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792668842,
+  "equity": 98108.16,
+  "benchmark": 98047.97,
+  "core": 38986.49,
+  "active": 59121.67,
+  "lab": 98312.47,
+  "kronos": 97860.18,
+  "lit": 100000,
+  "kronos_idx": 103449.4,
+  "quant": 100554.91,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792672837,
+  "equity": 98056.41,
+  "benchmark": 97907.74,
+  "core": 38934.74,
+  "active": 59121.67,
+  "lab": 98333.54,
+  "kronos": 97862.83,
+  "lit": 100000,
+  "kronos_idx": 102255.35,
+  "quant": 100608.59,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792676750,
+  "equity": 98169.49,
+  "benchmark": 98195.68,
+  "core": 39047.82,
+  "active": 59121.67,
+  "lab": 98321.26,
+  "kronos": 97848.82,
+  "lit": 100000,
+  "kronos_idx": 101446.61,
+  "quant": 100625.55,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792680323,
+  "equity": 98007.03,
+  "benchmark": 97795.79,
+  "core": 38885.36,
+  "active": 59121.67,
+  "lab": 98154.33,
+  "kronos": 98372.71,
+  "lit": 100000,
+  "kronos_idx": 101447.81,
+  "quant": 100564.41,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792683391,
+  "equity": 98005.37,
+  "benchmark": 97794.53,
+  "core": 38883.7,
+  "active": 59121.67,
+  "lab": 98208.09,
+  "kronos": 98464.47,
+  "lit": 100000,
+  "kronos_idx": 100425.55,
+  "quant": 100518.08,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792687504,
+  "equity": 97994.44,
+  "benchmark": 97764.48,
+  "core": 38872.77,
+  "active": 59121.67,
+  "lab": 98176.16,
+  "kronos": 98328.41,
+  "lit": 100000,
+  "kronos_idx": 99965.71,
+  "quant": 100564.14,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792690293,
+  "equity": 97997.37,
+  "benchmark": 97767.03,
+  "core": 38875.7,
+  "active": 59121.67,
+  "lab": 98198.73,
+  "kronos": 98367.93,
+  "lit": 100000,
+  "kronos_idx": 100524.79,
+  "quant": 100590.49,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792694071,
+  "equity": 97930.28,
+  "benchmark": 97597.43,
+  "core": 38808.61,
+  "active": 59121.67,
+  "lab": 98082.66,
+  "kronos": 98255.84,
+  "lit": 100000,
+  "kronos_idx": 100153.98,
+  "quant": 100607.02,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792697656,
+  "equity": 97952.13,
+  "benchmark": 97651.24,
+  "core": 38830.46,
+  "active": 59121.67,
+  "lab": 98086.11,
+  "kronos": 98100.97,
+  "lit": 100000,
+  "kronos_idx": 100360.79,
+  "quant": 100608.28,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792701084,
+  "equity": 97923.85,
+  "benchmark": 97581.75,
+  "core": 38802.18,
+  "active": 59121.67,
+  "lab": 98091.58,
+  "kronos": 98183.17,
+  "lit": 100000,
+  "kronos_idx": 99789.41,
+  "quant": 100596.3,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792704680,
+  "equity": 97913.46,
+  "benchmark": 97556.67,
+  "core": 38791.79,
+  "active": 59121.67,
+  "lab": 98094.17,
+  "kronos": 98194.95,
+  "lit": 100000,
+  "kronos_idx": 99790.81,
+  "quant": 100580.16,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792708218,
+  "equity": 97915.5,
+  "benchmark": 97562.15,
+  "core": 38793.83,
+  "active": 59121.67,
+  "lab": 98085.54,
+  "kronos": 98223.49,
+  "lit": 100000,
+  "kronos_idx": 99306.05,
+  "quant": 100575.64,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792711802,
+  "equity": 97922.25,
+  "benchmark": 97578.18,
+  "core": 38800.58,
+  "active": 59121.67,
+  "lab": 98083.52,
+  "kronos": 98200.54,
+  "lit": 100000,
+  "kronos_idx": 99225.63,
+  "quant": 100587.63,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792716160,
+  "equity": 97904.52,
+  "benchmark": 97534.68,
+  "core": 38782.85,
+  "active": 59121.67,
+  "lab": 98148.03,
+  "kronos": 98150.51,
+  "lit": 100000,
+  "kronos_idx": 99387.91,
+  "quant": 100537.47,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792719574,
+  "equity": 97937.92,
+  "benchmark": 97613.91,
+  "core": 38816.25,
+  "active": 59121.67,
+  "lab": 98117.65,
+  "kronos": 97984.36,
+  "lit": 100000,
+  "kronos_idx": 99466.25,
+  "quant": 100590.63,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792722736,
+  "equity": 97983.21,
+  "benchmark": 97725.65,
+  "core": 38861.54,
+  "active": 59121.67,
+  "lab": 98106.71,
+  "kronos": 97865.28,
+  "lit": 100000,
+  "kronos_idx": 99634.24,
+  "quant": 100636.67,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792726391,
+  "equity": 97977.25,
+  "benchmark": 97711.54,
+  "core": 38855.59,
+  "active": 59121.67,
+  "lab": 98095.04,
+  "kronos": 97904.71,
+  "lit": 100000,
+  "kronos_idx": 99432.68,
+  "quant": 100629.9,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792729958,
+  "equity": 97916.1,
+  "benchmark": 97558.65,
+  "core": 38794.43,
+  "active": 59121.67,
+  "lab": 98087.97,
+  "kronos": 97942.31,
+  "lit": 100000,
+  "kronos_idx": 99472.21,
+  "quant": 100603.45,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792733503,
+  "equity": 97991.95,
+  "benchmark": 97746.2,
+  "core": 38870.28,
+  "active": 59121.67,
+  "lab": 98117.65,
+  "kronos": 97794.35,
+  "lit": 100000,
+  "kronos_idx": 99570.43,
+  "quant": 100633.47,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792737531,
+  "equity": 98031.55,
+  "benchmark": 97842.44,
+  "core": 38909.88,
+  "active": 59121.67,
+  "lab": 98080.61,
+  "kronos": 97729.35,
+  "lit": 100000,
+  "kronos_idx": 99435.25,
+  "quant": 100684.44,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792741385,
+  "equity": 98015.42,
+  "benchmark": 97803.97,
+  "core": 38893.75,
+  "active": 59121.67,
+  "lab": 98100.16,
+  "kronos": 97697.69,
+  "lit": 100000,
+  "kronos_idx": 100043.36,
+  "quant": 100669.89,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792744510,
+  "equity": 98003.03,
+  "benchmark": 97773.82,
+  "core": 38881.36,
+  "active": 59121.67,
+  "lab": 98070.47,
+  "kronos": 97800.76,
+  "lit": 100000,
+  "kronos_idx": 99816.75,
+  "quant": 100667.64,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792748045,
+  "equity": 98052.16,
+  "benchmark": 97895.7,
+  "core": 38930.49,
+  "active": 59121.67,
+  "lab": 98038.28,
+  "kronos": 97529.63,
+  "lit": 100000,
+  "kronos_idx": 100625.48,
+  "quant": 100713.15,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792751544,
+  "equity": 97999.73,
+  "benchmark": 97755.66,
+  "core": 38878.06,
+  "active": 59121.67,
+  "lab": 98031.75,
+  "kronos": 97865.29,
+  "lit": 100000,
+  "kronos_idx": 100827.99,
+  "quant": 100771.14,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792755179,
+  "equity": 98062.54,
+  "benchmark": 97916.84,
+  "core": 38940.87,
+  "active": 59121.67,
+  "lab": 98048.6,
+  "kronos": 97400.58,
+  "lit": 100000,
+  "kronos_idx": 101126.34,
+  "quant": 100727.09,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792758985,
+  "equity": 98050.41,
+  "benchmark": 97883.26,
+  "core": 38928.74,
+  "active": 59121.67,
+  "lab": 98093.93,
+  "kronos": 97550.14,
+  "lit": 100000,
+  "kronos_idx": 101182.37,
+  "quant": 100730.57,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792762818,
+  "equity": 98070.45,
+  "benchmark": 97934.52,
+  "core": 38948.78,
+  "active": 59121.67,
+  "lab": 98064.81,
+  "kronos": 97010.18,
+  "lit": 100000,
+  "kronos_idx": 101476.83,
+  "quant": 100738.51,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792766260,
+  "equity": 97999.54,
+  "benchmark": 97750.21,
+  "core": 38877.87,
+  "active": 59121.67,
+  "lab": 97982.43,
+  "kronos": 96916.11,
+  "lit": 100000,
+  "kronos_idx": 100480.79,
+  "quant": 100828.3,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792769694,
+  "equity": 98037.99,
+  "benchmark": 97849.26,
+  "core": 38916.32,
+  "active": 59121.67,
+  "lab": 97893.78,
+  "kronos": 96898.22,
+  "lit": 100000,
+  "kronos_idx": 102024.22,
+  "quant": 100819.56,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792773367,
+  "equity": 98124.5,
+  "benchmark": 98056.86,
+  "core": 39002.83,
+  "active": 59121.67,
+  "lab": 97968.77,
+  "kronos": 96746.44,
+  "lit": 100000,
+  "kronos_idx": 102012.49,
+  "quant": 100914.44,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792776669,
+  "equity": 98032.49,
+  "benchmark": 97824.18,
+  "core": 38910.82,
+  "active": 59121.67,
+  "lab": 98003.31,
+  "kronos": 97187.26,
+  "lit": 100000,
+  "kronos_idx": 101588.25,
+  "quant": 100904.74,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792780508,
+  "equity": 98052.6,
+  "benchmark": 97873.23,
+  "core": 38930.93,
+  "active": 59121.67,
+  "lab": 97933.69,
+  "kronos": 97057.0,
+  "lit": 100000,
+  "kronos_idx": 101787.4,
+  "quant": 100962.5,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792784020,
+  "equity": 98051.08,
+  "benchmark": 97868.17,
+  "core": 38929.41,
+  "active": 59121.67,
+  "lab": 97930.84,
+  "kronos": 96977.9,
+  "lit": 100000,
+  "kronos_idx": 101703.68,
+  "quant": 100979.8,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792787454,
+  "equity": 98034.67,
+  "benchmark": 97828.85,
+  "core": 38913.0,
+  "active": 59121.67,
+  "lab": 97937.4,
+  "kronos": 96960.44,
+  "lit": 100000,
+  "kronos_idx": 101588.4,
+  "quant": 100955.86,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792791078,
+  "equity": 98026.79,
+  "benchmark": 97807.52,
+  "core": 38905.12,
+  "active": 59121.67,
+  "lab": 97929.42,
+  "kronos": 96913.57,
+  "lit": 100000,
+  "kronos_idx": 101688.0,
+  "quant": 100974.54,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792794590,
+  "equity": 98026.79,
+  "benchmark": 97807.52,
+  "core": 38905.12,
+  "active": 59121.67,
+  "lab": 97929.42,
+  "kronos": 96913.57,
+  "lit": 100000,
+  "kronos_idx": 101688.0,
+  "quant": 100974.54,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792798091,
+  "equity": 98026.79,
+  "benchmark": 97807.52,
+  "core": 38905.12,
+  "active": 59121.67,
+  "lab": 97929.42,
+  "kronos": 96913.57,
+  "lit": 100000,
+  "kronos_idx": 101688.0,
+  "quant": 100974.54,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792975839,
+  "equity": 97766.35,
+  "benchmark": 97161.15,
+  "core": 38644.68,
+  "active": 59121.67,
+  "lab": 97769.9,
+  "kronos": 97568.02,
+  "lit": 100000,
+  "kronos_idx": 101646.27,
+  "quant": 100894.74,
+  "active_net": 59121.67,
+  "open": [
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1792994381,
+  "equity": 97747.31,
+  "benchmark": 97117.14,
+  "core": 38625.64,
+  "active": 59121.67,
+  "lab": 97769.9,
+  "kronos": 97784.46,
+  "lit": 100000,
+  "kronos_idx": 102284.65,
+  "quant": 100854.17,
+  "active_net": 59121.67,
+  "open": [
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793018840,
+  "equity": 97771.63,
+  "benchmark": 97171.74,
+  "core": 38649.96,
+  "active": 59121.67,
+  "lab": 97769.9,
+  "kronos": 98284.13,
+  "lit": 100143.74,
+  "kronos_idx": 102421.51,
+  "quant": 100848.07,
+  "active_net": 59121.67,
+  "open": [
+   "kronos",
+   "lit",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793041820,
+  "equity": 97866.26,
+  "benchmark": 97398.76,
+  "core": 38744.6,
+  "active": 59121.67,
+  "lab": 97769.9,
+  "kronos": 98300.85,
+  "lit": 100426.61,
+  "kronos_idx": 103031.36,
+  "quant": 100906.71,
+  "active_net": 59121.67,
+  "open": [
+   "kronos",
+   "lit",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793058332,
+  "equity": 97829.92,
+  "benchmark": 97312.96,
+  "core": 38708.25,
+  "active": 59121.67,
+  "lab": 97769.9,
+  "kronos": 98443.69,
+  "lit": 100387.29,
+  "kronos_idx": 103028.84,
+  "quant": 100845.1,
+  "active_net": 59121.67,
+  "open": [
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793076598,
+  "equity": 97779.07,
+  "benchmark": 97189.38,
+  "core": 38657.4,
+  "active": 59121.67,
+  "lab": 97769.9,
+  "kronos": 98452.24,
+  "lit": 100387.29,
+  "kronos_idx": 103580.96,
+  "quant": 100795.2,
+  "active_net": 59121.67,
+  "open": [
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793096604,
+  "equity": 97938.16,
+  "benchmark": 97581.85,
+  "core": 38816.5,
+  "active": 59121.67,
+  "lab": 97769.9,
+  "kronos": 98242.99,
+  "lit": 100387.29,
+  "kronos_idx": 103948.81,
+  "quant": 100885.04,
+  "active_net": 59121.67,
+  "open": [
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793118360,
+  "equity": 97854.86,
+  "benchmark": 97383.4,
+  "core": 38733.19,
+  "active": 59121.67,
+  "lab": 97769.9,
+  "kronos": 98272.72,
+  "lit": 100387.29,
+  "kronos_idx": 102403.37,
+  "quant": 100770.51,
+  "active_net": 59121.67,
+  "open": [
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793135595,
+  "equity": 97931.83,
+  "benchmark": 97577.16,
+  "core": 38810.17,
+  "active": 59121.67,
+  "lab": 97769.9,
+  "kronos": 98338.04,
+  "lit": 100387.29,
+  "kronos_idx": 102391.59,
+  "quant": 100797.86,
+  "active_net": 59121.67,
+  "open": [
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793149805,
+  "equity": 97967.3,
+  "benchmark": 97664.55,
+  "core": 38845.63,
+  "active": 59121.67,
+  "lab": 97769.9,
+  "kronos": 98313.34,
+  "lit": 100387.29,
+  "kronos_idx": 102412.63,
+  "quant": 100804.68,
+  "active_net": 59121.67,
+  "open": [
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793175460,
+  "equity": 98018.89,
+  "benchmark": 97787.75,
+  "core": 38897.22,
+  "active": 59121.67,
+  "lab": 97769.9,
+  "kronos": 97919.61,
+  "lit": 100387.29,
+  "kronos_idx": 101784.79,
+  "quant": 100891.81,
+  "active_net": 59121.67,
+  "open": [
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793202943,
+  "equity": 97836.31,
+  "benchmark": 97306.54,
+  "core": 38714.64,
+  "active": 59121.67,
+  "lab": 97769.9,
+  "kronos": 98850.8,
+  "lit": 100387.29,
+  "kronos_idx": 103440.2,
+  "quant": 101074.3,
+  "active_net": 59121.67,
+  "open": [
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793221059,
+  "equity": 97710.82,
+  "benchmark": 96994.72,
+  "core": 38589.15,
+  "active": 59121.67,
+  "lab": 97769.9,
+  "kronos": 99716.77,
+  "lit": 100387.29,
+  "kronos_idx": 103698.5,
+  "quant": 101020.45,
+  "active_net": 59121.67,
+  "open": [
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793234847,
+  "equity": 97703.16,
+  "benchmark": 96975.99,
+  "core": 38581.49,
+  "active": 59121.67,
+  "lab": 97757.68,
+  "kronos": 99800.07,
+  "lit": 100387.29,
+  "kronos_idx": 103353.69,
+  "quant": 101017.31,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793257056,
+  "equity": 97575.41,
+  "benchmark": 96659.07,
+  "core": 38453.74,
+  "active": 59121.67,
+  "lab": 97576.88,
+  "kronos": 99685.52,
+  "lit": 100387.29,
+  "kronos_idx": 103315.31,
+  "quant": 100918.4,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793282869,
+  "equity": 97134.19,
+  "benchmark": 95546.72,
+  "core": 38012.52,
+  "active": 59121.67,
+  "lab": 97249.28,
+  "kronos": 100021.64,
+  "lit": 100387.29,
+  "kronos_idx": 102662.93,
+  "quant": 100892.61,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793304731,
+  "equity": 97322.99,
+  "benchmark": 96013.71,
+  "core": 38201.32,
+  "active": 59121.67,
+  "lab": 97310.87,
+  "kronos": 100517.71,
+  "lit": 100387.29,
+  "kronos_idx": 101678.8,
+  "quant": 101036.36,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793321298,
+  "equity": 97225.57,
+  "benchmark": 95770.23,
+  "core": 38103.9,
+  "active": 59121.67,
+  "lab": 97189.71,
+  "kronos": 100330.15,
+  "lit": 100387.29,
+  "kronos_idx": 101678.8,
+  "quant": 101026.59,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793343578,
+  "equity": 97101.86,
+  "benchmark": 95458.34,
+  "core": 37980.19,
+  "active": 59121.67,
+  "lab": 97080.51,
+  "kronos": 99835.8,
+  "lit": 100387.29,
+  "kronos_idx": 101678.8,
+  "quant": 101030.69,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793368765,
+  "equity": 97033.78,
+  "benchmark": 95282.0,
+  "core": 37912.11,
+  "active": 59121.67,
+  "lab": 97022.86,
+  "kronos": 99508.94,
+  "lit": 100387.29,
+  "kronos_idx": 101675.45,
+  "quant": 101089.12,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793387405,
+  "equity": 96945.87,
+  "benchmark": 95060.72,
+  "core": 37824.2,
+  "active": 59121.67,
+  "lab": 96799.51,
+  "kronos": 99036.89,
+  "lit": 100387.29,
+  "kronos_idx": 100675.58,
+  "quant": 101201.25,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793403469,
+  "equity": 96861.75,
+  "benchmark": 94858.07,
+  "core": 37740.08,
+  "active": 59121.67,
+  "lab": 96981.08,
+  "kronos": 99043.84,
+  "lit": 100387.29,
+  "kronos_idx": 110106.62,
+  "quant": 101077.14,
+  "active_net": 59121.67,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793598546,
+  "equity": 96804.52,
+  "benchmark": 94733.86,
+  "core": 38695.14,
+  "active": 58109.38,
+  "lab": 97015.38,
+  "kronos": 99892.57,
+  "lit": 100387.29,
+  "kronos_idx": 110106.62,
+  "quant": 100858.09,
+  "active_net": 59101.9,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793633699,
+  "equity": 96745.61,
+  "benchmark": 94488.16,
+  "core": 38636.23,
+  "active": 58109.38,
+  "lab": 97087.48,
+  "kronos": 99719.08,
+  "lit": 100279.85,
+  "kronos_idx": 110085.73,
+  "quant": 100562.13,
+  "active_net": 59101.9,
+  "open": [
+   "lab",
+   "lit",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793661948,
+  "equity": 96482.78,
+  "benchmark": 93833.97,
+  "core": 38373.4,
+  "active": 58109.38,
+  "lab": 97053.92,
+  "kronos": 99719.08,
+  "lit": 99890.87,
+  "kronos_idx": 111209.88,
+  "quant": 100585.78,
+  "active_net": 59101.9,
+  "open": [
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793687445,
+  "equity": 96343.78,
+  "benchmark": 93577.56,
+  "core": 38240.4,
+  "active": 58103.38,
+  "lab": 96639.25,
+  "kronos": 99694.15,
+  "lit": 99890.87,
+  "kronos_idx": 110356.24,
+  "quant": 100613.63,
+  "active_net": 59095.9,
+  "open": [
+   "equity",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793717996,
+  "equity": 96101.8,
+  "benchmark": 92810.96,
+  "core": 37954.72,
+  "active": 58147.08,
+  "lab": 96639.25,
+  "kronos": 99205.78,
+  "lit": 99890.87,
+  "kronos_idx": 111013.8,
+  "quant": 100590.78,
+  "active_net": 59139.6,
+  "open": [
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793739269,
+  "equity": 96153.89,
+  "benchmark": 92960.52,
+  "core": 38006.81,
+  "active": 58147.08,
+  "lab": 96639.25,
+  "kronos": 99205.78,
+  "lit": 99890.87,
+  "kronos_idx": 112022.03,
+  "quant": 100748.47,
+  "active_net": 59139.6,
+  "open": [
+   "quant"
+  ]
+ },
+ {
+  "time": 1793754788,
+  "equity": 96105.18,
+  "benchmark": 92850.48,
+  "core": 37958.1,
+  "active": 58147.08,
+  "lab": 96639.25,
+  "kronos": 99205.78,
+  "lit": 99890.87,
+  "kronos_idx": 112003.14,
+  "quant": 100755.49,
+  "active_net": 59139.6,
+  "open": [
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793782718,
+  "equity": 96298.79,
+  "benchmark": 93234.66,
+  "core": 38151.71,
+  "active": 58147.08,
+  "lab": 96639.25,
+  "kronos": 99205.78,
+  "lit": 99890.87,
+  "kronos_idx": 112144.64,
+  "quant": 100547.92,
+  "active_net": 59139.6,
+  "open": [
+   "quant"
+  ]
+ },
+ {
+  "time": 1793811879,
+  "equity": 95800.94,
+  "benchmark": 91747.72,
+  "core": 37653.86,
+  "active": 58147.08,
+  "lab": 96639.25,
+  "kronos": 99180.98,
+  "lit": 99890.87,
+  "kronos_idx": 112144.64,
+  "quant": 99757.18,
+  "active_net": 59139.6,
+  "open": [
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793831574,
+  "equity": 95725.11,
+  "benchmark": 91564.32,
+  "core": 37578.03,
+  "active": 58147.08,
+  "lab": 96639.25,
+  "kronos": 99178.48,
+  "lit": 99890.87,
+  "kronos_idx": 112137.16,
+  "quant": 99688.35,
+  "active_net": 59139.6,
+  "open": [
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793849127,
+  "equity": 95790.98,
+  "benchmark": 91676.78,
+  "core": 37643.9,
+  "active": 58147.08,
+  "lab": 96629.9,
+  "kronos": 98699.27,
+  "lit": 99890.87,
+  "kronos_idx": 111900.36,
+  "quant": 99483.05,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793880582,
+  "equity": 95885.78,
+  "benchmark": 91970.19,
+  "core": 37738.7,
+  "active": 58147.08,
+  "lab": 97164.48,
+  "kronos": 100089.64,
+  "lit": 99890.87,
+  "kronos_idx": 111083.81,
+  "quant": 99716.77,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793910968,
+  "equity": 95763.11,
+  "benchmark": 91729.33,
+  "core": 37616.03,
+  "active": 58147.08,
+  "lab": 97500.24,
+  "kronos": 100805.01,
+  "lit": 99890.87,
+  "kronos_idx": 114049.25,
+  "quant": 100005.89,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793928532,
+  "equity": 95801.56,
+  "benchmark": 91854.59,
+  "core": 37654.48,
+  "active": 58147.08,
+  "lab": 97652.48,
+  "kronos": 100982.65,
+  "lit": 99890.87,
+  "kronos_idx": 113321.96,
+  "quant": 100070.35,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793956543,
+  "equity": 95818.75,
+  "benchmark": 91837.88,
+  "core": 37671.67,
+  "active": 58147.08,
+  "lab": 97440.51,
+  "kronos": 100866.17,
+  "lit": 99890.87,
+  "kronos_idx": 113314.98,
+  "quant": 100003.37,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1793985831,
+  "equity": 95902.49,
+  "benchmark": 92058.14,
+  "core": 37755.41,
+  "active": 58147.08,
+  "lab": 97473.68,
+  "kronos": 100500.18,
+  "lit": 99890.87,
+  "kronos_idx": 114327.51,
+  "quant": 100040.37,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794006000,
+  "equity": 96000.4,
+  "benchmark": 92301.19,
+  "core": 37853.31,
+  "active": 58147.08,
+  "lab": 97542.13,
+  "kronos": 100561.38,
+  "lit": 99890.87,
+  "kronos_idx": 114319.11,
+  "quant": 99997.44,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794019268,
+  "equity": 95718.29,
+  "benchmark": 91613.32,
+  "core": 37571.21,
+  "active": 58147.08,
+  "lab": 97395.9,
+  "kronos": 100371.96,
+  "lit": 99890.87,
+  "kronos_idx": 114319.15,
+  "quant": 99997.44,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794204051,
+  "equity": 96026.92,
+  "benchmark": 92318.01,
+  "core": 37879.84,
+  "active": 58147.08,
+  "lab": 97436.84,
+  "kronos": 100551.9,
+  "lit": 99890.87,
+  "kronos_idx": 114946.9,
+  "quant": 99961.95,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794240028,
+  "equity": 95865.77,
+  "benchmark": 91835.28,
+  "core": 37718.69,
+  "active": 58147.08,
+  "lab": 96940.87,
+  "kronos": 101287.29,
+  "lit": 99890.87,
+  "kronos_idx": 115478.65,
+  "quant": 99866.64,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794269324,
+  "equity": 95619.26,
+  "benchmark": 91139.95,
+  "core": 37472.18,
+  "active": 58147.08,
+  "lab": 96459.13,
+  "kronos": 101217.97,
+  "lit": 99890.87,
+  "kronos_idx": 115478.65,
+  "quant": 99750.44,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794298621,
+  "equity": 95452.08,
+  "benchmark": 90700.42,
+  "core": 37305.0,
+  "active": 58147.08,
+  "lab": 96175.72,
+  "kronos": 100294.58,
+  "lit": 99890.87,
+  "kronos_idx": 115462.0,
+  "quant": 99632.13,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794329929,
+  "equity": 95525.13,
+  "benchmark": 90923.97,
+  "core": 37378.05,
+  "active": 58147.08,
+  "lab": 96598.66,
+  "kronos": 100537.74,
+  "lit": 99880.08,
+  "kronos_idx": 114328.62,
+  "quant": 100025.95,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "lit",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794349051,
+  "equity": 95604.18,
+  "benchmark": 91089.55,
+  "core": 37457.09,
+  "active": 58147.08,
+  "lab": 96559.65,
+  "kronos": 100554.17,
+  "lit": 99780.34,
+  "kronos_idx": 114328.62,
+  "quant": 99844.16,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794364918,
+  "equity": 95713.04,
+  "benchmark": 91336.92,
+  "core": 37565.96,
+  "active": 58147.08,
+  "lab": 96585.07,
+  "kronos": 100455.02,
+  "lit": 99780.34,
+  "kronos_idx": 114318.55,
+  "quant": 99807.07,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794393744,
+  "equity": 95926.13,
+  "benchmark": 91844.81,
+  "core": 37779.05,
+  "active": 58147.08,
+  "lab": 96805.63,
+  "kronos": 100194.68,
+  "lit": 99780.34,
+  "kronos_idx": 114809.38,
+  "quant": 99904.16,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794422162,
+  "equity": 95962.36,
+  "benchmark": 91995.57,
+  "core": 37815.28,
+  "active": 58147.08,
+  "lab": 96843.87,
+  "kronos": 101102.67,
+  "lit": 99780.34,
+  "kronos_idx": 115352.48,
+  "quant": 99876.66,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794446887,
+  "equity": 95907.36,
+  "benchmark": 91821.29,
+  "core": 37760.28,
+  "active": 58147.08,
+  "lab": 96577.14,
+  "kronos": 101127.82,
+  "lit": 99780.34,
+  "kronos_idx": 115352.48,
+  "quant": 99699.13,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794476539,
+  "equity": 95874.79,
+  "benchmark": 91769.51,
+  "core": 37727.71,
+  "active": 58147.08,
+  "lab": 96661.95,
+  "kronos": 101191.01,
+  "lit": 99780.34,
+  "kronos_idx": 115325.48,
+  "quant": 99849.66,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794506924,
+  "equity": 96144.88,
+  "benchmark": 92552.67,
+  "core": 37997.8,
+  "active": 58147.08,
+  "lab": 97227.15,
+  "kronos": 102212.65,
+  "lit": 99780.34,
+  "kronos_idx": 113952.85,
+  "quant": 100092.38,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794528458,
+  "equity": 96178.9,
+  "benchmark": 92663.17,
+  "core": 38031.82,
+  "active": 58147.08,
+  "lab": 97360.69,
+  "kronos": 102784.22,
+  "lit": 99780.34,
+  "kronos_idx": 113012.66,
+  "quant": 100146.91,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794551557,
+  "equity": 96184.57,
+  "benchmark": 92666.63,
+  "core": 38037.49,
+  "active": 58147.08,
+  "lab": 97114.11,
+  "kronos": 103233.22,
+  "lit": 99780.34,
+  "kronos_idx": 111268.97,
+  "quant": 99955.03,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794583066,
+  "equity": 96258.5,
+  "benchmark": 92886.57,
+  "core": 38111.42,
+  "active": 58147.08,
+  "lab": 97146.67,
+  "kronos": 103137.06,
+  "lit": 99780.34,
+  "kronos_idx": 112013.23,
+  "quant": 99923.17,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794606917,
+  "equity": 96014.78,
+  "benchmark": 92316.15,
+  "core": 37867.7,
+  "active": 58147.08,
+  "lab": 97038.97,
+  "kronos": 103073.49,
+  "lit": 99780.34,
+  "kronos_idx": 111806.03,
+  "quant": 100015.61,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794622497,
+  "equity": 95968.63,
+  "benchmark": 92194.47,
+  "core": 37821.55,
+  "active": 58147.08,
+  "lab": 96962.94,
+  "kronos": 103073.61,
+  "lit": 99780.34,
+  "kronos_idx": 111806.03,
+  "quant": 99983.56,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794809359,
+  "equity": 95610.51,
+  "benchmark": 91385.51,
+  "core": 37463.43,
+  "active": 58147.08,
+  "lab": 96618.62,
+  "kronos": 102856.3,
+  "lit": 99780.34,
+  "kronos_idx": 111806.03,
+  "quant": 100072.45,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794848184,
+  "equity": 95665.4,
+  "benchmark": 91455.17,
+  "core": 37518.32,
+  "active": 58147.08,
+  "lab": 96253.56,
+  "kronos": 102955.97,
+  "lit": 99780.34,
+  "kronos_idx": 111806.03,
+  "quant": 99817.17,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794876284,
+  "equity": 95492.54,
+  "benchmark": 90980.24,
+  "core": 37345.46,
+  "active": 58147.08,
+  "lab": 95926.88,
+  "kronos": 102866.73,
+  "lit": 99780.34,
+  "kronos_idx": 111806.03,
+  "quant": 99669.55,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794906144,
+  "equity": 95549.82,
+  "benchmark": 91103.88,
+  "core": 37402.74,
+  "active": 58147.08,
+  "lab": 95931.88,
+  "kronos": 103089.06,
+  "lit": 99780.34,
+  "kronos_idx": 111806.03,
+  "quant": 99607.04,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794939966,
+  "equity": 95689.19,
+  "benchmark": 91466.87,
+  "core": 37542.11,
+  "active": 58147.08,
+  "lab": 96125.74,
+  "kronos": 103089.06,
+  "lit": 99780.34,
+  "kronos_idx": 111797.56,
+  "quant": 99733.02,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794965658,
+  "equity": 95581.25,
+  "benchmark": 91217.55,
+  "core": 37434.16,
+  "active": 58147.08,
+  "lab": 96046.65,
+  "kronos": 103089.06,
+  "lit": 99780.34,
+  "kronos_idx": 111710.48,
+  "quant": 99774.04,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1794996061,
+  "equity": 95249.74,
+  "benchmark": 90396.72,
+  "core": 37102.66,
+  "active": 58147.08,
+  "lab": 95838.48,
+  "kronos": 103076.18,
+  "lit": 99780.34,
+  "kronos_idx": 112074.67,
+  "quant": 99789.14,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1795027663,
+  "equity": 95091.32,
+  "benchmark": 89961.07,
+  "core": 36944.24,
+  "active": 58147.08,
+  "lab": 95642.53,
+  "kronos": 102717.44,
+  "lit": 99780.34,
+  "kronos_idx": 110679.86,
+  "quant": 99640.07,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1795050283,
+  "equity": 95235.44,
+  "benchmark": 90292.16,
+  "core": 37088.36,
+  "active": 58147.08,
+  "lab": 95662.52,
+  "kronos": 103063.34,
+  "lit": 99780.34,
+  "kronos_idx": 110799.61,
+  "quant": 99642.39,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1795077639,
+  "equity": 95154.33,
+  "benchmark": 90131.64,
+  "core": 37007.25,
+  "active": 58147.08,
+  "lab": 95656.48,
+  "kronos": 101983.49,
+  "lit": 99780.34,
+  "kronos_idx": 111275.09,
+  "quant": 99710.52,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1795111835,
+  "equity": 95390.16,
+  "benchmark": 90759.08,
+  "core": 37243.08,
+  "active": 58147.08,
+  "lab": 95898.74,
+  "kronos": 101803.0,
+  "lit": 99780.34,
+  "kronos_idx": 109638.19,
+  "quant": 99810.32,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1795137080,
+  "equity": 94965.15,
+  "benchmark": 89764.41,
+  "core": 36818.07,
+  "active": 58147.08,
+  "lab": 95583.74,
+  "kronos": 101131.43,
+  "lit": 99780.34,
+  "kronos_idx": 106474.98,
+  "quant": 99929.38,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1795168604,
+  "equity": 94573.27,
+  "benchmark": 88783.78,
+  "core": 36426.19,
+  "active": 58147.08,
+  "lab": 94907.64,
+  "kronos": 99807.46,
+  "lit": 99780.34,
+  "kronos_idx": 105821.03,
+  "quant": 99895.91,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1795199463,
+  "equity": 94754.76,
+  "benchmark": 89302.06,
+  "core": 36607.68,
+  "active": 58147.08,
+  "lab": 95590.65,
+  "kronos": 100116.51,
+  "lit": 99780.34,
+  "kronos_idx": 102939.83,
+  "quant": 100105.68,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1795221957,
+  "equity": 94957.0,
+  "benchmark": 89776.66,
+  "core": 36809.92,
+  "active": 58147.08,
+  "lab": 96154.23,
+  "kronos": 100203.97,
+  "lit": 99780.34,
+  "kronos_idx": 102927.85,
+  "quant": 100160.46,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1795418479,
+  "equity": 94763.8,
+  "benchmark": 89290.72,
+  "core": 36616.72,
+  "active": 58147.08,
+  "lab": 95206.3,
+  "kronos": 101250.66,
+  "lit": 99780.34,
+  "kronos_idx": 105251.01,
+  "quant": 99893.92,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1795464281,
+  "equity": 94797.34,
+  "benchmark": 89290.84,
+  "core": 36650.26,
+  "active": 58147.08,
+  "lab": 94495.28,
+  "kronos": 101238.0,
+  "lit": 99780.34,
+  "kronos_idx": 107875.12,
+  "quant": 99646.05,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1795495386,
+  "equity": 94648.83,
+  "benchmark": 88930.37,
+  "core": 36501.75,
+  "active": 58147.08,
+  "lab": 94436.1,
+  "kronos": 101122.58,
+  "lit": 99780.34,
+  "kronos_idx": 107875.12,
+  "quant": 99633.31,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1795535005,
+  "equity": 94541.09,
+  "benchmark": 88708.78,
+  "core": 36394.01,
+  "active": 58147.08,
+  "lab": 94546.92,
+  "kronos": 101628.99,
+  "lit": 99780.34,
+  "kronos_idx": 107875.12,
+  "quant": 99708.54,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1795566837,
+  "equity": 94507.47,
+  "benchmark": 88664.51,
+  "core": 36360.39,
+  "active": 58147.08,
+  "lab": 94785.37,
+  "kronos": 101707.63,
+  "lit": 99780.34,
+  "kronos_idx": 107875.12,
+  "quant": 99854.58,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1795599927,
+  "equity": 94289.91,
+  "benchmark": 88174.21,
+  "core": 36142.83,
+  "active": 58147.08,
+  "lab": 94883.33,
+  "kronos": 101006.45,
+  "lit": 99780.34,
+  "kronos_idx": 107873.41,
+  "quant": 99959.24,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1795636380,
+  "equity": 94684.43,
+  "benchmark": 89160.84,
+  "core": 36537.35,
+  "active": 58147.08,
+  "lab": 95145.75,
+  "kronos": 101148.48,
+  "lit": 99780.34,
+  "kronos_idx": 107117.98,
+  "quant": 99839.72,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1795661119,
+  "equity": 94992.51,
+  "benchmark": 89889.21,
+  "core": 36845.43,
+  "active": 58147.08,
+  "lab": 95291.02,
+  "kronos": 101124.57,
+  "lit": 99780.34,
+  "kronos_idx": 107117.98,
+  "quant": 99853.79,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1795695198,
+  "equity": 95001.2,
+  "benchmark": 89921.21,
+  "core": 36854.12,
+  "active": 58147.08,
+  "lab": 95368.38,
+  "kronos": 101081.04,
+  "lit": 99780.34,
+  "kronos_idx": 107117.98,
+  "quant": 99890.93,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1795731271,
+  "equity": 94995.88,
+  "benchmark": 89908.25,
+  "core": 36848.8,
+  "active": 58147.08,
+  "lab": 95364.23,
+  "kronos": 101077.4,
+  "lit": 99780.34,
+  "kronos_idx": 107117.98,
+  "quant": 99890.93,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1795755330,
+  "equity": 94965.92,
+  "benchmark": 89835.19,
+  "core": 36818.84,
+  "active": 58147.08,
+  "lab": 95340.88,
+  "kronos": 101056.91,
+  "lit": 99780.34,
+  "kronos_idx": 107117.98,
+  "quant": 99890.93,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1795791280,
+  "equity": 95269.66,
+  "benchmark": 90565.54,
+  "core": 37122.58,
+  "active": 58147.08,
+  "lab": 94823.88,
+  "kronos": 100796.22,
+  "lit": 99780.34,
+  "kronos_idx": 107117.98,
+  "quant": 99649.85,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1795821741,
+  "equity": 95224.6,
+  "benchmark": 90423.05,
+  "core": 37077.52,
+  "active": 58147.08,
+  "lab": 94642.26,
+  "kronos": 100213.97,
+  "lit": 99780.34,
+  "kronos_idx": 107117.98,
+  "quant": 99490.83,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1796025316,
+  "equity": 95101.27,
+  "benchmark": 90117.77,
+  "core": 36954.19,
+  "active": 58147.08,
+  "lab": 94807.56,
+  "kronos": 100471.96,
+  "lit": 99780.34,
+  "kronos_idx": 107099.13,
+  "quant": 99722.29,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1796073208,
+  "equity": 94715.69,
+  "benchmark": 89208.17,
+  "core": 36568.61,
+  "active": 58147.08,
+  "lab": 94505.54,
+  "kronos": 100668.26,
+  "lit": 99290.2,
+  "kronos_idx": 105941.48,
+  "quant": 99732.98,
+  "active_net": 59139.6,
+  "open": [
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1796121664,
+  "equity": 94953.17,
+  "benchmark": 89778.94,
+  "core": 37956.17,
+  "active": 56997.0,
+  "lab": 94808.5,
+  "kronos": 100668.26,
+  "lit": 99290.2,
+  "kronos_idx": 106411.66,
+  "quant": 99818.4,
+  "active_net": 59117.94,
+  "open": [
+   "lab",
+   "quant"
+  ]
+ },
+ {
+  "time": 1796201186,
+  "equity": 95617.29,
+  "benchmark": 91419.65,
+  "core": 38620.29,
+  "active": 56997.0,
+  "lab": 96008.89,
+  "kronos": 100668.26,
+  "lit": 99215.75,
+  "kronos_idx": 106387.54,
+  "quant": 100103.67,
+  "active_net": 59117.94,
+  "open": [
+   "lab",
+   "lit",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1796296720,
+  "equity": 96052.47,
+  "benchmark": 92353.23,
+  "core": 39055.47,
+  "active": 56997.0,
+  "lab": 95594.31,
+  "kronos": 100668.26,
+  "lit": 99916.69,
+  "kronos_idx": 109010.7,
+  "quant": 99679.13,
+  "active_net": 59117.94,
+  "open": [
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1796370409,
+  "equity": 95627.38,
+  "benchmark": 91477.11,
+  "core": 38630.38,
+  "active": 56997.0,
+  "lab": 95675.61,
+  "kronos": 100655.68,
+  "lit": 99916.69,
+  "kronos_idx": 108737.98,
+  "quant": 99752.9,
+  "active_net": 59117.94,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1796403154,
+  "equity": 95791.41,
+  "benchmark": 91742.71,
+  "core": 38794.41,
+  "active": 56997.0,
+  "lab": 95260.01,
+  "kronos": 100306.11,
+  "lit": 99916.69,
+  "kronos_idx": 108737.98,
+  "quant": 99492.37,
+  "active_net": 59117.94,
+  "open": [
+   "lab",
+   "quant"
+  ]
+ },
+ {
+  "time": 1796428100,
+  "equity": 95830.73,
+  "benchmark": 91800.33,
+  "core": 38833.72,
+  "active": 56997.0,
+  "lab": 95171.18,
+  "kronos": 100306.11,
+  "lit": 99916.69,
+  "kronos_idx": 108737.98,
+  "quant": 99415.47,
+  "active_net": 59117.94,
+  "open": [
+   "lab",
+   "quant"
+  ]
+ },
+ {
+  "time": 1796629752,
+  "equity": 95750.6,
+  "benchmark": 91645.82,
+  "core": 38753.6,
+  "active": 56997.0,
+  "lab": 95259.76,
+  "kronos": 100281.03,
+  "lit": 99916.69,
+  "kronos_idx": 108737.98,
+  "quant": 99508.73,
+  "active_net": 59117.94,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1796679811,
+  "equity": 95473.51,
+  "benchmark": 90994.13,
+  "core": 38476.51,
+  "active": 56997.0,
+  "lab": 94641.13,
+  "kronos": 99816.89,
+  "lit": 99916.69,
+  "kronos_idx": 108737.98,
+  "quant": 99265.25,
+  "active_net": 59117.94,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1796715217,
+  "equity": 95615.31,
+  "benchmark": 91305.59,
+  "core": 38618.31,
+  "active": 56997.0,
+  "lab": 94685.41,
+  "kronos": 99845.92,
+  "lit": 99916.69,
+  "kronos_idx": 108737.98,
+  "quant": 99225.42,
+  "active_net": 59117.94,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1796760917,
+  "equity": 95447.03,
+  "benchmark": 90943.43,
+  "core": 38450.03,
+  "active": 56997.0,
+  "lab": 94820.76,
+  "kronos": 99819.6,
+  "lit": 99595.42,
+  "kronos_idx": 108737.98,
+  "quant": 99530.64,
+  "active_net": 59117.94,
+  "open": [
+   "lab",
+   "kronos",
+   "lit",
+   "quant"
+  ]
+ },
+ {
+  "time": 1796794363,
+  "equity": 95445.18,
+  "benchmark": 90941.22,
+  "core": 38448.18,
+  "active": 56997.0,
+  "lab": 94767.72,
+  "kronos": 99864.87,
+  "lit": 99643.05,
+  "kronos_idx": 108737.98,
+  "quant": 99579.33,
+  "active_net": 59117.94,
+  "open": [
+   "lab",
+   "quant"
+  ]
+ },
+ {
+  "time": 1796848574,
+  "equity": 95461.62,
+  "benchmark": 90978.61,
+  "core": 38464.62,
+  "active": 56997.0,
+  "lab": 95031.29,
+  "kronos": 99864.87,
+  "lit": 99643.05,
+  "kronos_idx": 108737.98,
+  "quant": 99590.83,
+  "active_net": 59117.94,
+  "open": [
+   "lab",
+   "quant"
+  ]
+ },
+ {
+  "time": 1796894626,
+  "equity": 95366.68,
+  "benchmark": 90770.01,
+  "core": 38372.18,
+  "active": 56994.5,
+  "lab": 94851.14,
+  "kronos": 99852.38,
+  "lit": 99643.05,
+  "kronos_idx": 108737.98,
+  "quant": 99547.88,
+  "active_net": 59115.44,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1796958954,
+  "equity": 95905.64,
+  "benchmark": 90702.76,
+  "core": 38287.8,
+  "active": 57617.83,
+  "lab": 96051.33,
+  "kronos": 99836.82,
+  "lit": 100403.41,
+  "kronos_idx": 108713.96,
+  "quant": 100380.02,
+  "active_net": 59738.77,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1797021722,
+  "equity": 95670.52,
+  "benchmark": 90036.92,
+  "core": 38052.69,
+  "active": 57617.83,
+  "lab": 95997.36,
+  "kronos": 99907.44,
+  "lit": 100403.41,
+  "kronos_idx": 112614.8,
+  "quant": 99921.38,
+  "active_net": 59738.77,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1797073095,
+  "equity": 95662.59,
+  "benchmark": 90019.36,
+  "core": 38044.75,
+  "active": 57617.83,
+  "lab": 95898.18,
+  "kronos": 100169.05,
+  "lit": 100403.41,
+  "kronos_idx": 112150.35,
+  "quant": 99929.33,
+  "active_net": 59738.77,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1797256232,
+  "equity": 95591.21,
+  "benchmark": 89873.62,
+  "core": 37973.38,
+  "active": 57617.83,
+  "lab": 95504.45,
+  "kronos": 100811.81,
+  "lit": 100403.41,
+  "kronos_idx": 113801.58,
+  "quant": 99910.6,
+  "active_net": 59738.77,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1797333626,
+  "equity": 95603.67,
+  "benchmark": 89925.5,
+  "core": 37985.84,
+  "active": 57617.83,
+  "lab": 95772.51,
+  "kronos": 99925.64,
+  "lit": 100403.41,
+  "kronos_idx": 113792.85,
+  "quant": 99952.18,
+  "active_net": 59738.77,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1797400321,
+  "equity": 95579.29,
+  "benchmark": 89858.09,
+  "core": 37961.46,
+  "active": 57617.83,
+  "lab": 95762.67,
+  "kronos": 99969.96,
+  "lit": 100403.41,
+  "kronos_idx": 112633.69,
+  "quant": 99963.47,
+  "active_net": 59738.77,
+  "open": [
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1797440518,
+  "equity": 95707.22,
+  "benchmark": 90229.93,
+  "core": 38089.39,
+  "active": 57617.83,
+  "lab": 95840.15,
+  "kronos": 99920.0,
+  "lit": 100483.26,
+  "kronos_idx": 110375.48,
+  "quant": 100358.97,
+  "active_net": 59738.77,
+  "open": [
+   "lab",
+   "kronos",
+   "lit",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1797463458,
+  "equity": 95917.71,
+  "benchmark": 90699.69,
+  "core": 38299.88,
+  "active": 57617.83,
+  "lab": 95888.7,
+  "kronos": 99258.91,
+  "lit": 99966.84,
+  "kronos_idx": 111672.8,
+  "quant": 100388.61,
+  "active_net": 59738.77,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1797485934,
+  "equity": 96144.3,
+  "benchmark": 91230.67,
+  "core": 38526.46,
+  "active": 57617.83,
+  "lab": 95895.04,
+  "kronos": 99373.08,
+  "lit": 99966.84,
+  "kronos_idx": 111672.8,
+  "quant": 100300.2,
+  "active_net": 59738.77,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1797511819,
+  "equity": 96191.7,
+  "benchmark": 91308.14,
+  "core": 38573.86,
+  "active": 57617.83,
+  "lab": 95410.38,
+  "kronos": 98497.82,
+  "lit": 99966.84,
+  "kronos_idx": 111656.99,
+  "quant": 100064.64,
+  "active_net": 59738.77,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1797531550,
+  "equity": 96335.65,
+  "benchmark": 91659.69,
+  "core": 38717.82,
+  "active": 57617.83,
+  "lab": 95053.07,
+  "kronos": 98593.85,
+  "lit": 99508.42,
+  "kronos_idx": 112767.68,
+  "quant": 99777.62,
+  "active_net": 59738.77,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1797547465,
+  "equity": 96289.3,
+  "benchmark": 91564.8,
+  "core": 38671.47,
+  "active": 57617.83,
+  "lab": 95073.32,
+  "kronos": 98916.55,
+  "lit": 99508.42,
+  "kronos_idx": 112733.81,
+  "quant": 99751.68,
+  "active_net": 59738.77,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1797559521,
+  "equity": 96263.18,
+  "benchmark": 91510.06,
+  "core": 38645.34,
+  "active": 57617.83,
+  "lab": 95049.22,
+  "kronos": 98947.45,
+  "lit": 99508.42,
+  "kronos_idx": 114052.36,
+  "quant": 99674.28,
+  "active_net": 59738.77,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1797581031,
+  "equity": 96146.85,
+  "benchmark": 91257.62,
+  "core": 38529.02,
+  "active": 57617.83,
+  "lab": 94959.19,
+  "kronos": 99454.11,
+  "lit": 99508.42,
+  "kronos_idx": 114149.07,
+  "quant": 99745.82,
+  "active_net": 59738.77,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1797605689,
+  "equity": 96345.55,
+  "benchmark": 91787.27,
+  "core": 38727.72,
+  "active": 57617.83,
+  "lab": 94978.06,
+  "kronos": 98860.17,
+  "lit": 99508.42,
+  "kronos_idx": 110869.47,
+  "quant": 99758.8,
+  "active_net": 59738.77,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1797622811,
+  "equity": 96336.94,
+  "benchmark": 91735.09,
+  "core": 38719.1,
+  "active": 57617.83,
+  "lab": 94900.44,
+  "kronos": 99039.31,
+  "lit": 99508.42,
+  "kronos_idx": 109504.87,
+  "quant": 99621.72,
+  "active_net": 59738.77,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1797636786,
+  "equity": 96462.11,
+  "benchmark": 92030.67,
+  "core": 38844.27,
+  "active": 57617.83,
+  "lab": 94930.35,
+  "kronos": 99064.59,
+  "lit": 99508.42,
+  "kronos_idx": 109504.87,
+  "quant": 99630.55,
+  "active_net": 59738.77,
+  "open": [
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1797830172,
+  "equity": 96586.66,
+  "benchmark": 92295.64,
+  "core": 38968.82,
+  "active": 57617.83,
+  "lab": 94759.41,
+  "kronos": 98863.25,
+  "lit": 99508.42,
+  "kronos_idx": 109502.24,
+  "quant": 99323.16,
+  "active_net": 59738.77,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1797864896,
+  "equity": 96391.33,
+  "benchmark": 91898.78,
+  "core": 38773.5,
+  "active": 57617.83,
+  "lab": 94726.07,
+  "kronos": 98588.6,
+  "lit": 99508.42,
+  "kronos_idx": 110073.12,
+  "quant": 99400.56,
+  "active_net": 59738.77,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1797892200,
+  "equity": 96522.74,
+  "benchmark": 92222.72,
+  "core": 38904.9,
+  "active": 57617.83,
+  "lab": 94719.64,
+  "kronos": 98077.59,
+  "lit": 99246.82,
+  "kronos_idx": 110306.6,
+  "quant": 99426.72,
+  "active_net": 59738.77,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1797911330,
+  "equity": 96518.3,
+  "benchmark": 92236.62,
+  "core": 38907.67,
+  "active": 57610.63,
+  "lab": 94758.3,
+  "kronos": 98006.59,
+  "lit": 99246.82,
+  "kronos_idx": 110307.65,
+  "quant": 99440.13,
+  "active_net": 59731.57,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1797938451,
+  "equity": 96682.65,
+  "benchmark": 92327.99,
+  "core": 38917.26,
+  "active": 57765.39,
+  "lab": 95038.23,
+  "kronos": 97562.02,
+  "lit": 99246.82,
+  "kronos_idx": 109977.35,
+  "quant": 99604.44,
+  "active_net": 59886.33,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1797966547,
+  "equity": 96551.04,
+  "benchmark": 92010.87,
+  "core": 38785.65,
+  "active": 57765.39,
+  "lab": 95264.24,
+  "kronos": 97923.31,
+  "lit": 99246.82,
+  "kronos_idx": 109268.79,
+  "quant": 99889.82,
+  "active_net": 59886.33,
+  "open": [
+   "lab",
+   "quant"
+  ]
+ },
+ {
+  "time": 1797985256,
+  "equity": 96627.26,
+  "benchmark": 92170.11,
+  "core": 38861.87,
+  "active": 57765.39,
+  "lab": 95210.77,
+  "kronos": 97923.31,
+  "lit": 99246.82,
+  "kronos_idx": 109242.79,
+  "quant": 99848.6,
+  "active_net": 59886.33,
+  "open": [
+   "lab",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798009490,
+  "equity": 96487.14,
+  "benchmark": 91858.83,
+  "core": 38721.75,
+  "active": 57765.39,
+  "lab": 95079.59,
+  "kronos": 97898.83,
+  "lit": 99246.82,
+  "kronos_idx": 110446.84,
+  "quant": 99856.21,
+  "active_net": 59886.33,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798037272,
+  "equity": 96468.89,
+  "benchmark": 91816.03,
+  "core": 38707.5,
+  "active": 57761.39,
+  "lab": 94856.35,
+  "kronos": 98017.75,
+  "lit": 99246.82,
+  "kronos_idx": 111427.01,
+  "quant": 99619.39,
+  "active_net": 59882.33,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798058052,
+  "equity": 96779.3,
+  "benchmark": 92532.94,
+  "core": 39024.88,
+  "active": 57754.42,
+  "lab": 94904.55,
+  "kronos": 98068.55,
+  "lit": 99246.82,
+  "kronos_idx": 112855.43,
+  "quant": 99411.17,
+  "active_net": 59875.36,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798075223,
+  "equity": 96704.62,
+  "benchmark": 92358.96,
+  "core": 38955.21,
+  "active": 57749.42,
+  "lab": 94787.78,
+  "kronos": 97969.17,
+  "lit": 99246.82,
+  "kronos_idx": 111766.63,
+  "quant": 99378.66,
+  "active_net": 59870.36,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798101699,
+  "equity": 96675.92,
+  "benchmark": 92391.89,
+  "core": 38980.96,
+  "active": 57694.96,
+  "lab": 94648.11,
+  "kronos": 97679.95,
+  "lit": 99246.82,
+  "kronos_idx": 111746.45,
+  "quant": 99223.31,
+  "active_net": 59815.9,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798129269,
+  "equity": 96449.49,
+  "benchmark": 91853.88,
+  "core": 38765.66,
+  "active": 57683.83,
+  "lab": 94387.9,
+  "kronos": 97513.69,
+  "lit": 99246.82,
+  "kronos_idx": 109733.71,
+  "quant": 99176.03,
+  "active_net": 59804.77,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798149399,
+  "equity": 96428.59,
+  "benchmark": 91852.77,
+  "core": 38761.1,
+  "active": 57667.49,
+  "lab": 94491.89,
+  "kronos": 97547.04,
+  "lit": 99246.82,
+  "kronos_idx": 109449.58,
+  "quant": 99271.63,
+  "active_net": 59788.43,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798165443,
+  "equity": 96445.41,
+  "benchmark": 91884.49,
+  "core": 38774.49,
+  "active": 57670.92,
+  "lab": 94499.78,
+  "kronos": 97555.43,
+  "lit": 99246.82,
+  "kronos_idx": 109449.48,
+  "quant": 99271.63,
+  "active_net": 59791.86,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798193617,
+  "equity": 96421.48,
+  "benchmark": 91840.82,
+  "core": 38755.89,
+  "active": 57665.59,
+  "lab": 94487.5,
+  "kronos": 97542.37,
+  "lit": 99246.82,
+  "kronos_idx": 109434.0,
+  "quant": 99271.63,
+  "active_net": 59786.53,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798220268,
+  "equity": 96421.48,
+  "benchmark": 91840.82,
+  "core": 38755.89,
+  "active": 57665.59,
+  "lab": 94487.5,
+  "kronos": 97542.37,
+  "lit": 99246.82,
+  "kronos_idx": 109434.0,
+  "quant": 99271.63,
+  "active_net": 59786.53,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798238677,
+  "equity": 96403.43,
+  "benchmark": 91806.76,
+  "core": 38741.52,
+  "active": 57661.91,
+  "lab": 94479.03,
+  "kronos": 97533.36,
+  "lit": 99246.82,
+  "kronos_idx": 109434.12,
+  "quant": 99271.63,
+  "active_net": 59782.85,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798253626,
+  "equity": 96579.66,
+  "benchmark": 92139.23,
+  "core": 38881.85,
+  "active": 57697.81,
+  "lab": 94561.73,
+  "kronos": 97621.36,
+  "lit": 99246.82,
+  "kronos_idx": 109448.69,
+  "quant": 99271.63,
+  "active_net": 59818.75,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798437521,
+  "equity": 96230.57,
+  "benchmark": 91186.46,
+  "core": 38475.69,
+  "active": 57754.88,
+  "lab": 94224.17,
+  "kronos": 97809.43,
+  "lit": 99246.82,
+  "kronos_idx": 110978.81,
+  "quant": 99409.85,
+  "active_net": 59875.82,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798474624,
+  "equity": 95551.64,
+  "benchmark": 89759.45,
+  "core": 37896.61,
+  "active": 57655.03,
+  "lab": 94088.55,
+  "kronos": 97372.21,
+  "lit": 98974.72,
+  "kronos_idx": 111925.06,
+  "quant": 99210.49,
+  "active_net": 59775.97,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "lit",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798505866,
+  "equity": 95670.91,
+  "benchmark": 89927.41,
+  "core": 37969.38,
+  "active": 57701.53,
+  "lab": 94158.48,
+  "kronos": 97256.58,
+  "lit": 99438.54,
+  "kronos_idx": 110796.62,
+  "quant": 99221.46,
+  "active_net": 59822.47,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798531621,
+  "equity": 95840.96,
+  "benchmark": 90316.81,
+  "core": 38139.43,
+  "active": 57701.53,
+  "lab": 94220.06,
+  "kronos": 96848.38,
+  "lit": 99438.54,
+  "kronos_idx": 110623.6,
+  "quant": 99117.22,
+  "active_net": 59822.47,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798561760,
+  "equity": 95588.58,
+  "benchmark": 89740.27,
+  "core": 37887.05,
+  "active": 57701.53,
+  "lab": 94155.63,
+  "kronos": 97111.0,
+  "lit": 99504.18,
+  "kronos_idx": 111359.47,
+  "quant": 99049.96,
+  "active_net": 59822.47,
+  "open": [
+   "lab",
+   "kronos",
+   "lit",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798584040,
+  "equity": 95498.51,
+  "benchmark": 89529.26,
+  "core": 37796.98,
+  "active": 57701.53,
+  "lab": 94037.26,
+  "kronos": 97219.77,
+  "lit": 99837.05,
+  "kronos_idx": 111428.39,
+  "quant": 99096.76,
+  "active_net": 59822.47,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798601220,
+  "equity": 95504.82,
+  "benchmark": 89541.33,
+  "core": 37803.28,
+  "active": 57701.53,
+  "lab": 93994.32,
+  "kronos": 97337.48,
+  "lit": 99837.05,
+  "kronos_idx": 110810.43,
+  "quant": 99069.79,
+  "active_net": 59822.47,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798631115,
+  "equity": 95269.46,
+  "benchmark": 88949.2,
+  "core": 37567.93,
+  "active": 57701.53,
+  "lab": 93814.89,
+  "kronos": 96378.8,
+  "lit": 99837.05,
+  "kronos_idx": 110302.76,
+  "quant": 98883.54,
+  "active_net": 59822.47,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798658674,
+  "equity": 95105.35,
+  "benchmark": 88553.23,
+  "core": 37403.81,
+  "active": 57701.53,
+  "lab": 93705.81,
+  "kronos": 96602.47,
+  "lit": 100872.37,
+  "kronos_idx": 109427.09,
+  "quant": 98908.33,
+  "active_net": 59822.47,
+  "open": [
+   "lab",
+   "kronos",
+   "lit",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798678757,
+  "equity": 95228.72,
+  "benchmark": 88865.47,
+  "core": 37527.18,
+  "active": 57701.53,
+  "lab": 93823.47,
+  "kronos": 96749.4,
+  "lit": 100908.77,
+  "kronos_idx": 110097.7,
+  "quant": 98967.86,
+  "active_net": 59822.47,
+  "open": [
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798703562,
+  "equity": 96207.09,
+  "benchmark": 91057.7,
+  "core": 38509.55,
+  "active": 57697.53,
+  "lab": 94237.59,
+  "kronos": 97125.67,
+  "lit": 100908.77,
+  "kronos_idx": 108675.32,
+  "quant": 98721.37,
+  "active_net": 59818.47,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "kronos_idx",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798733827,
+  "equity": 96199.03,
+  "benchmark": 90623.58,
+  "core": 38317.01,
+  "active": 57882.02,
+  "lab": 94551.3,
+  "kronos": 97177.15,
+  "lit": 101261.06,
+  "kronos_idx": 107154.87,
+  "quant": 98858.27,
+  "active_net": 60002.96,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "lit",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798756619,
+  "equity": 96267.23,
+  "benchmark": 90698.51,
+  "core": 38346.89,
+  "active": 57920.34,
+  "lab": 94616.45,
+  "kronos": 97211.78,
+  "lit": 101097.95,
+  "kronos_idx": 107154.87,
+  "quant": 98749.4,
+  "active_net": 60041.28,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ },
+ {
+  "time": 1798775027,
+  "equity": 96304.29,
+  "benchmark": 90772.1,
+  "core": 38414.47,
+  "active": 57889.82,
+  "lab": 94627.8,
+  "kronos": 97211.95,
+  "lit": 101097.95,
+  "kronos_idx": 107154.87,
+  "quant": 98749.4,
+  "active_net": 60036.59,
+  "open": [
+   "equity",
+   "lab",
+   "kronos",
+   "quant"
+  ]
+ }
+]
