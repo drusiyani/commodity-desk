@@ -1,24 +1,24 @@
 {
- "t": 1798775027,
+ "t": 1798806866,
  "perf": {
   "equity": {
-   "ann_return": -0.1389,
+   "ann_return": -0.139,
    "volatility": 0.0569,
    "sharpe": -2.26,
    "sortino": -2.94,
    "max_dd": -0.0623,
    "ret_dd": -2.23,
-   "trades": 11,
-   "win_rate": 0.545,
-   "profit_factor": 0.96,
-   "expectancy": -4.93,
-   "exposure": 0.525,
+   "trades": 12,
+   "win_rate": 0.583,
+   "profit_factor": 1.13,
+   "expectancy": 13.93,
+   "exposure": 0.524,
    "corr_hold": 0.915,
-   "ret": -0.03696,
+   "ret": -0.037,
    "buys": 11,
-   "closed": 11,
-   "win": 0.545,
-   "realised": -54.24,
+   "closed": 12,
+   "win": 0.583,
+   "realised": 167.12,
    "dd": -0.06513
   },
   "lab": {
@@ -132,7 +132,7 @@
    "win_rate": 0.481,
    "profit_factor": 1.1,
    "expectancy": 46.46,
-   "exposure": 0.749,
+   "exposure": 0.748,
    "corr_hold": 0.038,
    "ret": 0.07155,
    "buys": 154,
@@ -213,10 +213,10 @@
     247
    ]
   },
-  "pending": 54
+  "pending": 64
  },
  "inputs": {
-  "t": 1798775166,
+  "t": 1798807093,
   "calls": 2116,
   "lean": 20,
   "rows": [
@@ -297,7 +297,7 @@
     "pnl": -681.9,
     "costs": 99.89,
     "positions": 4,
-    "rebalanced": 1798606800
+    "rebalanced": 1798693200
    },
    "carry": {
     "name": "Carry",
@@ -308,7 +308,7 @@
    }
   },
   "info": {
-   "t": 1798606800,
+   "t": 1798693200,
    "active": [
     "tsmom",
     "xsmom",
@@ -316,17 +316,17 @@
    ],
    "spreads": {
     "Brent vs WTI": {
-     "z": 1.63,
+     "z": 1.74,
      "vol": null,
      "side": -1
     },
     "Gold vs silver": {
-     "z": 2.11,
+     "z": 1.8,
      "vol": null,
      "side": -1
     },
     "Corn vs wheat": {
-     "z": 0.65,
+     "z": 0.71,
      "vol": null,
      "side": 0
     }
@@ -337,14 +337,14 @@
      "KC=F"
     ],
     "values": {
-     "KC=F": 0.1771,
-     "CC=F": -0.0614
+     "KC=F": 0.1708,
+     "CC=F": -0.0635
     },
     "running": false,
     "needs": 6
    }
   },
-  "last_bar": 1798606800
+  "last_bar": 1798693200
  },
  "lab_live": {
   "s8": {
@@ -383,9 +383,9 @@
   }
  },
  "claude": {
-  "t": 1798775027,
+  "t": 1798806866,
   "paused": false,
-  "positions": 1
+  "positions": 0
  },
  "criteria": {
   "since": 1791244800,
